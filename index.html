@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__SITE_NAME__</title>
+<meta name="theme-color" content="#151410">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#151410; --panel:#1b1a16; --line:#2d2b25; --text:#efe9dd; --soft:#d6cfc1; --muted:#9f978a;
+  --gold:#e5a33a; --cream:#efe6d4; --green:#4cc584; --red:#ef5d50;
+  --side:268px; --top:66px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text)}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* Kopfzeile */
+.topbar{position:sticky;top:0;z-index:30;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4c56a,#b97a1c);display:grid;place-items:center;color:#1b1408}
+.logo svg{width:22px;height:22px;stroke-width:2.2}
+.brand-name{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:25px;letter-spacing:-.01em}
+.stamp{margin-left:auto;color:var(--muted);font-size:14px}
+.menu-btn{display:none;background:none;border:0;padding:6px;cursor:pointer}
+
+/* Seitenleiste */
+.shell{display:flex;min-height:calc(100vh - var(--top))}
+.sidebar{width:var(--side);flex:none;position:sticky;top:var(--top);height:calc(100vh - var(--top));border-right:1px solid var(--line);display:flex;flex-direction:column;background:var(--bg);transition:width .18s ease;overflow-y:auto;overflow-x:hidden}
+.collapse{height:84px;flex:none;display:flex;justify-content:flex-end;align-items:center;padding:0 22px;border-bottom:1px solid var(--line)}
+.collapse button{background:none;border:0;color:var(--soft);cursor:pointer;padding:6px;border-radius:6px}
+.collapse button:hover{background:var(--panel)}
+.collapse svg{width:20px;height:20px;transition:transform .18s}
+.nav{display:flex;flex-direction:column;padding:6px 0}
+.nav a{position:relative;display:flex;align-items:center;gap:18px;height:84px;padding:0 20px;text-decoration:none;font-weight:500;font-size:18px;white-space:nowrap}
+.nav a:hover .ico{background:var(--panel)}
+.nav .ico{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;flex:none}
+.nav a.active{color:var(--gold)}
+.nav a.active .ico{background:var(--gold);color:#1b1408}
+.nav a.active::before{content:"";position:absolute;left:0;top:30px;bottom:30px;width:4px;border-radius:0 3px 3px 0;background:var(--gold)}
+.nav a.locked{color:var(--muted)}
+.nav a.locked .ico{opacity:.75}
+.nav .lock{margin-left:auto;width:18px;height:18px;color:var(--muted)}
+.nav-foot{margin-top:auto;border-top:1px solid var(--line);padding:8px 0 40px}
+.nav-foot a{height:78px}
+body.collapsed .sidebar{width:88px}
+body.collapsed .nav .label,body.collapsed .nav .lock{display:none}
+body.collapsed .collapse{justify-content:center;padding:0}
+body.collapsed .collapse svg{transform:rotate(180deg)}
+
+/* Inhalt */
+main{flex:1;min-width:0;padding:56px 48px 140px}
+.page{max-width:1045px;margin:0 auto}
+.eyebrow{color:var(--gold);font-weight:600;letter-spacing:.07em;text-transform:uppercase;font-size:15px;margin:0 0 4px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:52px;line-height:1.08;letter-spacing:-.015em;margin:0 0 14px}
+.lede{color:var(--soft);font-size:19px;margin:0 0 30px}
+h2.sec{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:34px;letter-spacing:-.01em;margin:76px 0 0;padding-bottom:18px;border-bottom:1px solid var(--line)}
+h2.plain{font-weight:700;font-size:32px;margin:58px 0 0;padding-bottom:18px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+
+.btn-cream{display:flex;justify-content:space-between;align-items:center;width:min(480px,100%);padding:18px 24px;border-radius:8px;background:var(--cream);color:#16140f;text-decoration:none;font-weight:700;font-size:21px;border:0;cursor:pointer}
+.btn-outline{display:flex;justify-content:space-between;align-items:center;width:min(486px,100%);margin-top:18px;padding:18px 26px;border:4px solid var(--cream);border-radius:12px;text-decoration:none;font-weight:700;font-size:21px;background:none;cursor:pointer}
+.btn-outline:hover,.btn-cream:hover{filter:brightness(1.06)}
+.btn-small{border:1.5px solid var(--soft);border-radius:6px;background:none;padding:6px 14px;cursor:pointer;font-weight:600;font-size:15px;text-decoration:none;display:inline-block}
+.btn-small.on{background:var(--gold);border-color:var(--gold);color:#1b1408}
+
+.readline{padding:18px 0;border-bottom:1px solid var(--line);font-size:19px}
+.readline b{font-weight:700}
+
+.row{display:grid;grid-template-columns:1fr auto;column-gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}
+.tk{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:700;font-size:25px;line-height:1.25;text-decoration:none;justify-self:start}
+.tk:hover{color:var(--gold)}
+.amt{font-weight:700;font-size:28px;line-height:1.25;text-align:right;white-space:nowrap}
+.issuer{color:var(--soft);font-size:19px;margin-top:4px}
+.since{font-size:19px;text-align:right;margin-top:4px;white-space:nowrap}
+.detail{grid-column:1/-1;font-size:19px;margin-top:6px}
+.detail b{font-weight:500;color:#fff}
+.tags{grid-column:1/-1}
+.tag{display:inline-block;margin:12px 10px 0 0;padding:3px 11px;border:1.5px solid var(--text);border-radius:4px;font-weight:600;font-size:19px}
+.pos{color:var(--green)} .neg{color:var(--red)} .flat{color:var(--text)}
+.empty{color:var(--muted);padding:22px 0;border-bottom:1px solid var(--line)}
+.footnote{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);color:var(--muted);font-size:18px}
+
+/* Listen und Tabellen */
+.back{display:inline-flex;gap:8px;align-items:center;color:var(--muted);text-decoration:none;margin-bottom:22px;font-weight:500}
+.back:hover{color:var(--text)}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 10px}
+.controls input,.controls select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:11px 14px;font-size:16px}
+.controls input{flex:1;min-width:220px}
+.controls input:focus,.controls select:focus{outline:2px solid var(--gold);outline-offset:-1px}
+.count{color:var(--muted);font-size:15px;margin:6px 0 0}
+.compact .row{padding:16px 0}
+.compact .tk{font-size:21px} .compact .amt{font-size:22px} .compact .issuer,.compact .since,.compact .detail{font-size:16px}
+.more{margin:24px 0}
+table.rec{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+table.rec th{text-align:left;color:var(--muted);font-weight:500;font-size:14px;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.rec td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.rec td.num,table.rec th.num{text-align:right;white-space:nowrap}
+.pill{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--muted);color:var(--muted);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:26px 0 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;display:block}
+.stat .k{color:var(--muted);font-size:14px}
+.stat .v{font-weight:700;font-size:28px;margin-top:4px}
+a.stat:hover{border-color:var(--soft)}
+.follow-add{display:flex;gap:10px;margin:26px 0 6px;max-width:480px}
+.follow-add input{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;text-transform:uppercase}
+.follow-add button{background:var(--cream);color:#16140f;border:0;border-radius:8px;padding:0 20px;font-weight:700;cursor:pointer}
+.hint{color:var(--muted);font-size:15px}
+.placeholder{margin-top:30px;padding:34px;border:1px dashed var(--line);border-radius:14px;color:var(--soft)}
+.disclaimer{position:fixed;left:0;right:0;bottom:0;z-index:25;background:#1d1b17;border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:9px 20px;text-align:center}
+.scrim{display:none}
+
+@media (max-width:900px){
+  :root{--top:60px}
+  .menu-btn{display:block}
+  .brand-name{font-size:22px}
+  .stamp{display:none}
+  .sidebar{position:fixed;left:0;top:var(--top);z-index:40;transform:translateX(-100%);transition:transform .2s ease;width:270px !important}
+  body.nav-open .sidebar{transform:none}
+  body.nav-open .scrim{display:block;position:fixed;inset:var(--top) 0 0 0;background:#0009;z-index:35}
+  .collapse{display:none}
+  body.collapsed .nav .label{display:inline}
+  .nav a{height:68px}
+  main{padding:34px 18px 120px}
+  h1{font-size:38px}
+  h2.sec{font-size:28px;margin-top:56px}
+  h2.plain{font-size:26px}
+  .tk{font-size:21px} .amt{font-size:22px}
+  .issuer,.since,.detail,.tag,.readline,.lede,.footnote{font-size:16px}
+  .btn-cream,.btn-outline{font-size:18px}
+  table.rec .hide-m{display:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Menü"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="#home">
+    <span class="logo"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 12l5.5-5.5"/></svg></span>
+    <span class="brand-name">__SITE_NAME__</span>
+  </a>
+  <span class="stamp" id="stamp"></span>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" id="sidebar" aria-label="Hauptnavigation">
+    <div class="collapse"><button id="collapseBtn" aria-label="Seitenleiste ein- und ausklappen"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+    <div class="nav" id="navMain"></div>
+    <div class="nav nav-foot" id="navFoot"></div>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+  <main id="main"><div class="page"><p class="hint">Daten werden geladen …</p></div></main>
+</div>
+<div class="disclaimer">Keine Anlageberatung. Du bist allein für deine Entscheidungen verantwortlich.</div>
+
+<script>
+"use strict";
+/* ---------- Symbole ---------- */
+const ICONS = {
+  home: '<rect x="3.5" y="3" width="13" height="18" rx="2"/><path d="M16.5 8H20v10.5a2.5 2.5 0 0 1-5 0"/><path d="M7 7.5h6M7 11.5h6M7 15.5h4"/>',
+  metals: '<path d="M3 18l1.8-5h8.4l1.8 5z"/><path d="M8.2 13l1.8-5h8.4l1.8 5H15"/>',
+  stocks: '<path d="M3 3v18h18"/><path d="M8 6v12M12.5 4v11M17 8v10"/><rect x="6.6" y="9" width="2.8" height="5" rx=".4"/><rect x="11.1" y="6.5" width="2.8" height="5" rx=".4"/><rect x="15.6" y="11" width="2.8" height="4.5" rx=".4"/>',
+  insiders: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 9.5h2M9 13h6M9 16.5h6"/>',
+  following: '<circle cx="9" cy="8" r="4"/><path d="M2.5 21a6.5 6.5 0 0 1 13 0"/><path d="M16 4.2a4 4 0 0 1 0 7.6M21.5 21a6.5 6.5 0 0 0-3.5-5.8"/>',
+  funds: '<path d="M12 3 2.5 8 12 13l9.5-5z"/><path d="m2.5 12.5 9.5 5 9.5-5"/><path d="m2.5 16.5 9.5 5 9.5-5"/>',
+  research: '<path d="M2.5 5H9a3 3 0 0 1 3 3v12.5a2 2 0 0 0-2-2H2.5z"/><path d="M21.5 5H15a3 3 0 0 0-3 3v12.5a2 2 0 0 1 2-2h7.5z"/><path d="M16 5v5l1.5-1 1.5 1V5"/>',
+  support: '<circle cx="12" cy="12" r="9.5"/><path d="M9.2 9.2a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.6-2.8 2.6"/><path d="M12 17h.01"/>',
+  account: '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="10" r="3.2"/><path d="M6.3 18.6a6.8 6.8 0 0 1 11.4 0"/>',
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  back: '<path d="M19 12H5M11 18l-6-6 6-6"/>'
+};
+const icon = (n, cls = "i") => `<svg class="${cls}" viewBox="0 0 24 24">${ICONS[n]}</svg>`;
+
+const NAV = [
+  ["home", "Home"], ["metals", "Metals"], ["stocks", "Stocks"], ["insiders", "Insiders"],
+  ["following", "Following"], ["funds", "Funds", true], ["research", "Research"]
+];
+const NAV_FOOT = [["support", "Support"], ["account", "Account"]];
+function navHTML(items) {
+  return items.map(([id, label, locked]) =>
+    `<a href="#${id}" data-id="${id}" class="${locked ? "locked" : ""}"><span class="ico">${icon(id)}</span><span class="label">${label}</span>${locked ? icon("lock", "i lock") : ""}</a>`
+  ).join("");
+}
+document.getElementById("navMain").innerHTML = navHTML(NAV);
+document.getElementById("navFoot").innerHTML = navHTML(NAV_FOOT);
+
+/* ---------- Speicher (pro Browser) ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+if (store.get("collapsed", false)) document.body.classList.add("collapsed");
+document.getElementById("collapseBtn").onclick = () => {
+  document.body.classList.toggle("collapsed");
+  store.set("collapsed", document.body.classList.contains("collapsed"));
+};
+document.getElementById("menuBtn").onclick = () => document.body.classList.toggle("nav-open");
+document.getElementById("scrim").onclick = () => document.body.classList.remove("nav-open");
+
+/* ---------- Formatierung ---------- */
+const MS = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sep.", "Okt.", "Nov.", "Dez."];
+const ML = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function dShort(iso) { const [y, m, d] = iso.slice(0, 10).split("-").map(Number); return `${d}. ${MS[m - 1]}`; }
+function dLong(iso) { const [y, m, d] = iso.slice(0, 10).split("-").map(Number); return `${d}. ${MS[m - 1]} ${y}`; }
+function mLong(ym) { const [y, m] = ym.split("-").map(Number); return `${ML[m - 1]} ${y}`; }
+function money(v) {
+  const a = Math.abs(v); let s;
+  if (a >= 1e9) s = (a / 1e9).toFixed(2) + "B";
+  else if (a >= 1e7) s = (a / 1e6).toFixed(1) + "M";
+  else if (a >= 999500) s = (a / 1e6).toFixed(2) + "M";
+  else if (a >= 1e3) s = Math.round(a / 1e3) + "K";
+  else s = Math.round(a);
+  return "$" + s;
+}
+const num = n => Number(n).toLocaleString("de-CH");
+function sinceHTML(s, cls = "since") {
+  if (s === null || s === undefined) return `<div class="${cls}"></div>`;
+  const p = Math.round(s * 100);
+  const c = p > 0 ? "pos" : p < 0 ? "neg" : "flat";
+  return `<div class="${cls} ${c}">Aktie ${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p)}% seither</div>`;
+}
+
+/* ---------- Daten ---------- */
+let DATA = null, ALL = null, allPromise = null;
+const loadAll = () => allPromise || (allPromise = fetch("all.json", { cache: "no-cache" }).then(r => r.json()).then(j => {
+  const k = j.keys;
+  ALL = {
+    rows: j.rows.map(r => Object.fromEntries(k.map((key, i) => [key, r[i]]))),
+    flips: j.flips.map(f => ({ ticker: f[0], issuer: f[1], owner: f[2], role: f[3], code: f[4], value: f[5], filings: f[6], filed: f[7], since: f[8], prior: { code: f[9], value: f[10], month: f[11] } }))
+  };
+  return ALL;
+}));
+function follows() {
+  const set = new Set([...(DATA?.following || []), ...store.get("follows", [])]);
+  return [...set];
+}
+const localFollows = () => store.get("follows", []);
+function toggleFollow(t) {
+  const l = localFollows(), i = l.indexOf(t);
+  if (i >= 0) l.splice(i, 1); else l.push(t);
+  store.set("follows", l);
+}
+
+/* ---------- Bausteine ---------- */
+function rowHTML(it, kind) {
+  const buy = it.code === "P";
+  const owner = `<b>${esc(it.owner)}</b>, ${esc(it.role)}`;
+  let detail;
+  if (kind === "flip") {
+    detail = `${owner}, ${buy ? "kaufte" : "verkaufte"} ${money(it.value)}, gemeldet ${dShort(it.filed)}, nach ${it.prior.code === "P" ? "Käufen" : "Verkäufen"} von ${money(it.prior.value)} im ${mLong(it.prior.month)}`;
+  } else {
+    detail = `${owner}${it.filings > 1 ? `, ${it.filings} Meldungen` : ""}, gemeldet ${dShort(it.filed)}`;
+  }
+  const tags = (it.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join("");
+  return `<div class="row">
+    <a class="tk" href="#t/${encodeURIComponent(it.ticker)}">${esc(it.ticker)}</a>
+    <div class="amt ${buy ? "pos" : "neg"}">${buy ? "+" : "−"}${money(it.value)}</div>
+    <div class="issuer">${esc(it.issuer)}</div>${sinceHTML(it.since)}
+    <div class="detail">${detail}</div>${tags ? `<div class="tags">${tags}</div>` : ""}
+  </div>`;
+}
+const listHTML = (items, kind, emptyText) => items.length ? items.map(i => rowHTML(i, kind)).join("") : `<div class="empty">${emptyText}</div>`;
+const bigBtn = (href, text, cls = "btn-outline") => `<a class="${cls}" href="${href}"><span>${text}</span>${icon("arrow")}</a>`;
+const fmtCount = n => num(n).replace(/[,.\s ]/g, "’");
+
+function yourNamesText() {
+  const f = follows();
+  if (!f.length) return "folge ein paar Firmen, dann steht diese Zeile für dich.";
+  if (!ALL) return "wird geladen …";
+  const parts = [];
+  for (const t of f) {
+    const rs = ALL.rows.filter(r => r.ticker === t);
+    if (!rs.length) continue;
+    const b = rs.filter(r => r.code === "P"), s = rs.filter(r => r.code === "S");
+    const seg = [];
+    if (b.length) seg.push(`${b.length} ${b.length === 1 ? "Kauf" : "Käufe"} (${money(b.reduce((a, r) => a + r.value, 0))})`);
+    if (s.length) seg.push(`${s.length} ${s.length === 1 ? "Verkauf" : "Verkäufe"} (${money(s.reduce((a, r) => a + r.value, 0))})`);
+    parts.push(`<a href="#t/${encodeURIComponent(t)}">${esc(t)}</a> ${seg.join(", ")}`);
+  }
+  if (!parts.length) return `keine Insider-Käufe oder -Verkäufe bei ${f.map(esc).join(", ")} in den letzten 30 Tagen.`;
+  return parts.join("; ") + ".";
+}
+function readHTML() {
+  const today = DATA.site.generated.slice(0, 10);
+  const lines = [{ label: "Deine Namen", html: `<span id="yourNames">${yourNamesText()}</span>` },
+    ...DATA.read.map(r => ({ label: r.label, html: esc(r.text) }))];
+  return `<h2 class="plain">Die Lage, ${dShort(today)}</h2>` +
+    lines.map(l => `<div class="readline"><b>${esc(l.label)}:</b> ${l.html}</div>`).join("");
+}
+function refreshYourNames() { loadAll().then(() => { const el = document.getElementById("yourNames"); if (el) el.innerHTML = yourNamesText(); }); }
+
+/* ---------- Seiten ---------- */
+const PAGES = {
+  home() {
+    const c = DATA.counts;
+    return `<div class="page">
+      <p class="eyebrow">Übersicht</p>
+      <h1>Heute im Blick</h1>
+      <p class="lede">Was Insider in den letzten 30 Tagen mit ihrem eigenen Geld gemacht haben.</p>
+      <div class="stats">
+        <a class="stat" href="#insiders/buys"><div class="k">Käufe, 30 Tage</div><div class="v pos">${fmtCount(c.buys)}</div></a>
+        <a class="stat" href="#insiders/sells"><div class="k">Verkäufe, 30 Tage</div><div class="v neg">${fmtCount(c.sells)}</div></a>
+        <a class="stat" href="#insiders/flips"><div class="k">Seitenwechsel</div><div class="v">${fmtCount(c.flips)}</div></a>
+        <a class="stat" href="#following"><div class="k">Du folgst</div><div class="v">${follows().length}</div></a>
+      </div>
+      ${readHTML()}
+      <div style="margin-top:34px">${bigBtn("#insiders", "Zu den Insidern", "btn-cream")}</div>
+    </div>`;
+  },
+
+  insiders() {
+    const c = DATA.counts;
+    return `<div class="page">
+      <p class="eyebrow">Insiders</p>
+      <h1>Insider, letzte 30 Tage</h1>
+      <p class="lede">Ihr eigenes Geld, aus SEC-Form-4-Meldungen. Tippe auf einen Ticker für die ganze Historie.</p>
+      ${bigBtn("#following", `Du folgst: ${follows().length}`, "btn-cream")}
+      ${readHTML()}
+
+      <h2 class="sec">Käufe, die Aufmerksamkeit verdienen</h2>
+      ${listHTML(DATA.buys, "buy", "Keine auffälligen Käufe im Zeitraum.")}
+      ${bigBtn("#insiders/buys", `Alle ${fmtCount(c.buys)} Käufe in 30 Tagen`)}
+
+      <h2 class="sec">Verkäufe, die keine Routine sind</h2>
+      ${listHTML(DATA.sells, "sell", "Keine auffälligen Verkäufe im Zeitraum.")}
+      ${bigBtn("#insiders/sells", `Alle ${fmtCount(c.sells)} Verkäufe in 30 Tagen`)}
+
+      <h2 class="sec">Insider, die die Seite gewechselt haben</h2>
+      ${listHTML(DATA.flips, "flip", "Keine Seitenwechsel im Zeitraum.")}
+      ${bigBtn("#insiders/flips", `Alle ${fmtCount(c.flips)} Seitenwechsel in 30 Tagen`)}
+
+      <p class="footnote">Quelle: SEC-Form-4-Meldungen, nur Käufe und Verkäufe am offenen Markt, keine Aktienzuteilungen oder Optionsausübungen, ab $10’000.
+      „Aktie seither“ = Schlusskurs am Meldetag bis zum letzten Schlusskurs. Das zeigt, was der Kurs gemacht hat, nicht was der Insider verdient hat.
+      Ob ein Verkauf Routine ist, beurteilen wir anhand der eigenen Meldehistorie der Person in unseren Daten (Verkäufe in mindestens 3 der letzten 12 Monate oder ein 10b5-1-Plan).
+      Ein Seitenwechsel ist dieselbe Person, die innerhalb von zwei Jahren im selben Titel in die Gegenrichtung handelt, wobei der spätere Trade in den letzten 30 Tagen gemeldet wurde.
+      Unsere Daten reichen zurück bis ${dLong(DATA.site.history_from)}.</p>
+    </div>`;
+  },
+
+  async list(kind) {
+    await loadAll();
+    const cfg = {
+      buys: { title: "Alle Käufe", src: ALL.rows.filter(r => r.code === "P") },
+      sells: { title: "Alle Verkäufe", src: ALL.rows.filter(r => r.code === "S") },
+      flips: { title: "Alle Seitenwechsel", src: ALL.flips }
+    }[kind];
+    if (!cfg) return PAGES.notfound();
+    setTimeout(() => wireList(cfg.src, kind === "flips" ? "flip" : "x"), 0);
+    return `<div class="page">
+      <a class="back" href="#insiders">${icon("back")} Insider</a>
+      <p class="eyebrow">Insiders</p>
+      <h1>${cfg.title}, letzte 30 Tage</h1>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Ticker, Firma oder Person suchen" autocomplete="off">
+        <select id="sort"><option value="value">Nach Betrag</option><option value="filed">Nach Datum</option><option value="since_d">Aktie seither ↓</option><option value="since_a">Aktie seither ↑</option></select>
+      </div>
+      <p class="count" id="cnt"></p>
+      <div class="compact" id="list"></div>
+      <div class="more"><button class="btn-small" id="moreBtn">Mehr anzeigen</button></div>
+    </div>`;
+  },
+
+  async ticker(t) {
+    let doc = null;
+    try { const r = await fetch(`t/${encodeURIComponent(t)}.json`, { cache: "no-cache" }); if (r.ok) doc = await r.json(); } catch (e) {}
+    await loadAll();
+    const isFollowed = follows().includes(t), fromFile = (DATA.following || []).includes(t);
+    const followBtn = fromFile
+      ? `<span class="hint">Steht in following.txt</span>`
+      : `<button class="btn-small ${isFollowed ? "on" : ""}" id="followBtn">${isFollowed ? "Gefolgt ✓" : "Folgen"}</button>`;
+    setTimeout(() => { const b = document.getElementById("followBtn"); if (b) b.onclick = () => { toggleFollow(t); render(); }; }, 0);
+    if (!doc) {
+      return `<div class="page"><a class="back" href="javascript:history.back()">${icon("back")} Zurück</a>
+        <p class="eyebrow">Ticker</p><h1>${esc(t)}</h1><div style="margin:4px 0 20px">${followBtn}</div>
+        <div class="empty">Für ${esc(t)} gibt es in unseren Daten keine Insider-Käufe oder -Verkäufe.</div></div>`;
+    }
+    const rows = doc.rows.map(r => Object.fromEntries(doc.keys.map((k, i) => [k, r[i]])));
+    const win = ALL.rows.filter(r => r.ticker === t);
+    const bSum = win.filter(r => r.code === "P").reduce((a, r) => a + r.value, 0);
+    const sSum = win.filter(r => r.code === "S").reduce((a, r) => a + r.value, 0);
+    const people = new Set(rows.map(r => r.owner)).size;
+    const q = doc.quote;
+    return `<div class="page">
+      <a class="back" href="javascript:history.back()">${icon("back")} Zurück</a>
+      <p class="eyebrow">Ticker</p>
+      <h1>${esc(t)}</h1>
+      <p class="lede" style="margin-bottom:14px">${esc(doc.issuer)}${q ? ` · letzter Schlusskurs $${q.last.toFixed(2)} (${dShort(q.date)})` : ""}</p>
+      ${followBtn}
+      <div class="stats">
+        <div class="stat"><div class="k">Käufe, 30 Tage</div><div class="v pos">${bSum ? "+" + money(bSum) : "–"}</div></div>
+        <div class="stat"><div class="k">Verkäufe, 30 Tage</div><div class="v neg">${sSum ? "−" + money(sSum) : "–"}</div></div>
+        <div class="stat"><div class="k">Meldungen in unseren Daten</div><div class="v">${fmtCount(rows.length)}</div></div>
+        <div class="stat"><div class="k">Verschiedene Insider</div><div class="v">${people}</div></div>
+      </div>
+      <h2 class="plain">Die ganze Historie</h2>
+      <table class="rec">
+        <thead><tr><th>Gemeldet</th><th>Insider</th><th>Art</th><th class="num">Betrag</th><th class="num hide-m">Stück</th><th class="num hide-m">Preis</th></tr></thead>
+        <tbody>${rows.map(r => `<tr>
+          <td>${dLong(r.filed)}</td>
+          <td><b>${esc(r.owner)}</b><br><span class="hint">${esc(r.role)}</span></td>
+          <td class="${r.code === "P" ? "pos" : "neg"}">${r.code === "P" ? "Kauf" : "Verkauf"}${r.plan === "1" ? '<span class="pill" title="Unter einem 10b5-1-Plan, also im Voraus festgelegt">10b5-1</span>' : ""}</td>
+          <td class="num ${r.code === "P" ? "pos" : "neg"}">${r.code === "P" ? "+" : "−"}${money(r.value)}</td>
+          <td class="num hide-m">${num(r.shares)}</td>
+          <td class="num hide-m">${r.price ? "$" + r.price.toFixed(2) : "–"}</td></tr>`).join("")}</tbody>
+      </table>
+    </div>`;
+  },
+
+  async following() {
+    await loadAll();
+    const f = follows(), local = localFollows();
+    setTimeout(() => {
+      const form = document.getElementById("addForm");
+      if (form) form.onsubmit = e => {
+        e.preventDefault();
+        const v = document.getElementById("addT").value.trim().toUpperCase();
+        if (/^[A-Z]{1,5}([.\-][A-Z]{1,2})?$/.test(v) && !follows().includes(v)) { toggleFollow(v); render(); }
+      };
+      document.querySelectorAll("[data-unfollow]").forEach(b => b.onclick = () => { toggleFollow(b.dataset.unfollow); render(); });
+    }, 0);
+    const cards = f.map(t => {
+      const rs = ALL.rows.filter(r => r.ticker === t).sort((a, b) => b.value - a.value);
+      const rm = local.includes(t) ? `<button class="btn-small" data-unfollow="${esc(t)}">Entfernen</button>` : `<span class="hint">following.txt</span>`;
+      const head = `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:24px 0 6px">
+          <a class="tk" href="#t/${encodeURIComponent(t)}">${esc(t)}</a>${rm}</div>`;
+      if (!rs.length) return head + `<div class="empty">Keine Insider-Käufe oder -Verkäufe in den letzten 30 Tagen.</div>`;
+      return head + `<div class="compact">${rs.slice(0, 5).map(r => rowHTML(r, "x")).join("")}</div>`;
+    }).join("");
+    return `<div class="page">
+      <p class="eyebrow">Following</p>
+      <h1>Du folgst: ${f.length}</h1>
+      <p class="lede">Firmen, deren Insider du im Blick behalten willst.</p>
+      <form class="follow-add" id="addForm"><input id="addT" placeholder="Ticker, z. B. NVDA" maxlength="8" autocomplete="off"><button>Folgen</button></form>
+      <p class="hint">Hier hinzugefügte Ticker gelten nur in diesem Browser. Für alle Geräte trägst du sie in der Datei following.txt im GitHub-Repository ein.</p>
+      ${f.length ? cards : `<div class="placeholder">Du folgst noch keiner Firma. Füge oben einen Ticker hinzu oder tippe auf einer Ticker-Seite auf „Folgen“.</div>`}
+    </div>`;
+  },
+
+  placeholder(id) {
+    const names = { metals: "Metals", stocks: "Stocks", funds: "Funds", research: "Research", support: "Support", account: "Account" };
+    const text = id === "funds" ? "Dieser Bereich ist gesperrt und wird später freigeschaltet." : "Dieser Bereich ist vorbereitet und wird als Nächstes gebaut.";
+    return `<div class="page"><p class="eyebrow">${names[id] || id}</p><h1>${names[id] || id}</h1><div class="placeholder">${text}</div></div>`;
+  },
+  notfound() { return `<div class="page"><h1>Nicht gefunden</h1><p><a href="#home">Zur Übersicht</a></p></div>`; }
+};
+
+function wireList(src, kind) {
+  const q = document.getElementById("q"), sort = document.getElementById("sort"), list = document.getElementById("list"),
+    cnt = document.getElementById("cnt"), more = document.getElementById("moreBtn");
+  let shown = 100;
+  function draw() {
+    const term = q.value.trim().toLowerCase();
+    let rs = term ? src.filter(r => (r.ticker + " " + r.issuer + " " + r.owner).toLowerCase().includes(term)) : src.slice();
+    const s = sort.value, sv = r => (r.since === null || r.since === undefined) ? null : r.since;
+    if (s === "value") rs.sort((a, b) => b.value - a.value);
+    else if (s === "filed") rs.sort((a, b) => b.filed.localeCompare(a.filed) || b.value - a.value);
+    else rs.sort((a, b) => { const x = sv(a), y = sv(b); if (x === null) return 1; if (y === null) return -1; return s === "since_d" ? y - x : x - y; });
+    cnt.textContent = `${fmtCount(rs.length)} Einträge`;
+    list.innerHTML = rs.slice(0, shown).map(r => rowHTML(r, kind)).join("") || `<div class="empty">Keine Treffer.</div>`;
+    more.style.display = rs.length > shown ? "" : "none";
+  }
+  q.oninput = () => { shown = 100; draw(); };
+  sort.onchange = draw;
+  more.onclick = () => { shown += 200; draw(); };
+  draw();
+}
+
+/* ---------- Navigation ---------- */
+async function render() {
+  const hash = decodeURIComponent(location.hash.replace(/^#/, "")) || "home";
+  const [sec, arg] = hash.split("/");
+  const active = sec === "t" ? "insiders" : sec;
+  document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.dataset.id === active));
+  document.body.classList.remove("nav-open");
+  const main = document.getElementById("main");
+  let html;
+  try {
+    if (sec === "home") html = PAGES.home();
+    else if (sec === "insiders" && arg) html = await PAGES.list(arg);
+    else if (sec === "insiders") html = PAGES.insiders();
+    else if (sec === "t" && arg) html = await PAGES.ticker(arg.toUpperCase());
+    else if (sec === "following") html = await PAGES.following();
+    else if (["metals", "stocks", "funds", "research", "support", "account"].includes(sec)) html = PAGES.placeholder(sec);
+    else html = PAGES.notfound();
+  } catch (e) {
+    console.error(e);
+    html = `<div class="page"><h1>Fehler</h1><p class="hint">Die Daten konnten nicht geladen werden. Bitte Seite neu laden.</p></div>`;
+  }
+  main.innerHTML = html;
+  if (sec === "home" || (sec === "insiders" && !arg)) refreshYourNames();
+  if (!render.keepScroll) window.scrollTo(0, 0);
+}
+
+fetch("data.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
+  DATA = d;
+  const g = new Date(d.site.generated);
+  document.getElementById("stamp").textContent = "Stand: " + g.toLocaleString("de-CH", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  window.addEventListener("hashchange", render);
+  render();
+  loadAll();
+}).catch(() => {
+  document.getElementById("main").innerHTML = `<div class="page"><h1>Noch keine Daten</h1><p class="hint">Die Datei data.json fehlt. Sobald der GitHub-Workflow einmal gelaufen ist, erscheinen hier die Insider-Daten.</p></div>`;
+});
+</script>
+</body>
+</html>

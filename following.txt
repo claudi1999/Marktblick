@@ -1,0 +1,6 @@
+# Firmen, denen du folgst – ein Ticker pro Zeile.
+# Diese Liste gilt auf allen Geräten. Zeilen mit # werden ignoriert.
+# Beispiele (das # am Anfang entfernen, um sie zu aktivieren):
+# NVDA
+# AAPL
+# MSFT
