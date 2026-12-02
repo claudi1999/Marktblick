@@ -1,0 +1,63 @@
+# Täglicher Lauf: holt neue Insider-Meldungen von der SEC, baut die Website und veröffentlicht sie.
+# Diese Datei gehört in den Ordner .github/workflows/ im Repository.
+name: Insider-Daten aktualisieren
+
+on:
+  schedule:
+    - cron: "23 6 * * *"     # täglich 06:23 UTC = 07:23 Uhr Schweizer Winterzeit
+  workflow_dispatch:          # erlaubt den Start von Hand (Actions → Run workflow)
+
+permissions:
+  contents: write             # gesammelte Daten im Ordner data/ speichern
+  pages: write                # Website veröffentlichen
+  id-token: write
+
+concurrency:
+  group: insider-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pakete installieren
+        run: pip install -r requirements.txt
+
+      - name: Daten holen und Website bauen
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          SITE_NAME: ${{ vars.SITE_NAME || 'Marktblick' }}
+        run: python build.py --time-budget 300
+
+      - name: Gesammelte Daten speichern
+        run: |
+          git config user.name "insider-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Keine neuen Daten."
+          else
+            git commit -m "Daten-Update $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
