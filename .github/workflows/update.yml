@@ -4,7 +4,9 @@ name: Insider-Daten aktualisieren
 
 on:
   schedule:
-    - cron: "23 6 * * *"     # täglich 06:23 UTC = 07:23 Uhr Schweizer Winterzeit
+    - cron: "23 6 * * *"     # 07:23 Uhr Schweizer Zeit: neue Insider-Meldungen vom Vortag
+    - cron: "47 14 * * 1-5"  # 15:47 Uhr: Europa am Nachmittag, US-Börse eröffnet
+    - cron: "37 21 * * 1-5"  # 22:37 Uhr: nach US-Börsenschluss
   workflow_dispatch:          # erlaubt den Start von Hand (Actions → Run workflow)
 
 permissions:
