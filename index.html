@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#151410">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#151410; --panel:#1b1a16; --line:#2d2b25; --text:#efe9dd; --soft:#d6cfc1; --muted:#9f978a;
@@ -112,6 +112,85 @@ a.stat:hover{border-color:var(--soft)}
 .follow-add button{background:var(--cream);color:#16140f;border:0;border-radius:8px;padding:0 20px;font-weight:700;cursor:pointer}
 .hint{color:var(--muted);font-size:15px}
 .placeholder{margin-top:30px;padding:34px;border:1px dashed var(--line);border-radius:14px;color:var(--soft)}
+/* Startseite im Zeitungsstil */
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.kicker{font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.kicker .live{color:var(--muted);letter-spacing:.06em;text-transform:none;font-weight:500;margin-left:10px}
+.kicker .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
+.mast-top{display:flex;justify-content:space-between;gap:20px;color:var(--soft);font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.masthead{text-align:center;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:96px;line-height:1;letter-spacing:-.03em;margin:20px 0 26px;color:var(--cream)}
+.masthead .mark{display:block;width:30px;height:30px;margin:0 auto 6px;color:var(--gold)}
+.rule{height:3px;background:var(--cream);margin:0 0 20px}
+.banner{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-left:4px solid var(--gold);padding:14px 18px;font-size:17px}
+.banner p{margin:0;flex:1}
+.banner .cta{background:var(--cream);color:#16140f;text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:14px;padding:13px 18px;white-space:nowrap}
+.banner .x{background:none;border:0;color:var(--muted);font-size:22px;cursor:pointer;padding:0 4px}
+.mood{font-size:20px;color:var(--soft);padding:18px 0 22px;border-bottom:1px solid var(--line);margin:0}
+.front{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:36px;margin-top:32px}
+.front .side{border-left:1px solid var(--line);padding-left:36px}
+.lead-h{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:46px;line-height:1.1;letter-spacing:-.015em;margin:0 0 16px}
+.byline{display:flex;align-items:center;gap:12px;color:var(--soft);font-size:16px;margin-bottom:18px}
+.byline .logo{width:34px;height:34px}
+.byline i{font-family:"Source Serif 4",Georgia,serif;font-size:18px}
+.story p{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.55;margin:0 0 18px;color:#ece5d6}
+.side .item{padding:16px 0;border-bottom:1px solid var(--line)}
+.side .item a{text-decoration:none}
+.side .item .t{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:18px;line-height:1.35}
+.side .empty-names{font-family:"Source Serif 4",Georgia,serif;font-style:italic;color:var(--soft);font-size:19px;text-align:center;padding:30px 0 20px}
+.side .btn-ed{display:block;width:max-content;margin:0 auto;background:var(--cream);color:#16140f;text-decoration:none;font-weight:700;letter-spacing:.08em;padding:14px 24px}
+.strip-h{display:flex;align-items:center;gap:16px;margin:64px 0 18px}
+.strip-h .line{flex:1;height:1px;background:var(--line)}
+.strip-h .note{color:var(--muted);font-size:14px}
+.quotes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px}
+.quote .n{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.quote .v,.quote .c{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:19px}
+.quote .c{font-size:16px}
+.minute{margin-top:30px;border-left:3px solid var(--line);padding:6px 0 6px 32px}
+.minute h3{font-family:Fraunces,Georgia,serif;font-size:30px;margin:0 0 10px}
+.minute p{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:21px;line-height:1.55;margin:0 0 10px}
+.minute .src{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--soft);margin-top:12px}
+.news{display:grid;grid-template-columns:1fr 1fr;gap:0 52px}
+.news .n-item{padding:24px 0;border-bottom:1px solid var(--line)}
+.news .meta{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.news h4{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:25px;line-height:1.25;margin:8px 0 10px}
+.news h4 a{text-decoration:none}
+.news h4 a:hover{color:var(--gold)}
+.news p{color:var(--soft);font-size:17px;margin:0 0 12px}
+.news .go{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.bosses{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:44px;margin-top:8px}
+.boss-lead .lab{font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-top:40px}
+.boss-lead h3{font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1.12;margin:8px 0 18px}
+.boss-lead h3 a{text-decoration:none}
+.boss-lead p{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.55;margin:0 0 14px}
+.boss-lead .foot{font-size:14px;letter-spacing:.04em;color:var(--soft)}
+.blist .b{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.blist .b:hover .bn{color:var(--gold)}
+.blist .sq{grid-row:1/3;width:42px;height:42px;border-radius:6px;background:#2a2722;display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-weight:700;color:var(--muted);font-size:14px}
+.blist .bn{font-weight:700;font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blist .bv{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:20px;text-align:right}
+.blist .bp{color:var(--soft);font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blist .bs{font-family:"IBM Plex Mono",monospace;font-size:14px;text-align:right;white-space:nowrap}
+.explain{color:var(--soft);font-size:16px;margin-top:22px}
+.desk .d{display:flex;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.desk .d:first-of-type{border-top:1px solid var(--line)}
+.desk .d .body{flex:1}
+.desk .d .h{font-family:"IBM Plex Mono",monospace;font-size:21px;margin-top:6px}
+.desk .d .s{font-family:"Source Serif 4",Georgia,serif;font-style:italic;color:var(--soft);font-size:18px;margin-top:2px}
+.desk .d .open{color:var(--green);font-weight:700;letter-spacing:.1em;font-size:15px;white-space:nowrap}
+.desk .d:hover .open{text-decoration:underline}
+.acct{max-width:480px;margin-top:26px}
+.acct label{display:block;color:var(--soft);margin-bottom:8px}
+.acct input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:14px}
+@media (max-width:1100px){.quotes{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:900px){
+  .masthead{font-size:60px}
+  .front,.bosses,.news{grid-template-columns:1fr}
+  .front .side{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}
+  .lead-h{font-size:34px} .boss-lead h3{font-size:30px}
+  .story p,.boss-lead p,.minute p{font-size:18px}
+  .banner{flex-wrap:wrap}
+  .mast-top span:last-child{display:none}
+}
 .disclaimer{position:fixed;left:0;right:0;bottom:0;z-index:25;background:#1d1b17;border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:9px 20px;text-align:center}
 .scrim{display:none}
 
@@ -173,6 +252,7 @@ const ICONS = {
   account: '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="10" r="3.2"/><path d="M6.3 18.6a6.8 6.8 0 0 1 11.4 0"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  logo: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><path d="M12 12l5.5-5.5"/>',
   back: '<path d="M19 12H5M11 18l-6-6 6-6"/>'
 };
 const icon = (n, cls = "i") => `<svg class="${cls}" viewBox="0 0 24 24">${ICONS[n]}</svg>`;
@@ -294,25 +374,152 @@ function readHTML() {
   return `<h2 class="plain">Die Lage, ${dShort(today)}</h2>` +
     lines.map(l => `<div class="readline"><b>${esc(l.label)}:</b> ${l.html}</div>`).join("");
 }
-function refreshYourNames() { loadAll().then(() => { const el = document.getElementById("yourNames"); if (el) el.innerHTML = yourNamesText(); }); }
+function ago(iso) {
+  const mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (mins < 1) return "gerade eben";
+  if (mins < 60) return `vor ${mins} Min.`;
+  if (mins < 60 * 24) return `vor ${Math.round(mins / 60)} Std.`;
+  return dShort(iso);
+}
+function namesNewsHTML() {
+  const f = follows();
+  if (!f.length) return `<div class="empty-names">Sag Marktblick, welche Aktien du besitzt, dann siehst du hier deine Namen in den News.</div><a class="btn-ed" href="#following">MEINE AUSWAHL →</a>`;
+  const issuer = t => { const r = ALL && ALL.rows.find(x => x.ticker === t); return r ? r.issuer : ""; };
+  const items = [];
+  for (const t of f) {
+    let list = (DATA.names_news || {})[t];
+    if (!list) {
+      const w = (issuer(t).split(/[\s,.]+/)[0] || "");
+      const re = new RegExp(`\\b${t.replace(/[.\-]/g, "\\$&")}\\b` + (w.length >= 4 ? `|\\b${w.replace(/[^\w]/g, "")}\\b` : ""), "i");
+      list = (DATA.news || []).filter(n => re.test(n.title));
+    }
+    list.slice(0, 3).forEach(n => items.push({ t, ...n }));
+  }
+  if (!items.length) return `<div class="empty-names">Keine Nachrichten zu ${f.slice(0, 5).map(esc).join(", ")}${f.length > 5 ? " …" : ""} in den letzten Tagen.</div>`;
+  items.sort((a, b) => (b.time || "").localeCompare(a.time || ""));
+  return items.slice(0, 7).map(n => `<div class="item"><div class="meta kicker" style="font-size:12px">${esc(n.t)} · ${esc(n.source)}${n.time ? " · " + ago(n.time) : ""}</div>
+    <a href="${esc(n.link)}" target="_blank" rel="noopener"><div class="t">${esc(n.title)}</div></a></div>`).join("");
+}
+function refreshYourNames() { loadAll().then(() => {
+  const el = document.getElementById("yourNames"); if (el) el.innerHTML = yourNamesText();
+  const nn = document.getElementById("namesNews"); if (nn) nn.innerHTML = namesNewsHTML();
+}); }
 
 /* ---------- Seiten ---------- */
 const PAGES = {
   home() {
-    const c = DATA.counts;
-    return `<div class="page">
-      <p class="eyebrow">Übersicht</p>
-      <h1>Heute im Blick</h1>
-      <p class="lede">Was Insider in den letzten 30 Tagen mit ihrem eigenen Geld gemacht haben.</p>
-      <div class="stats">
-        <a class="stat" href="#insiders/buys"><div class="k">Käufe, 30 Tage</div><div class="v pos">${fmtCount(c.buys)}</div></a>
-        <a class="stat" href="#insiders/sells"><div class="k">Verkäufe, 30 Tage</div><div class="v neg">${fmtCount(c.sells)}</div></a>
-        <a class="stat" href="#insiders/flips"><div class="k">Seitenwechsel</div><div class="v">${fmtCount(c.flips)}</div></a>
-        <a class="stat" href="#following"><div class="k">Du folgst</div><div class="v">${follows().length}</div></a>
+    const D = DATA, st = D.story || {}, mk = D.markets || [];
+    const g = new Date(D.site.generated), h = new Date().getHours();
+    const hello = h < 5 ? "Gute Nacht" : h < 11 ? "Guten Morgen" : h < 17 ? "Guten Tag" : h < 23 ? "Guten Abend" : "Gute Nacht";
+    const name = store.get("name", "");
+    const wd = g.toLocaleDateString("de-CH", { weekday: "short" }).replace(".", "");
+    const timeStr = g.toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" });
+    const showBanner = !store.get("bannerClosed", false) && follows().length === 0;
+    setTimeout(() => { const x = document.getElementById("bannerX"); if (x) x.onclick = () => { store.set("bannerClosed", true); render(); }; }, 0);
+
+    // Hauptgeschichte: Der Markt in einer Minute
+    const lead = st.headline ? `
+      <h2 class="lead-h">${esc(st.headline)}</h2>
+      <div class="byline"><span class="logo">${icon("logo")}</span><i>Heute geschrieben von Marktblick · ${wd} ${dShort(D.site.generated)}</i><span>Aktualisiert ${timeStr}</span></div>
+      <div class="story">${(st.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join("")}</div>`
+      : `<h2 class="lead-h">Noch keine Marktdaten</h2><div class="story"><p>Sobald der nächste Lauf die Kurse geholt hat, steht hier die Zusammenfassung des Tages.</p></div>`;
+
+    const quoteHTML = x => {
+      let v, c;
+      const p = x.chg * 100;
+      if (x.kind === "yield") { v = x.last.toFixed(2) + "%"; const bp = Math.round((x.last - x.prev) * 100); c = `${bp > 0 ? "+" : bp < 0 ? "−" : "±"}${Math.abs(bp)} Bp`; }
+      else {
+        const dec = x.kind === "fx" ? 4 : x.kind === "pts" ? 2 : (x.kind === "usd" && x.last < 1000) ? 2 : 0;
+        v = (x.kind === "usd" ? "$" : "") + Number(x.last).toLocaleString("de-CH", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+        c = `${p > 0 ? "+" : p < 0 ? "−" : "±"}${Math.abs(p).toFixed(x.kind === "fx" ? 2 : 1)}%`;
+      }
+      const cls = x.kind === "yield" || x.kind === "pts" ? "flat" : p > 0 ? "pos" : p < 0 ? "neg" : "flat";
+      return `<div class="quote"><div class="n">${esc(x.name)}</div><div class="v">${v}</div><div class="c ${cls}">${c}</div></div>`;
+    };
+    const idx = mk.filter(x => x.group === "idx"), assets = mk.filter(x => x.group === "asset");
+    const lastDate = mk.length ? mk.map(x => x.date).sort().pop() : null;
+    const markets = mk.length ? `
+      <div class="strip-h"><span class="kicker">Märkte</span><span class="line"></span><span class="note">Schlusskurse${lastDate ? " bis " + dShort(lastDate) : ""}</span></div>
+      <div class="quotes">${idx.map(quoteHTML).join("")}</div>
+      <div class="strip-h"><span class="kicker">Rohstoffe, Zinsen &amp; Devisen</span><span class="line"></span></div>
+      <div class="quotes">${assets.map(quoteHTML).join("")}</div>` : "";
+
+    // Schlagzeilen
+    const news = (D.news || []).slice(0, 12);
+    const newsHTML = news.length ? `
+      <div class="strip-h"><span class="kicker">Schlagzeilen</span><span class="line"></span><span class="note">Originalartikel auf Englisch</span></div>
+      <div class="news">${news.map(n => `<div class="n-item">
+        <div class="meta">${esc(n.source)}${n.time ? " · " + ago(n.time) : ""}</div>
+        <h4><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></h4>
+        ${n.summary ? `<p>${esc(n.summary)}</p>` : ""}
+        <a class="go" href="${esc(n.link)}" target="_blank" rel="noopener">Zum Artikel ↗</a></div>`).join("")}</div>` : "";
+
+    // Chefs kaufen eigene Aktien
+    const B = D.bosses || [];
+    let bossHTML = "";
+    if (B.length) {
+      const b = B[0];
+      const since = b.since == null ? "" : ` · <span class="${b.since >= 0 ? "pos" : "neg"}">Aktie ${b.since >= 0 ? "+" : "−"}${Math.abs(Math.round(b.since * 100))}% seither</span>`;
+      bossHTML = `
+      <div class="strip-h"><span class="kicker">Chefs kaufen eigene Aktien</span><span class="note">Gesamter Markt · letzte 14 Tage</span><span class="line"></span></div>
+      <div class="bosses">
+        <div class="boss-lead">
+          <div class="lab">${esc(b.ticker)} · ${esc(b.issuer)}</div>
+          <h3><a href="#t/${encodeURIComponent(b.ticker)}">${esc(b.owner)}, ${esc(b.role)}, kaufte ${money(b.value)}</a></h3>
+          <p>${esc(b.story || "")}</p>
+          <div class="foot">Letzter Kauf ${dShort(b.filed)}${since} · aus den Meldungen der Firma · Tippen öffnet die Aktie</div>
+        </div>
+        <div class="blist">${B.slice(1).map(x => `<a class="b" href="#t/${encodeURIComponent(x.ticker)}">
+          <span class="sq">${esc(x.ticker.slice(0, 2))}</span>
+          <span class="bn">${esc(x.ticker)} · ${esc(x.issuer)}</span><span class="bv pos">${money(x.value)}</span>
+          <span class="bp">${esc(x.owner)} · ${esc(x.role)}</span>
+          <span class="bs">${dShort(x.filed)}${x.since == null ? "" : ` · <span class="${x.since >= 0 ? "pos" : "neg"}">seither ${x.since >= 0 ? "+" : "−"}${Math.abs(x.since * 100).toFixed(1)}%</span>`}</span></a>`).join("")}</div>
       </div>
-      ${readHTML()}
-      <div style="margin-top:34px">${bigBtn("#insiders", "Zu den Insidern", "btn-cream")}</div>
+      <p class="explain">Was du hier siehst: Firmenchefs, Manager und Verwaltungsräte, die in den letzten zwei Wochen mit ihrem eigenen Geld Aktien gekauft haben, über den ganzen US-Markt. Fonds und Grossaktionäre, die aufstocken, sind bewusst weggelassen – wer persönlich einen Check unterschreibt, ist das stärkere Signal. Ein Kauf ist einen Blick wert, aber keine Kopiervorlage.</p>`;
+    }
+
+    // Dein Schreibtisch
+    const m = Object.fromEntries(mk.map(x => [x.name, x]));
+    const gold = m["Gold"], silver = m["Silber"];
+    const arrow = x => x.chg >= 0 ? `<span class="pos">▲${(x.chg * 100).toFixed(2)}%</span>` : `<span class="neg">▼${Math.abs(x.chg * 100).toFixed(2)}%</span>`;
+    const desk = [
+      ["Metals Minute", gold ? `Gold $${Math.round(gold.last).toLocaleString("de-CH")} ${arrow(gold)}` : "Gold & Silber", silver ? `Silber $${silver.last.toFixed(2)} ${silver.chg >= 0 ? "▲" : "▼"}${Math.abs(silver.chg * 100).toFixed(2)}%` : "Kurse, Charts und Verhältnisse", "#metals"],
+      ["Insider Radar", `${fmtCount(D.counts.buys)} Käufe, 30 Tage`, `${fmtCount(D.counts.flips)} Insider haben die Seite gewechselt`, "#insiders"],
+      ["Following", `${follows().length} ${follows().length === 1 ? "Firma" : "Firmen"} im Blick`, "Insider-Bewegungen deiner Namen", "#following"],
+      ["Stock Radar", "Watchlist & Ausbrüche", "Kommt als Nächstes", "#stocks"],
+      ["Funds", "Was die grossen Fonds tun", "Kommt später", "#funds"]
+    ];
+    const deskHTML = `
+      <div class="strip-h"><span class="kicker">Dein Schreibtisch<span class="live"><span class="dot"></span>Stand ${timeStr}</span></span><span class="line"></span></div>
+      <div class="desk">${desk.map(([k, h, s, href]) => `<a class="d" href="${href}"><div class="body"><div class="kicker">${k}</div><div class="h">${h}</div><div class="s">${s}</div></div><span class="open">ÖFFNEN →</span></a>`).join("")}</div>`;
+
+    return `<div class="page">
+      <div class="mast-top"><span>${hello}${name ? ", " + esc(name) : ""}</span><span>Stand ${dShort(D.site.generated)}, ${timeStr}</span></div>
+      <div class="masthead">${esc(D.site.name)}</div>
+      <div class="rule"></div>
+      ${showBanner ? `<div class="banner"><p>Sag Marktblick, welche Aktien du besitzt, und die Startseite zeigt dir deine Namen in den News. Dauert 30 Sekunden.</p><a class="cta" href="#following">MEINE NAMEN</a><button class="x" id="bannerX" aria-label="Schliessen">×</button></div>` : ""}
+      ${st.mood ? `<p class="mood">${esc(st.mood)}</p>` : ""}
+      <div class="front">
+        <div>${lead}</div>
+        <aside class="side"><div class="kicker">Deine Namen in den News</div><div id="namesNews">${namesNewsHTML()}</div></aside>
+      </div>
+      ${markets}
+      ${newsHTML}
+      ${bossHTML}
+      ${deskHTML}
     </div>`;
+  },
+
+  account() {
+    setTimeout(() => {
+      const f = document.getElementById("acctForm");
+      if (f) f.onsubmit = e => { e.preventDefault(); store.set("name", document.getElementById("acctName").value.trim()); store.set("bannerClosed", false); location.hash = "#home"; };
+    }, 0);
+    return `<div class="page"><p class="eyebrow">Account</p><h1>Dein Konto</h1>
+      <p class="lede">Diese Einstellungen gelten nur in diesem Browser.</p>
+      <form class="acct" id="acctForm"><label for="acctName">Wie soll dich Marktblick begrüssen?</label>
+      <input id="acctName" value="${esc(store.get("name", ""))}" placeholder="Dein Vorname" maxlength="40">
+      <button class="btn-cream" style="width:auto">Speichern</button></form></div>`;
   },
 
   insiders() {
@@ -487,7 +694,8 @@ async function render() {
     else if (sec === "insiders") html = PAGES.insiders();
     else if (sec === "t" && arg) html = await PAGES.ticker(arg.toUpperCase());
     else if (sec === "following") html = await PAGES.following();
-    else if (["metals", "stocks", "funds", "research", "support", "account"].includes(sec)) html = PAGES.placeholder(sec);
+    else if (sec === "account") html = PAGES.account();
+    else if (["metals", "stocks", "funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
     else html = PAGES.notfound();
   } catch (e) {
     console.error(e);

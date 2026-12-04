@@ -80,6 +80,28 @@ FAMOUS = [
     ("Thiel", r"\bTHIEL PETER"),
 ]
 
+# Startseite: Indizes und weitere Märkte (Anzeigename, Yahoo-Symbol, Art)
+INDICES = [
+    ("S&P 500", "^GSPC", "idx"), ("Nasdaq", "^IXIC", "idx"), ("Dow", "^DJI", "idx"),
+    ("SMI", "^SSMI", "idx"), ("DAX", "^GDAXI", "idx"), ("FTSE 100", "^FTSE", "idx"),
+    ("Nikkei", "^N225", "idx"), ("Hang Seng", "^HSI", "idx"),
+]
+ASSETS = [
+    ("Gold", "GC=F", "usd"), ("Silber", "SI=F", "usd"), ("Öl (WTI)", "CL=F", "usd"),
+    ("US 10J", "^TNX", "yield"), ("VIX", "^VIX", "pts"), ("USD/CHF", "USDCHF=X", "fx"),
+    ("EUR/CHF", "EURCHF=X", "fx"), ("Bitcoin", "BTC-USD", "usd"),
+]
+# Nachrichtenquellen (RSS). Fällt eine aus, wird sie einfach übersprungen.
+NEWS_FEEDS = [
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"),
+    ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"),
+    ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
+    ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
+]
+TICKER_NEWS_URL = "https://feeds.finance.yahoo.com/rss/2.0/headline?s={t}&region=US&lang=en-US"
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
 MONTHS_SHORT = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sep.", "Okt.", "Nov.", "Dez."]
 MONTHS_LONG = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
                "September", "Oktober", "November", "Dezember"]
@@ -868,6 +890,30 @@ def analyze(store: Store, asof: dt.date, following: list[str], prices_fn=None) -
                 score += 0.8
             sells.append(dict(item, tags=tags, score=score))
 
+    # Chefs kaufen eigene Aktien: Officers/Directors, letzte 14 Tage, ohne Fonds und Grossaktionäre
+    boss_from = (asof - dt.timedelta(days=13)).isoformat()
+    bosses = []
+    for p in positions:
+        r = p["rec"]
+        if p["code"] != "P" or p["last"] < boss_from or p["value"] < 100_000:
+            continue
+        if not (r["off"] or r["dir"]) or ENTITY_RE.search(r["owner"]) or "&" in r["owner"]:
+            continue
+        b = base(p)
+        b["leader"] = any(x in LEADERS for x in role_parts(r))
+        b["first_buy"] = not any(h["code"] == "P" for h in by_key[(p["owner_cik"], p["ticker"])] if h["filed"] < p["first"])
+        bosses.append(b)
+    bosses.sort(key=lambda x: -x["value"])
+    bosses = bosses[:7]
+    if bosses:
+        b = bosses[0]
+        n = b["filings"]
+        how = "in einer einzigen Transaktion" if n == 1 else f"verteilt auf {n} Meldungen"
+        first = " Es ist der erste Kauf dieser Person in unseren Daten." if b["first_buy"] else ""
+        b["story"] = (f"{b['owner']} ({b['role']}) hat {money(b['value'])} aus der eigenen Tasche in Aktien von "
+                      f"{b['issuer']} gesteckt, {how}. Unter allen Firmenchefs, Managern und Verwaltungsräten "
+                      f"in den USA ist das der grösste Kauf am offenen Markt der letzten zwei Wochen.{first}")
+
     def top(items):
         seen, out = set(), []
         for it in sorted(items, key=lambda x: -x["score"]):
@@ -939,8 +985,249 @@ def analyze(store: Store, asof: dt.date, following: list[str], prices_fn=None) -
         "asof": asof_s, "window_start": win_start, "history_start": hist_start,
         "counts": {"buys": n_buys, "sells": n_sells, "flips": len(flips)},
         "read": read, "buys": top(buys), "sells": top(sells), "flips": flips[:FEATURED],
-        "clusters": clusters, "all": all_pos, "all_flips": flips, "quotes": quotes, "trades": trades,
+        "clusters": clusters, "bosses": bosses, "all": all_pos, "all_flips": flips, "quotes": quotes, "trades": trades,
     }
+
+
+# ----------------------------------------------------------------------------
+# Startseite: Märkte, Nachrichten, "Der Markt in einer Minute"
+# ----------------------------------------------------------------------------
+def get_markets() -> list[dict]:
+    """Letzter und vorheriger Schlusskurs für Indizes, Rohstoffe, Zinsen, Währungen."""
+    try:
+        import pandas as pd
+        import yfinance as yf
+    except ImportError:
+        return []
+    items = [(n, s, k, "idx") for n, s, k in INDICES] + [(n, s, k, "asset") for n, s, k in ASSETS]
+    try:
+        df = yf.download([s for _, s, _, _ in items], period="15d", auto_adjust=False,
+                         progress=False, group_by="ticker", threads=True)
+    except Exception as e:
+        log(f"Marktdaten nicht verfügbar: {e}")
+        return []
+    out = []
+    for name, sym, kind, group in items:
+        try:
+            col = df[sym]["Close"] if isinstance(df.columns, pd.MultiIndex) else df["Close"]
+            s = col.dropna()
+            if len(s) < 2:
+                continue
+            last, prev = float(s.iloc[-1]), float(s.iloc[-2])
+            if kind == "yield" and last > 20:   # ältere Yahoo-Notation (Rendite × 10)
+                last, prev = last / 10, prev / 10
+            out.append({"name": name, "sym": sym, "kind": kind, "group": group, "last": round(last, 4),
+                        "prev": round(prev, 4), "chg": round(last / prev - 1, 6) if prev else 0.0,
+                        "date": s.index[-1].strftime("%Y-%m-%d")})
+        except (KeyError, TypeError, ValueError):
+            pass
+    log(f"Marktdaten: {len(out)} Werte")
+    return out
+
+
+def _clean_text(s: str, limit: int = 240) -> str:
+    import html as _html
+    s = _html.unescape(re.sub(r"<[^>]+>", " ", _html.unescape(s or "")))
+    s = " ".join(s.split())
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:–-") + " …"
+    return s
+
+
+def _parse_date(s: str):
+    from email.utils import parsedate_to_datetime
+    s = (s or "").strip()
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        try:
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(dt.timezone.utc)
+
+
+def parse_feed(blob: bytes, source: str) -> list[dict]:
+    try:
+        root = ET.fromstring(blob)
+    except ET.ParseError:
+        return []
+    A = "{http://www.w3.org/2005/Atom}"
+    out = []
+    entries = root.findall(".//item") or root.findall(f".//{A}entry")
+    for it in entries:
+        title = _t(it, "title") or _t(it, f"{A}title")
+        link = _t(it, "link")
+        if not link:
+            el = it.find(f"{A}link")
+            link = el.get("href", "") if el is not None else ""
+        desc = _t(it, "description") or _t(it, f"{A}summary") or _t(it, f"{A}content")
+        date = _parse_date(_t(it, "pubDate") or _t(it, f"{A}updated") or _t(it, f"{A}published"))
+        if title and link.startswith("http"):
+            out.append({"title": _clean_text(title, 160), "summary": _clean_text(desc), "link": link,
+                        "source": source, "time": date.isoformat(timespec="minutes") if date else ""})
+    return out
+
+
+def get_news(following: list[str], issuers: dict[str, str]) -> tuple[list[dict], dict[str, list[dict]]]:
+    try:
+        import requests
+    except ImportError:
+        return [], {}
+    s = requests.Session()
+    s.headers.update({"User-Agent": BROWSER_UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+
+    def fetch(url):
+        try:
+            r = s.get(url, timeout=20)
+            return r.content if r.status_code == 200 else None
+        except requests.RequestException:
+            return None
+
+    items = []
+    for source, url in NEWS_FEEDS:
+        blob = fetch(url)
+        got = parse_feed(blob, source) if blob else []
+        log(f"  Nachrichten {source}: {len(got)}")
+        items += got
+    now = dt.datetime.now(dt.timezone.utc)
+
+    def fresh(lst, hours):
+        seen, out = set(), []
+        for it in sorted(lst, key=lambda x: x["time"], reverse=True):
+            key = re.sub(r"\W+", "", it["title"].lower())[:80]
+            if key in seen:
+                continue
+            seen.add(key)
+            if it["time"] and (now - dt.datetime.fromisoformat(it["time"])).total_seconds() > hours * 3600:
+                continue
+            out.append(it)
+        return out
+
+    news = fresh(items, 48)[:16]
+
+    names = {}
+    for t in following[:20]:
+        blob = fetch(TICKER_NEWS_URL.format(t=t))
+        got = parse_feed(blob, "Yahoo Finance") if blob else []
+        word = _issuer_word(issuers.get(t, ""))
+        pat = re.compile(rf"\b{re.escape(t)}\b" + (rf"|\b{re.escape(word)}\b" if word else ""), re.I)
+        got += [dict(it) for it in items if pat.search(it["title"])]
+        lst = fresh(got, 24 * 7)[:4]
+        if lst:
+            names[t] = lst
+    return news, names
+
+
+def _issuer_word(issuer: str) -> str:
+    w = re.split(r"[\s,.]+", issuer.strip())[0] if issuer else ""
+    return w if len(w) >= 4 and w.upper() not in {"THE", "FIRST", "UNITED", "AMERICAN", "GLOBAL"} else ""
+
+
+def fmt_num(x: float, dec: int = 0) -> str:
+    return f"{x:,.{dec}f}".replace(",", "’")
+
+
+def pct2(p: float) -> str:
+    s = f"{abs(p) * 100:.2f}%"
+    return ("+" if p > 0 else "−" if p < 0 else "±") + s
+
+
+def market_story(markets: list[dict], bosses: list[dict], res_read: list[dict]) -> dict:
+    m = {x["name"]: x for x in markets}
+    if not m:
+        return {}
+
+    def move(x, big=0.02, mid=0.005):
+        c = x["chg"]
+        if c >= big:
+            return "springt"
+        if c <= -big:
+            return "bricht ein" if c <= -0.04 else "fällt deutlich"
+        if c >= mid:
+            return "steigt"
+        if c <= -mid:
+            return "fällt"
+        return "leicht im Plus" if c > 0 else "leicht im Minus" if c < 0 else "unverändert"
+
+    # Schlagzeile: die zwei auffälligsten Bewegungen
+    cands = [m[n] for n in ("S&P 500", "Nasdaq", "Dow", "SMI", "DAX", "Gold", "Silber", "Öl (WTI)", "Bitcoin") if n in m]
+    weight = lambda x: abs(x["chg"]) * (1.6 if x["group"] == "idx" else 1.0) * (0.5 if x["name"] == "Bitcoin" else 1)
+    top2 = sorted(cands, key=weight, reverse=True)[:2]
+    parts = []
+    for x in top2:
+        mv = move(x)
+        parts.append(f"{x['name']} {mv}" + (f" {abs(x['chg']) * 100:.1f}%" if abs(x["chg"]) >= 0.005 else ""))
+    headline = ", ".join(parts)
+
+    def verb(x):
+        c = x["chg"]
+        if abs(c) < 0.001:
+            return "blieb nahezu unverändert"
+        return f"{'stieg' if c > 0 else 'fiel'} um {abs(c) * 100:.2f}%"
+
+    paras = []
+    us = [m[n] for n in ("S&P 500", "Dow", "Nasdaq") if n in m]
+    if us:
+        ups = sum(x["chg"] > 0 for x in us)
+        intro = ("Die US-Börsen legten zu" if ups == len(us) else
+                 "Die US-Börsen gaben nach" if ups == 0 else "Die US-Börsen gingen getrennte Wege")
+        p = intro + ": " + ", ".join(f"{x['name']} {pct2(x['chg'])} auf {fmt_num(x['last'], 2)}" for x in us) + "."
+        eu = [m[n] for n in ("SMI", "DAX", "FTSE 100") if n in m]
+        if eu:
+            p += " Europa: " + ", ".join(f"{x['name']} {pct2(x['chg'])}" for x in eu) + "."
+        asia = [m[n] for n in ("Nikkei", "Hang Seng") if n in m]
+        if asia:
+            p += " Asien: " + ", ".join(f"{x['name']} {pct2(x['chg'])}" for x in asia) + "."
+        paras.append(p)
+    p = []
+    if "Gold" in m:
+        g = m["Gold"]
+        p.append(f"Gold {verb(g)} auf ${fmt_num(g['last'], 2)}")
+        if "Silber" in m:
+            s_ = m["Silber"]
+            p[-1] += f", Silber {verb(s_)} auf ${fmt_num(s_['last'], 2)}"
+        p[-1] += "."
+    if "Öl (WTI)" in m:
+        o = m["Öl (WTI)"]
+        p.append(f"Ein Fass Öl (WTI) kostet ${fmt_num(o['last'], 2)} ({pct2(o['chg'])}).")
+    if "US 10J" in m:
+        y = m["US 10J"]
+        bp = round((y["last"] - y["prev"]) * 100)
+        p.append(f"Die Rendite zehnjähriger US-Staatsanleihen liegt bei {y['last']:.2f}% "
+                 f"({'+' if bp > 0 else '−' if bp < 0 else '±'}{abs(bp)} Basispunkte).")
+    if "VIX" in m:
+        v = m["VIX"]["last"]
+        lvl = "tief" if v < 14 else "moderat" if v < 20 else "erhöht" if v < 30 else "hoch"
+        p.append(f"Der VIX steht bei {v:.1f}, die erwartete Schwankung ist damit {lvl}.")
+    if "USD/CHF" in m:
+        p.append(f"Ein Dollar kostet {m['USD/CHF']['last']:.4f} Franken.")
+    if p:
+        paras.append(" ".join(p))
+    if bosses:
+        b = bosses[0]
+        paras.append(f"Bei den Insidern sticht {b['owner']} heraus: {b['role']} bei {b['issuer']}, "
+                     f"{money(b['value'])} aus eigener Tasche in den letzten zwei Wochen.")
+
+    # Stimmungszeile
+    idx = [x for x in markets if x["group"] == "idx"]
+    ups = sum(x["chg"] > 0 for x in idx)
+    if not idx:
+        tone = "Märkte"
+    elif ups >= 0.75 * len(idx):
+        tone = "Märkte überwiegend fester"
+    elif ups <= 0.25 * len(idx):
+        tone = "Märkte überwiegend schwächer"
+    else:
+        tone = "Märkte ausgeglichen"
+    vix = m.get("VIX", {}).get("last")
+    if vix:
+        tone += " – Volatilität " + ("tief" if vix < 14 else "moderat" if vix < 20 else "erhöht" if vix < 30 else "hoch")
+    return {"headline": headline, "paragraphs": paras, "mood": tone + "."}
 
 
 # ----------------------------------------------------------------------------
@@ -963,7 +1250,7 @@ def r4(x):
     return None if x is None else round(x, 4)
 
 
-def write_site(res: dict, following: list[str], now: dt.datetime, history_from: str):
+def write_site(res: dict, following: list[str], now: dt.datetime, history_from: str, home: dict | None = None):
     if os.path.isdir(OUT_DIR):
         shutil.rmtree(OUT_DIR)
     os.makedirs(os.path.join(OUT_DIR, "t"))
@@ -988,7 +1275,9 @@ def write_site(res: dict, following: list[str], now: dt.datetime, history_from: 
         "counts": res["counts"], "read": res["read"],
         "buys": clean(res["buys"]), "sells": clean(res["sells"]), "flips": clean(res["flips"]),
         "clusters": clean(res["clusters"]), "following": following,
+        "bosses": clean(res.get("bosses", [])),
     }
+    data.update(home or {})
     dump(os.path.join(OUT_DIR, "data.json"), data)
 
     # Alle Positionen der letzten 30 Tage (für die vollständigen Listen und "Following")
@@ -1055,8 +1344,24 @@ def main(argv=None):
     asof = min(dt.date.fromisoformat(latest), today)
     following = read_following()
     res = analyze(store, asof, following)
+
+    # Startseite: Märkte und Nachrichten (Fehler hier dürfen den Rest nie stoppen)
+    home = {"markets": [], "news": [], "names_news": {}, "story": {}}
+    try:
+        home["markets"] = get_markets()
+    except Exception as e:
+        log(f"Marktdaten übersprungen: {e}")
+    try:
+        issuers = {x["ticker"]: x["issuer"] for x in res["all"]}
+        for r in res["trades"]:
+            issuers.setdefault(r["ticker"], r["issuer"])
+        home["news"], home["names_news"] = get_news(following, issuers)
+    except Exception as e:
+        log(f"Nachrichten übersprungen: {e}")
+    home["story"] = market_story(home["markets"], res.get("bosses", []), res["read"])
+
     earliest = min((r["filed"] for r in store.all()), default=asof.isoformat())
-    write_site(res, following, now, max(earliest, hist_start.isoformat()))
+    write_site(res, following, now, max(earliest, hist_start.isoformat()), home)
     log(f"Fertig in {(time.monotonic() - start) / 60:.1f} Minuten. Stand: {asof}")
 
 
