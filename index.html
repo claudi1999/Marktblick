@@ -191,6 +191,66 @@ a.stat:hover{border-color:var(--soft)}
   .banner{flex-wrap:wrap}
   .mast-top span:last-child{display:none}
 }
+/* Spot-Preise in der Seitenleiste */
+.spot{margin-top:auto;border-top:1px solid var(--line);padding:14px 20px 6px}
+.spot .kicker{font-size:12px;margin-bottom:6px}
+.spot a{display:grid;grid-template-columns:1fr auto;padding:7px 0;text-decoration:none;font-size:15px}
+.spot .sv{font-weight:600;text-align:right}
+.spot .sc{grid-column:2;text-align:right;font-size:13px}
+.spot + .nav-foot{margin-top:0}
+body.collapsed .spot{display:none}
+
+/* Metals */
+.metals{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:44px}
+.metals .side{border-left:1px solid var(--line);padding-left:36px}
+.col-kicker{color:var(--gold);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px}
+.col-h{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:50px;line-height:1.08;letter-spacing:-.015em;margin:8px 0 14px}
+.col-dek{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:22px;line-height:1.45;color:var(--soft);margin:0 0 18px}
+.col-by{display:flex;align-items:center;gap:12px;color:var(--soft);font-size:15px;margin-bottom:24px}
+.col-by .logo{width:40px;height:40px}
+.col-by b{color:var(--text)}
+.mnews{margin:10px 0 0;padding:0;list-style:none}
+.mnews li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.mnews a{text-decoration:none;font-weight:600}
+.mnews a:hover{color:var(--gold)}
+.mnews span{color:var(--muted);font-size:13px;margin-left:6px}
+.col-foot{color:var(--soft);font-size:15px;margin:26px 0 0;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.archive a{display:block;padding:8px 0;text-decoration:none}
+.archive a b{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:20px}
+.archive a span{color:var(--muted);font-size:15px}
+.archive a:hover b{color:var(--gold)}
+table.perf{width:100%;border-collapse:collapse;font-size:15px}
+table.perf th{text-align:right;color:var(--muted);font-weight:500;font-size:13px;padding:8px 6px;border-bottom:1px solid var(--line)}
+table.perf th:first-child,table.perf td:first-child{text-align:left}
+table.perf td{text-align:right;padding:10px 6px;border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:14px;white-space:nowrap}
+table.perf td:first-child{font-family:Inter,sans-serif;font-size:15px;font-weight:600}
+.mod{padding:26px 0;border-bottom:1px solid var(--line)}
+.mod:first-child{padding-top:0}
+.mod h3{font-family:Fraunces,Georgia,serif;font-size:25px;line-height:1.2;margin:0 0 4px}
+.mod .sub{color:var(--soft);font-size:15px;margin-bottom:10px}
+.mod .cap{font-size:16px;margin:8px 0 14px}
+.why{border-left:3px solid var(--gold);background:#1d1b16;padding:14px 18px}
+.why .k{color:var(--gold);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px;margin-bottom:6px}
+.why p{font-family:"Source Serif 4",Georgia,serif;font-size:18px;line-height:1.5;margin:0}
+.chart{position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .ax{font-family:"IBM Plex Mono",monospace;font-size:10px;fill:var(--muted)}
+.chart .tip{position:absolute;pointer-events:none;background:#24221c;border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:13px;white-space:nowrap;display:none;z-index:5}
+.chart .tip b{display:block;font-weight:600;color:var(--soft);font-size:12px}
+.chart .tip .sw{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden;margin-bottom:8px}
+.toggle button{background:none;border:0;padding:5px 11px;font-size:13px;cursor:pointer;color:var(--soft)}
+.toggle button.on{background:var(--cream);color:#16140f;font-weight:600}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-bottom:6px}
+.legend i{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:3px;margin-right:6px}
+.spotline{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--soft);line-height:1.7}
+@media (max-width:900px){
+  .metals{grid-template-columns:minmax(0,1fr)}
+  .perfwrap{overflow-x:auto}
+  .metals .side{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:24px}
+  .col-h{font-size:34px} .col-dek{font-size:19px}
+  table.perf .hide-m{display:none}
+}
 .disclaimer{position:fixed;left:0;right:0;bottom:0;z-index:25;background:#1d1b17;border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:9px 20px;text-align:center}
 .scrim{display:none}
 
@@ -230,6 +290,7 @@ a.stat:hover{border-color:var(--soft)}
   <nav class="sidebar" id="sidebar" aria-label="Hauptnavigation">
     <div class="collapse"><button id="collapseBtn" aria-label="Seitenleiste ein- und ausklappen"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>
     <div class="nav" id="navMain"></div>
+    <div class="spot" id="spot"></div>
     <div class="nav nav-foot" id="navFoot"></div>
   </nav>
   <div class="scrim" id="scrim"></div>
@@ -452,7 +513,8 @@ const PAGES = {
         <div class="meta">${esc(n.source)}${n.time ? " · " + ago(n.time) : ""}</div>
         <h4><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></h4>
         ${n.summary ? `<p>${esc(n.summary)}</p>` : ""}
-        <a class="go" href="${esc(n.link)}" target="_blank" rel="noopener">Zum Artikel ↗</a></div>`).join("")}</div>` : "";
+        <a class="go" href="${esc(n.link)}" target="_blank" rel="noopener">Zum Artikel ↗</a></div>`).join("")}</div>
+      ${bigBtn("#news", "Ältere Schlagzeilen, letzte 14 Tage")}` : "";
 
     // Chefs kaufen eigene Aktien
     const B = D.bosses || [];
@@ -679,11 +741,281 @@ function wireList(src, kind) {
   draw();
 }
 
+/* ---------- Charts (SVG, ohne Bibliothek) ---------- */
+const CHARTS = {};
+const C_LINE = "#efe6d4", C_GOLD = "#c9922e", C_BLUE = "#2e93d6", C_ROSE = "#d9637c";
+let chartSeq = 0;
+function lineChart(o) {
+  const id = "c" + (++chartSeq), W = 420, H = o.h || 170, pl = 4, pr = 10, pt = o.peak ? 24 : 12, pb = 22;
+  const base = o.series[0].pts;
+  if (!base || base.length < 2) return `<div class="hint">Keine Daten.</div>`;
+  const dates = base.map(p => p[0]);
+  const maps = o.series.map(s => new Map(s.pts.map(p => [p[0], p[1]])));
+  let lo = Infinity, hi = -Infinity;
+  maps.forEach(m => dates.forEach(d => { const v = m.get(d); if (v != null) { lo = Math.min(lo, v); hi = Math.max(hi, v); } }));
+  if (o.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+  const pad = (hi - lo) * 0.06 || 1; lo -= pad; hi += pad;
+  const X = i => pl + (W - pl - pr) * i / (dates.length - 1);
+  const Y = v => pt + (H - pt - pb) * (1 - (v - lo) / (hi - lo));
+  let svg = "";
+  if (o.zero) svg += `<line x1="${pl}" x2="${W - pr}" y1="${Y(0)}" y2="${Y(0)}" stroke="#4a463e" stroke-width="1"/>`;
+  if (o.refLast) { const y = Y(base[base.length - 1][1]); svg += `<line x1="${pl}" x2="${W - pr}" y1="${y}" y2="${y}" stroke="#6b665c" stroke-width="1" stroke-dasharray="2 4"/>`; }
+  o.series.forEach((s, k) => {
+    let d = "", pen = false;
+    dates.forEach((dd, i) => { const v = maps[k].get(dd); if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; });
+    svg += `<path d="${d}" fill="none" stroke="${s.color || C_LINE}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const last = [...dates].reverse().find(dd => maps[k].get(dd) != null);
+    if (last) svg += `<circle cx="${X(dates.indexOf(last))}" cy="${Y(maps[k].get(last))}" r="4" fill="${s.color || C_LINE}" stroke="#151410" stroke-width="2"/>`;
+    if (o.labels && last) svg += `<text x="${W - pr + 6}" y="${Y(maps[k].get(last)) + 4}" class="ax" style="fill:var(--soft)">${esc(s.short || s.name)}</text>`;
+  });
+  if (o.peak) {
+    let bi = 0; base.forEach((p, i) => { if (p[1] > base[bi][1]) bi = i; });
+    const x = X(bi), y = Y(base[bi][1]), lab = `${o.fmt(base[bi][1])} · ${dShort(base[bi][0])}`;
+    const anchor = x > W * 0.7 ? "end" : x < W * 0.2 ? "start" : "middle";
+    svg += `<circle cx="${x}" cy="${y}" r="4" fill="${C_GOLD}"/><text x="${anchor === "end" ? x - 6 : anchor === "start" ? x + 6 : x}" y="${y - 9}" text-anchor="${anchor}" class="ax" style="fill:${C_GOLD}">${lab}</text>`;
+  }
+  const span = (new Date(dates[dates.length - 1]) - new Date(dates[0])) / 864e5;
+  const nT = 6;
+  for (let t = 0; t < nT; t++) {
+    const i = Math.round(t * (dates.length - 1) / (nT - 1)), d = new Date(dates[i]);
+    const lab = span > 800 ? d.getFullYear() : span > 120 ? MS[d.getMonth()] : `${d.getDate()}. ${MS[d.getMonth()]}`;
+    svg += `<text x="${X(i)}" y="${H - 4}" text-anchor="${t === 0 ? "start" : t === nT - 1 ? "end" : "middle"}" class="ax">${lab}</text>`;
+  }
+  svg += `<line class="hx" x1="0" x2="0" y1="${pt}" y2="${H - pb}" stroke="#8a8476" stroke-width="1" style="display:none"/>`;
+  svg += `<rect class="hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/>`;
+  CHARTS[id] = { o, dates, maps, X, Y, W };
+  return `<div class="chart" id="${id}"><svg viewBox="0 0 ${o.labels ? W + 46 : W} ${H}" role="img" aria-label="${esc(o.title || "Chart")}">${svg}</svg><div class="tip"></div></div>`;
+}
+function wireCharts(root = document) {
+  root.querySelectorAll(".chart").forEach(el => {
+    const c = CHARTS[el.id]; if (!c || el.dataset.wired) return; el.dataset.wired = 1;
+    const svg = el.querySelector("svg"), tip = el.querySelector(".tip"), hx = el.querySelector(".hx");
+    const move = ev => {
+      const r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal.width;
+      const px = ((ev.touches ? ev.touches[0].clientX : ev.clientX) - r.left) * vb / r.width;
+      let i = Math.round((px - c.X(0)) / (c.X(1) - c.X(0))); i = Math.max(0, Math.min(c.dates.length - 1, i));
+      const d = c.dates[i];
+      hx.setAttribute("x1", c.X(i)); hx.setAttribute("x2", c.X(i)); hx.style.display = "";
+      tip.innerHTML = `<b>${dLong(d)}</b>` + c.o.series.map((s, k) => { const v = c.maps[k].get(d); return v == null ? "" : `<div><span class="sw" style="background:${s.color || C_LINE}"></span>${c.o.series.length > 1 ? esc(s.short || s.name) + ": " : ""}${c.o.fmt(v)}</div>`; }).join("");
+      tip.style.display = "block";
+      const left = c.X(i) * r.width / vb;
+      tip.style.left = Math.min(Math.max(left - tip.offsetWidth / 2, 0), r.width - tip.offsetWidth) + "px";
+      tip.style.top = "-8px";
+    };
+    const leave = () => { tip.style.display = "none"; hx.style.display = "none"; };
+    svg.addEventListener("mousemove", move); svg.addEventListener("touchmove", move, { passive: true });
+    svg.addEventListener("mouseleave", leave); svg.addEventListener("touchend", leave);
+  });
+}
+function gauge(idx) {
+  const cx = 130, cy = 120, r = 96;
+  const pt = a => [cx + r * Math.cos(a * Math.PI / 180), cy - r * Math.sin(a * Math.PI / 180)];
+  const arc = (a1, a2, col) => { const [x1, y1] = pt(a1), [x2, y2] = pt(a2); return `<path d="M${x1} ${y1} A${r} ${r} 0 0 1 ${x2} ${y2}" fill="none" stroke="${col}" stroke-width="18"/>`; };
+  const th = 180 * idx, [nx, ny] = [cx + (r - 16) * Math.cos(th * Math.PI / 180), cy - (r - 16) * Math.sin(th * Math.PI / 180)];
+  return `<svg viewBox="0 0 260 168" style="max-width:300px;display:block;margin:0 auto" role="img" aria-label="Positionierung der Hedgefonds">
+    ${arc(180, 122, "#e0675b")}${arc(119, 61, "#3a3731")}${arc(58, 0, "#3fb5a3")}
+    <line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="#efe6d4" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="${cx}" cy="${cy}" r="6" fill="#efe6d4"/>
+    <text x="22" y="148" class="ax" style="fill:var(--soft);font-family:Inter;font-size:11px">Alle haben</text><text x="22" y="161" class="ax" style="fill:var(--soft);font-family:Inter;font-size:11px">schon gekauft</text>
+    <text x="238" y="148" text-anchor="end" class="ax" style="fill:var(--soft);font-family:Inter;font-size:11px">Alle haben</text><text x="238" y="161" text-anchor="end" class="ax" style="fill:var(--soft);font-family:Inter;font-size:11px">schon verkauft</text></svg>`;
+}
+const why = t => `<div class="why"><div class="k">Was du hier siehst.</div><p>${t}</p></div>`;
+const fUsd = (v, dec = 2) => "$" + Number(v).toLocaleString("de-CH", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+const sp = (x, dec = 1) => x == null ? "–" : `<span class="${x > 0 ? "pos" : x < 0 ? "neg" : "flat"}">${x > 0 ? "+" : x < 0 ? "−" : "±"}${Math.abs(x * 100).toFixed(dec)}%</span>`;
+const cut = (pts, days) => { if (!pts || !pts.length) return []; const end = new Date(pts[pts.length - 1][0]); end.setDate(end.getDate() - days); const s = end.toISOString().slice(0, 10); return pts.filter(p => p[0] >= s); };
+
+function renderSpot() {
+  const el = document.getElementById("spot"); if (!el) return;
+  const s = (DATA.spot || []).filter(x => ["Gold", "Silber", "Kupfer"].includes(x.name));
+  if (!s.length) { el.style.display = "none"; return; }
+  el.innerHTML = `<div class="kicker">Spot-Preise</div>` + s.map(x => `<a href="#metals"><span>${esc(x.name)}</span><span class="sv">${fUsd(x.last, 2)}</span><span class="sc">${sp(x.chg, 2)}</span></a>`).join("");
+}
+
+let METALS = null;
+PAGES.metals = async function (arg) {
+  if (!METALS) { const r = await fetch("metals.json", { cache: "no-cache" }); if (!r.ok) throw new Error("metals.json fehlt"); METALS = await r.json(); }
+  const M = METALS, ch = M.charts || {};
+  const col = arg && M.archive_full && M.archive_full[arg] ? M.archive_full[arg] : M.column;
+  const isOld = col && M.column && col.date !== M.column.date;
+  const dateLong = d => new Date(d).toLocaleDateString("de-CH", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+
+  const column = col && col.headline ? `
+    ${isOld ? `<a class="back" href="#metals">${icon("back")} Zur heutigen Kolumne</a>` : ""}
+    <div class="col-kicker">${esc(isOld ? "Frühere Kolumne" : col.kicker)}</div>
+    <h1 class="col-h">${esc(col.headline)}</h1>
+    <p class="col-dek">${esc(col.dek)}</p>
+    <div class="col-by"><span class="logo">${icon("logo")}</span><span><b>Marktblick</b> · ${dateLong(col.date)} · ${col.minutes} Min. Lesezeit</span></div>
+    <div class="story">${col.paragraphs.map(p => `<p>${esc(p)}</p>`).join("")}</div>`
+    : `<h1 class="col-h">Noch keine Kolumne</h1><p class="lede">Sobald der nächste Lauf die Kurse geholt hat, erscheint hier die Metals Minute.</p>`;
+
+  const news = (M.news || []).length ? `<div class="strip-h" style="margin-top:30px"><span class="kicker">Metalle in den Schlagzeilen</span><span class="line"></span></div>
+    <ul class="mnews">${M.news.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a><span>${esc(n.source)}${n.time ? " · " + ago(n.time) : ""}</span></li>`).join("")}</ul>` : "";
+
+  const T = M.table || [];
+  const table = T.length ? `<div class="strip-h"><span class="kicker">Alle Metalle auf einen Blick</span><span class="line"></span></div>
+    <div class="perfwrap"><table class="perf"><thead><tr><th>Wert</th><th>Kurs</th><th>1 Tag</th><th>1 Woche</th><th>1 Monat</th><th class="hide-m">3 Monate</th><th class="hide-m">Seit 1.1.</th><th>1 Jahr</th><th class="hide-m">5 Jahre</th></tr></thead>
+    <tbody>${T.map(t => `<tr><td>${esc(t.name)}</td><td>${t.cur === "CHF" ? "CHF " + Math.round(t.last).toLocaleString("de-CH") : fUsd(t.last, t.last < 100 ? 2 : 2)}${t.key === "copper" ? "/lb" : ""}</td>
+      <td>${sp(t.perf["1T"], 2)}</td><td>${sp(t.perf["1W"])}</td><td>${sp(t.perf["1M"])}</td><td class="hide-m">${sp(t.perf["3M"])}</td><td class="hide-m">${sp(t.perf.YTD)}</td><td>${sp(t.perf["1J"])}</td><td class="hide-m">${sp(t.perf["5J"])}</td></tr>`).join("")}</tbody></table></div>` : "";
+
+  const arch = (M.archive || []).filter(a => !M.column || a.date !== (col && col.date)).slice(0, 10);
+  const archive = arch.length ? `<div class="strip-h"><span class="kicker">Frühere Kolumnen</span><span class="line"></span></div>
+    <div class="archive">${arch.map(a => `<a href="#metals/${a.date}"><b>${esc(a.headline)}</b> <span>· ${dateLong(a.date)}</span></a>`).join("")}</div>` : "";
+
+  // Seitenleiste
+  const mods = [];
+  const cg = (M.cot || {}).gold;
+  if (cg && cg.index != null) {
+    const L = cg.latest, mm = L.mm_net, sw = L.swap_net;
+    const ageDays = Math.round((Date.now() - new Date(L.date)) / 864e5);
+    mods.push(`<div class="mod"><h3>Worauf setzen die Profis?</h3><div class="sub">Gold rauf oder runter – jede Woche von der US-Aufsicht gezählt</div>
+      ${gauge(Math.max(0, Math.min(1, cg.index)))}
+      <div class="cap hint">CFTC-Positionen vom ${dLong(L.date)} · wöchentlich, nicht live.${ageDays > 10 ? " Dieser Bericht ist älter als üblich." : ""}</div>
+      <div class="cap">Hedgefonds setzen netto mit ${num(Math.abs(Math.round(mm)))} Kontrakten auf ${mm >= 0 ? "steigendes" : "fallendes"} Gold, die grossen Banken mit ${num(Math.abs(Math.round(sw)))} auf ${sw < 0 ? "fallendes" : "steigendes"}. Die Nadel zeigt, wo die Hedgefonds im Vergleich zu den letzten drei Jahren stehen.</div>
+      ${why("Grosse Profi-Händler wetten an der Terminbörse darauf, ob Gold steigt oder fällt. Die US-Aufsicht CFTC zählt diese Wetten und veröffentlicht sie jeden Freitag. Steht die Nadel ganz links, haben die Hedgefonds schon so viel gekauft wie selten – dann fehlen neue Käufer, und wenn sie umdenken, kann der Kurs heftig zurückschnellen. Ganz rechts gilt das Umgekehrte.")}</div>`);
+    if (cg.weekly && cg.weekly.length > 5) {
+      mods.push(`<div class="mod"><h3>Die Wette der Banken, letzte 12 Monate</h3><div class="sub">Netto-Position der grossen Banken (Swap Dealer) auf Gold, in Kontrakten. Tiefer heisst: stärkere Wette auf fallendes Gold</div>
+        ${lineChart({ title: "Banken-Position", series: [{ name: "Banken netto", color: C_ROSE, pts: cut(cg.weekly.map(w => [w[0], w[2]]), 370) }], fmt: v => num(Math.round(v)) + " Kontrakte", refLast: true, h: 150 })}
+        ${why("Das ist dieselbe Wette wie bei der Nadel oben, nur Woche für Woche über das letzte Jahr. Je tiefer die Linie, desto stärker setzen die Banken auf fallendes Gold. Banken sichern damit oft Geschäfte mit Minen und Händlern ab – ihre Position ist darum eher ein Spiegel der Gegenseite als eine Prognose.")}</div>`);
+    }
+  }
+  if (ch.gold) {
+    mods.push(`<div class="mod" id="goldMod"><h3>Der Goldpreis</h3><div class="sub">Eine Unze Gold in Dollar, jeder Tag</div>
+      <div class="toggle" data-target="gold">${["3M", "1J", "5J"].map(k => `<button data-r="${k}" class="${k === "1J" ? "on" : ""}">${k}</button>`).join("")}</div>
+      <div class="tgt">${goldChart(ch.gold, "1J", fUsd)}</div>
+      <div class="cap" id="goldCap"></div>
+      ${why("Das ist einfach, was eine Unze Gold gekostet hat, ein Punkt pro Tag. Der goldene Punkt markiert den höchsten Preis im gewählten Zeitraum, alles danach ist der Weg seither.")}</div>`);
+  }
+  if (ch.gold_chf) {
+    mods.push(`<div class="mod"><h3>Gold in Franken</h3><div class="sub">Eine Unze Gold in CHF, jeder Tag</div>
+      <div class="toggle" data-target="chf">${["3M", "1J", "5J"].map(k => `<button data-r="${k}" class="${k === "1J" ? "on" : ""}">${k}</button>`).join("")}</div>
+      <div class="tgt">${goldChart(ch.gold_chf, "1J", v => "CHF " + Math.round(v).toLocaleString("de-CH"))}</div>
+      ${why("Gold wird in Dollar gehandelt. Für dich in der Schweiz zählt aber, was es in Franken kostet. Wird der Franken stärker, steigt Gold in Franken weniger stark als in Dollar – oder fällt sogar, obwohl der Dollarpreis steigt.")}</div>`);
+  }
+  if (ch.gold_silver) {
+    const s = cut(ch.gold_silver, 365), now = s[s.length - 1][1];
+    const at = days => { const c = cut(ch.gold_silver, days); return c.length ? c[0][1] : null; };
+    mods.push(`<div class="mod"><h3>Silber im Vergleich zu Gold</h3><div class="sub">So viele Unzen Silber kostet eine Unze Gold, letzte 12 Monate</div>
+      ${lineChart({ title: "Gold-Silber-Verhältnis", series: [{ name: "Verhältnis", pts: s }], fmt: v => v.toFixed(1) + " Unzen", refLast: true })}
+      <div class="cap">Heute braucht es etwa ${now.toFixed(1)} Unzen Silber für eine Unze Gold. Vor drei Monaten waren es ${at(91).toFixed(1)}, vor einem Monat ${at(30).toFixed(1)}.</div>
+      ${why("Die Linie zeigt, ob Silber mit Gold Schritt hält. Steigt sie, fällt Silber zurück – das passiert oft, wenn Anleger nervös sind. Sinkt sie, holt Silber auf, meist wenn die Stimmung mutiger wird.")}</div>`);
+  }
+  if (ch.gold_platinum) {
+    const s = cut(ch.gold_platinum, 365), now = s[s.length - 1][1], ya = s[0][1];
+    mods.push(`<div class="mod"><h3>Platin im Vergleich zu Gold</h3><div class="sub">So viele Unzen Platin kostet eine Unze Gold, letzte 12 Monate</div>
+      ${lineChart({ title: "Gold-Platin-Verhältnis", series: [{ name: "Verhältnis", pts: s }], fmt: v => v.toFixed(2) + " Unzen", refLast: true })}
+      <div class="cap">Heute entspricht eine Unze Gold etwa ${now.toFixed(2)} Unzen Platin. Vor einem Jahr waren es ${ya.toFixed(2)}.</div>
+      ${why("Über weite Strecken des letzten Jahrhunderts war Platin teurer als Gold. Ist diese Linie hoch, ist Platin gemessen an seiner eigenen Geschichte günstig gegenüber Gold. Fällt sie, holt Platin auf. Wer beide Metalle hält, schaut auf diese Linie, um zu entscheiden, wovon er nachkauft.")}</div>`);
+  }
+  if (ch.gold && ch.gdx && ch.sil) {
+    const g = cut(ch.gold, 365), start = g[0][0];
+    const norm = pts => { const f = pts.filter(p => p[0] >= start); const b = f[0][1]; return f.map(p => [p[0], p[1] / b * 100]); };
+    const G = norm(ch.gold), X1 = norm(ch.gdx), X2 = norm(ch.sil);
+    const fin = a => a[a.length - 1][1] - 100;
+    mods.push(`<div class="mod"><h3>Minenaktien gegen das Metall</h3><div class="sub">Wertentwicklung über 12 Monate, Startwert = 100</div>
+      <div class="legend"><span><i style="background:${C_GOLD}"></i>Gold</span><span><i style="background:${C_BLUE}"></i>Goldminen (GDX)</span><span><i style="background:${C_ROSE}"></i>Silberminen (SIL)</span></div>
+      ${lineChart({ title: "Minen gegen Gold", series: [{ name: "Gold", short: "Gold", color: C_GOLD, pts: G }, { name: "Goldminen", short: "GDX", color: C_BLUE, pts: X1 }, { name: "Silberminen", short: "SIL", color: C_ROSE, pts: X2 }], fmt: v => v.toFixed(1), labels: true, h: 180 })}
+      <div class="cap">In zwölf Monaten: Gold ${fin(G) >= 0 ? "+" : "−"}${Math.abs(fin(G)).toFixed(0)}%, Goldminen ${fin(X1) >= 0 ? "+" : "−"}${Math.abs(fin(X1)).toFixed(0)}%, Silberminen ${fin(X2) >= 0 ? "+" : "−"}${Math.abs(fin(X2)).toFixed(0)}%.</div>
+      ${why("Minen verdienen am Unterschied zwischen Metallpreis und ihren Förderkosten. Steigt der Preis, wächst ihr Gewinn überproportional – fällt er, schrumpft er überproportional. Darum schlagen Minenaktien meist stärker aus als das Metall selbst, in beide Richtungen.")}</div>`);
+  }
+  const vg = (M.vault || {}).gold;
+  if (vg && vg.length >= 2) {
+    const pts = vg.map(v => [v.date, v.total / 1e6]), first = vg[0], last = vg[vg.length - 1];
+    mods.push(`<div class="mod"><h3>Wie viel Gold im Lager liegt</h3><div class="sub">Echte Barren in den Lagern der COMEX in New York, in Millionen Unzen</div>
+      ${lineChart({ title: "COMEX-Lager", series: [{ name: "Lager", pts }], fmt: v => v.toFixed(2) + " Mio. Unzen", refLast: true, h: 140 })}
+      <div class="cap">${(last.total / 1e6).toFixed(2)} Millionen Unzen am ${dLong(last.date)}, davon ${(last.registered / 1e6).toFixed(2)} Millionen sofort lieferbar. Am ${dLong(first.date)} waren es ${(first.total / 1e6).toFixed(2)} Millionen. Marktblick zeichnet diesen Wert seit diesem Tag selbst auf.</div>
+      ${why("Eine grosse Börse in New York hält echte Goldbarren für alle, die das Metall tatsächlich haben wollen. Schrumpft der Bestand, während viele nach echten Barren fragen, gibt es weniger zu verteilen – das kann den Preis stützen.")}</div>`);
+  }
+
+  const spotline = T.length ? `<div class="spotline">Spot ${dShort(T[0].date)} · ${T.filter(t => ["gold", "silver", "copper", "platinum", "palladium"].includes(t.key)).map(t => `${esc(t.name)} ${fUsd(t.last)}${t.key === "copper" ? "/lb" : ""} ${sp(t.perf["1T"])}`).join(" · ")}</div>` : "";
+
+  setTimeout(() => {
+    wireCharts();
+    document.querySelectorAll(".toggle").forEach(tg => tg.querySelectorAll("button").forEach(b => b.onclick = () => {
+      tg.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b));
+      const tgt = tg.parentElement.querySelector(".tgt"), isChf = tg.dataset.target === "chf";
+      tgt.innerHTML = goldChart(isChf ? ch.gold_chf : ch.gold, b.dataset.r, isChf ? (v => "CHF " + Math.round(v).toLocaleString("de-CH")) : fUsd);
+      if (!isChf) goldCaption(b.dataset.r);
+      wireCharts(tgt);
+    }));
+    goldCaption("1J");
+  }, 0);
+
+  return `<div class="page" style="max-width:1180px"><div class="metals">
+    <div>${column}${news}
+      <p class="col-foot">Diese Kolumne schreibt Marktblick jeden Tag automatisch aus Kursdaten, den Wochenberichten der US-Aufsicht CFTC und den Lagerdaten der COMEX. Sie beschreibt, was passiert ist – sie ist keine Prognose und keine Anlageberatung.</p>
+      ${table}${archive}</div>
+    <aside class="side">${mods.join("") || '<p class="hint">Noch keine Daten.</p>'}</aside>
+  </div>${spotline}</div>`;
+
+  function goldCaption(r) {
+    const el = document.getElementById("goldCap"); if (!el || !ch.gold) return;
+    const s = cut(ch.gold, { "3M": 92, "1J": 365, "5J": 1830 }[r]); let hi = s[0];
+    s.forEach(p => { if (p[1] > hi[1]) hi = p; });
+    const now = s[s.length - 1][1], gap = 1 - now / hi[1];
+    const per = { "3M": "drei Monate", "1J": "zwölf Monate", "5J": "fünf Jahre" }[r];
+    el.innerHTML = gap < 0.003 ? `${fUsd(now)} heute – das ist der höchste Stand der letzten ${per}.`
+      : `${fUsd(now)} heute – rund ${(gap * 100).toFixed(1)}% unter dem Hoch der letzten ${per} von ${fUsd(hi[1], 0)}, erreicht am ${dLong(hi[0])}.`;
+  }
+};
+let NEWSARCH = null;
+const TOPICS = [
+  ["Alle", null],
+  ["Metalle", /\b(gold|silver|copper|platinum|palladium|bullion|precious|metals?|miners?|mining)\b/i],
+  ["Zinsen & Fed", /\b(fed|federal reserve|powell|rates?|yields?|treasur(y|ies)|bonds?|inflation|cpi|pce)\b/i],
+  ["Arbeitsmarkt & Konjunktur", /\b(jobs?|payrolls?|unemployment|jobless|employers?|gdp|recession|economy|economic|consumer|retail sales|manufacturing|pmi)\b/i],
+  ["Aktien & Firmen", /\b(stocks?|shares?|earnings|s&p|nasdaq|dow|ipo|ceo|revenue|profit)\b/i],
+  ["Öl & Energie", /\b(oil|crude|opec|gas|energy|brent|wti)\b/i]
+];
+PAGES.news = async function () {
+  if (!NEWSARCH) { const r = await fetch("news_archive.json", { cache: "no-cache" }); NEWSARCH = r.ok ? await r.json() : {}; }
+  const days = Object.keys(NEWSARCH).sort().reverse();
+  const longDay = d => new Date(d + "T12:00:00").toLocaleDateString("de-CH", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  setTimeout(() => {
+    let day = "all", topic = 0;
+    const list = document.getElementById("nlist"), q = document.getElementById("nq"), cnt = document.getElementById("ncnt");
+    const draw = () => {
+      const term = q.value.trim().toLowerCase(), re = TOPICS[topic][1];
+      let total = 0;
+      const html = days.filter(d => day === "all" || d === day).map(d => {
+        const items = NEWSARCH[d].filter(n => (!re || re.test(n.title + " " + (n.summary || ""))) && (!term || (n.title + " " + (n.summary || "")).toLowerCase().includes(term)));
+        total += items.length;
+        if (!items.length) return "";
+        return `<div class="strip-h"><span class="kicker">${longDay(d)}</span><span class="note">${items.length} Schlagzeilen</span><span class="line"></span></div>
+          <div class="news">${items.map(n => `<div class="n-item"><div class="meta">${esc(n.source)}${n.time ? " · " + new Date(n.time).toLocaleTimeString("de-CH", { hour: "2-digit", minute: "2-digit" }) + " Uhr" : ""}</div>
+          <h4><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a></h4>${n.summary ? `<p>${esc(n.summary)}</p>` : ""}
+          <a class="go" href="${esc(n.link)}" target="_blank" rel="noopener">Zum Artikel ↗</a></div>`).join("")}</div>`;
+      }).join("");
+      list.innerHTML = html || `<div class="empty">Keine Schlagzeilen für diese Auswahl.</div>`;
+      cnt.textContent = `${total} Schlagzeilen`;
+    };
+    document.querySelectorAll("#ndays button").forEach(b => b.onclick = () => { day = b.dataset.d; document.querySelectorAll("#ndays button").forEach(x => x.classList.toggle("on", x === b)); draw(); });
+    document.querySelectorAll("#ntopics button").forEach(b => b.onclick = () => { topic = +b.dataset.t; document.querySelectorAll("#ntopics button").forEach(x => x.classList.toggle("on", x === b)); draw(); });
+    q.oninput = draw;
+    draw();
+  }, 0);
+  const chip = (d) => { const dt_ = new Date(d + "T12:00:00"); return `${dt_.toLocaleDateString("de-CH", { weekday: "short" }).replace(".", "")} ${dt_.getDate()}.${dt_.getMonth() + 1}.`; };
+  return `<div class="page">
+    <a class="back" href="#home">${icon("back")} Home</a>
+    <p class="eyebrow">Schlagzeilen</p>
+    <h1>Schlagzeilen der letzten 14 Tage</h1>
+    <p class="lede">Alle Schlagzeilen, die Marktblick gesammelt hat, nach Tag geordnet. Praktisch für deinen Wochen-Report.</p>
+    ${days.length ? `
+    <div class="toggle" id="ndays" style="flex-wrap:wrap;margin-bottom:10px"><button data-d="all" class="on">Alle Tage</button>${days.map(d => `<button data-d="${d}">${chip(d)} <span class="hint">${NEWSARCH[d].length}</span></button>`).join("")}</div><br>
+    <div class="toggle" id="ntopics" style="flex-wrap:wrap">${TOPICS.map((t, i) => `<button data-t="${i}" class="${i === 0 ? "on" : ""}">${t[0]}</button>`).join("")}</div>
+    <div class="controls"><input id="nq" type="search" placeholder="In den Schlagzeilen suchen, z. B. Gold oder Fed" autocomplete="off"></div>
+    <p class="count" id="ncnt"></p><div id="nlist"></div>`
+    : `<div class="placeholder">Noch keine gespeicherten Schlagzeilen. Ab dem nächsten Lauf sammelt Marktblick sie hier, jeweils bis zu 14 Tage zurück.</div>`}
+  </div>`;
+};
+function goldChart(pts, r, fmt) {
+  return lineChart({ title: "Preis", series: [{ name: "Preis", pts: cut(pts, { "3M": 92, "1J": 365, "5J": 1830 }[r]) }], fmt, peak: true, refLast: true });
+}
+
 /* ---------- Navigation ---------- */
 async function render() {
   const hash = decodeURIComponent(location.hash.replace(/^#/, "")) || "home";
   const [sec, arg] = hash.split("/");
-  const active = sec === "t" ? "insiders" : sec;
+  const active = sec === "t" ? "insiders" : sec === "news" ? "home" : sec;
   document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.dataset.id === active));
   document.body.classList.remove("nav-open");
   const main = document.getElementById("main");
@@ -695,7 +1027,9 @@ async function render() {
     else if (sec === "t" && arg) html = await PAGES.ticker(arg.toUpperCase());
     else if (sec === "following") html = await PAGES.following();
     else if (sec === "account") html = PAGES.account();
-    else if (["metals", "stocks", "funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
+    else if (sec === "metals") html = await PAGES.metals(arg);
+    else if (sec === "news") html = await PAGES.news();
+    else if (["stocks", "funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
     else html = PAGES.notfound();
   } catch (e) {
     console.error(e);
@@ -710,6 +1044,7 @@ fetch("data.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   DATA = d;
   const g = new Date(d.site.generated);
   document.getElementById("stamp").textContent = "Stand: " + g.toLocaleString("de-CH", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  renderSpot();
   window.addEventListener("hashchange", render);
   render();
   loadAll();

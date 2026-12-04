@@ -1123,6 +1123,34 @@ def get_news(following: list[str], issuers: dict[str, str]) -> tuple[list[dict],
     return news, names
 
 
+NEWS_KEEP_DAYS = 14   # so viele Tage bleiben ältere Schlagzeilen gespeichert
+
+
+def update_news_archive(news: list[dict], now: dt.datetime) -> dict[str, list[dict]]:
+    """Schlagzeilen pro Tag sammeln (Schweizer Zeit), damit ältere Tage nachlesbar bleiben."""
+    path = os.path.join(DATA_DIR, "news_archive.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            arch = json.load(f)
+    except (OSError, ValueError):
+        arch = {}
+    seen = {re.sub(r"\W+", "", it["title"].lower())[:80] for day in arch.values() for it in day}
+    for it in news:
+        key = re.sub(r"\W+", "", it["title"].lower())[:80]
+        if key in seen:
+            continue
+        seen.add(key)
+        when = dt.datetime.fromisoformat(it["time"]).astimezone(TZ) if it.get("time") else now
+        arch.setdefault(when.date().isoformat(), []).append(it)
+    cutoff = (now.date() - dt.timedelta(days=NEWS_KEEP_DAYS - 1)).isoformat()
+    arch = {d: sorted(v, key=lambda x: x.get("time", ""), reverse=True)
+            for d, v in sorted(arch.items(), reverse=True) if d >= cutoff}
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(arch, f, ensure_ascii=False, indent=0)
+    return arch
+
+
 def _issuer_word(issuer: str) -> str:
     w = re.split(r"[\s,.]+", issuer.strip())[0] if issuer else ""
     return w if len(w) >= 4 and w.upper() not in {"THE", "FIRST", "UNITED", "AMERICAN", "GLOBAL"} else ""
@@ -1359,9 +1387,26 @@ def main(argv=None):
     except Exception as e:
         log(f"Nachrichten übersprungen: {e}")
     home["story"] = market_story(home["markets"], res.get("bosses", []), res["read"])
+    news_archive = {}
+    try:
+        news_archive = update_news_archive(home["news"], now)
+    except Exception as e:
+        log(f"Schlagzeilen-Archiv übersprungen: {e}")
+
+    # Metals-Tab
+    mdata = None
+    try:
+        import metals
+        mdata = metals.build(DATA_DIR, now, home["news"])
+        home["spot"] = mdata.get("spot", [])
+    except Exception as e:
+        log(f"Metals übersprungen: {e}")
 
     earliest = min((r["filed"] for r in store.all()), default=asof.isoformat())
     write_site(res, following, now, max(earliest, hist_start.isoformat()), home)
+    if mdata:
+        dump(os.path.join(OUT_DIR, "metals.json"), mdata)
+    dump(os.path.join(OUT_DIR, "news_archive.json"), news_archive)
     log(f"Fertig in {(time.monotonic() - start) / 60:.1f} Minuten. Stand: {asof}")
 
 
