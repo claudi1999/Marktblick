@@ -64,22 +64,44 @@ def get_tickers(ua: str) -> list[dict]:
     return out
 
 
-def get_sp500(data_dir: Path) -> set[str]:
+SP500_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+SP500_API = "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_S%26P_500_companies&prop=text&format=json&formatversion=2"
+
+
+def get_sp500(data_dir: Path, ua: str | None = None) -> set[str]:
+    """S&P-500-Liste: 1) gepflegte CSV auf GitHub, 2) Wikipedia-API, 3) zuletzt gespeicherte Liste."""
+    import csv
+    import requests
     path = data_dir / "sp500.txt"
+    ticks: set[str] = set()
     try:
-        import requests
-        html = requests.get(SP500_URL, headers={"User-Agent": BROWSER_UA}, timeout=30).text
-        m = re.search(r'<table[^>]*id="constituents".*?</table>', html, re.S)
-        ticks = set()
-        if m:
-            for t in re.findall(r"<tr>\s*<td[^>]*>\s*<a[^>]*>([A-Z.\-]{1,7})</a>", m.group(0)):
-                ticks.add(t.replace(".", "-"))
-        if len(ticks) >= 450:
-            path.write_text("\n".join(sorted(ticks)) + "\n", encoding="utf-8")
-            return ticks
-        log(f"  S&P-500-Liste unvollständig ({len(ticks)}), nutze gespeicherte Liste")
+        r = requests.get(SP500_CSV, timeout=30)
+        if r.status_code == 200:
+            for row in csv.DictReader(io.StringIO(r.text)):
+                t = (row.get("Symbol") or "").strip().upper().replace(".", "-")
+                if t:
+                    ticks.add(t)
+        log(f"  S&P 500 (GitHub-Liste): {len(ticks)} Titel, Status {r.status_code}")
     except Exception as e:
-        log(f"  S&P-500-Liste nicht abrufbar: {e}")
+        log(f"  S&P-500-Liste GitHub: {e}")
+    if len(ticks) < 450:
+        try:
+            r = requests.get(SP500_API, headers={"User-Agent": f"Marktblick/1.0 ({ua or 'privat'})"}, timeout=30)
+            html = r.json().get("parse", {}).get("text", "") if r.status_code == 200 else ""
+            m = re.search(r'<table[^>]*id="constituents".*?</table>', html, re.S)
+            found = set()
+            if m:
+                for t in re.findall(r"<tr>\s*<td[^>]*>\s*<a[^>]*>([A-Z.\-]{1,7})</a>", m.group(0)):
+                    found.add(t.replace(".", "-"))
+            log(f"  S&P 500 (Wikipedia): {len(found)} Titel, Status {r.status_code}")
+            if len(found) >= 450:
+                ticks = found
+        except Exception as e:
+            log(f"  S&P-500-Liste Wikipedia: {e}")
+    if len(ticks) >= 450:
+        path.write_text("\n".join(sorted(ticks)) + "\n", encoding="utf-8")
+        return ticks
+    log("  S&P-500-Liste nicht abrufbar – nutze gespeicherte Liste")
     return set(path.read_text(encoding="utf-8").split()) if path.exists() else set()
 
 
@@ -429,8 +451,7 @@ def build(out_dir: Path, data_dir: Path, now: dt.datetime, ua: str | None, force
         (site / "value" / "d").mkdir(parents=True)
         ticks = get_tickers(ua)
         log(f"  {len(ticks)} Firmen an US-Börsen")
-        sp = get_sp500(data_dir)
-        log(f"  S&P 500: {len(sp)} Titel")
+        sp = get_sp500(data_dir, ua)
         zpath = download_facts(ua, CACHE / "companyfacts.zip")
         by_cik = {x["cik"]: x for x in ticks}
         extracted = {}
@@ -485,6 +506,12 @@ def build(out_dir: Path, data_dir: Path, now: dt.datetime, ua: str | None, force
     shutil.copytree(site / "value", dst)
     data = json.loads((site / "stocks.json").read_text(encoding="utf-8"))
     rows = {r["t"]: r for r in data["rows"]}
+    # S&P-Kennzeichen bei jedem Lauf frisch (eine kleine Datei, unabhängig vom Zwischenspeicher)
+    sp_now = get_sp500(data_dir, ua) if ua else (set((data_dir / "sp500.txt").read_text(encoding="utf-8").split())
+                                                if (data_dir / "sp500.txt").exists() else set())
+    if sp_now:
+        for r in rows.values():
+            r["sp"] = r["t"] in sp_now
 
     # Tiefenanalysen bei jedem Lauf frisch
     for t in deep_tickers():

@@ -825,7 +825,7 @@ def analyze(store: Store, asof: dt.date, following: list[str], prices_fn=None) -
         return {
             "ticker": p["ticker"], "issuer": smart_case(r["issuer"]), "owner": pretty_name(r["owner"]),
             "role": role_text(r), "code": p["code"], "value": round(p["value"]), "filings": len(p["accs"]),
-            "filed": p["last"], "since": since(p["ticker"], p["last"]),
+            "filed": p["last"], "since": since(p["ticker"], p["last"]), "cik": p["owner_cik"],
         }
 
     buys, sells, flips, all_pos = [], [], [], []
@@ -1262,16 +1262,32 @@ def market_story(markets: list[dict], bosses: list[dict], res_read: list[dict]) 
 # Website schreiben
 # ----------------------------------------------------------------------------
 def read_following() -> list[str]:
-    out = []
+    """Ticker aus following.txt (eine Zeile pro Ticker)."""
+    return _read_follow_file()[0]
+
+
+def read_following_people() -> list[str]:
+    """Insider aus following.txt: Zeilen wie '@1211060 Peter Thiel' (CIK der Person)."""
+    return _read_follow_file()[1]
+
+
+def _read_follow_file():
+    tickers, people = [], []
     try:
         with open(FOLLOW_FILE, encoding="utf-8") as f:
             for line in f:
-                t = valid_ticker(line.split("#")[0])
-                if t and t not in out:
-                    out.append(t)
+                raw = line.split("#")[0].strip()
+                m = re.match(r"^@\s*0*(\d{1,10})\b", raw)
+                if m:
+                    if m.group(1) not in people:
+                        people.append(m.group(1))
+                    continue
+                t = valid_ticker(raw)
+                if t and t not in tickers:
+                    tickers.append(t)
     except OSError:
         pass
-    return out
+    return tickers, people
 
 
 def r4(x):
@@ -1303,17 +1319,18 @@ def write_site(res: dict, following: list[str], now: dt.datetime, history_from: 
         "counts": res["counts"], "read": res["read"],
         "buys": clean(res["buys"]), "sells": clean(res["sells"]), "flips": clean(res["flips"]),
         "clusters": clean(res["clusters"]), "following": following,
+        "following_people": read_following_people(),
         "bosses": clean(res.get("bosses", [])),
     }
     data.update(home or {})
     dump(os.path.join(OUT_DIR, "data.json"), data)
 
     # Alle Positionen der letzten 30 Tage (für die vollständigen Listen und "Following")
-    keys = ["ticker", "issuer", "owner", "role", "code", "value", "filings", "filed", "since"]
+    keys = ["ticker", "issuer", "owner", "role", "code", "value", "filings", "filed", "since", "cik"]
     rows = [[it[k] if k != "since" else r4(it[k]) for k in keys]
             for it in sorted(res["all"], key=lambda x: -x["value"])]
     flips = [[f["ticker"], f["issuer"], f["owner"], f["role"], f["code"], f["value"], f["filings"], f["filed"],
-              r4(f["since"]), f["prior"]["code"], f["prior"]["value"], f["prior"]["month"]] for f in res["all_flips"]]
+              r4(f["since"]), f["prior"]["code"], f["prior"]["value"], f["prior"]["month"], f["cik"]] for f in res["all_flips"]]
     dump(os.path.join(OUT_DIR, "all.json"), {"keys": keys, "rows": rows, "flips": flips})
 
     # Eine Datei pro Ticker mit der gesamten Historie
@@ -1324,11 +1341,29 @@ def write_site(res: dict, following: list[str], now: dt.datetime, history_from: 
         rs.sort(key=lambda r: (r["filed"], r["value"]), reverse=True)
         doc = {
             "ticker": t, "issuer": smart_case(rs[0]["issuer"]), "quote": res["quotes"].get(t),
-            "keys": ["filed", "tdate", "owner", "role", "code", "shares", "price", "value", "plan"],
+            "keys": ["filed", "tdate", "owner", "role", "code", "shares", "price", "value", "plan", "cik"],
             "rows": [[r["filed"], r["tdate"], pretty_name(r["owner"]), role_text(r), r["code"], round(r["shares"]),
-                      round(r["price"], 2), round(r["value"]), r.get("plan", "")] for r in rs],
+                      round(r["price"], 2), round(r["value"]), r.get("plan", ""), r["owner_cik"]] for r in rs],
         }
         dump(os.path.join(OUT_DIR, "t", f"{t}.json"), doc)
+
+    # Personenverzeichnis: alle Insider der letzten 2 Jahre (für Suche und "Following")
+    people = {}
+    for r in sorted(res["trades"], key=lambda r: r["filed"], reverse=True):
+        if r["value"] < MIN_VALUE:
+            continue
+        p = people.get(r["owner_cik"])
+        if p is None:
+            p = people[r["owner_cik"]] = {"name": pretty_name(r["owner"]), "role": role_text(r), "last": r["filed"],
+                                          "tickers": [], "issuers": [], "b": 0, "s": 0}
+        if r["ticker"] not in p["tickers"] and len(p["tickers"]) < 12:
+            p["tickers"].append(r["ticker"])
+            p["issuers"].append(smart_case(r["issuer"]))
+        p["b" if r["code"] == "P" else "s"] += 1
+    dump(os.path.join(OUT_DIR, "people.json"), {
+        "keys": ["cik", "name", "role", "last", "tickers", "issuers", "buys", "sells"],
+        "rows": [[c, p["name"], p["role"], p["last"], p["tickers"], p["issuers"][:3], p["b"], p["s"]]
+                 for c, p in people.items()]})
     log(f"Website geschrieben: {len(per)} Ticker, {count_ch(len(rows))} Positionen im Fenster.")
 
 
