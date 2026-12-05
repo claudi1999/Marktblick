@@ -1,0 +1,12 @@
+# Wird automatisch erzeugt – nicht ins Repository
+_site/
+.cache/
+__pycache__/
+*.pyc
+
+# Value-Agenten: PDFs, Rohtexte und die eigene E-Mail bleiben nur auf deinem PC
+value/berichte/
+value/text/
+value/sec_user_agent.txt
+value/charts/*.png
+value/charts/*_dashboard.html

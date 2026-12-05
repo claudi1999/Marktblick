@@ -1,0 +1,9 @@
+datum,person,rolle,art,anzahl,kurs,volumen,waehrung,quelle
+2023-11-13,Mark Dorn,Vorstand (Adhesive Technologies),kauf,1050,70.9163,74462.12,EUR,https://www.henkel.com/resource/blob/1824140/f75cec1cbeb3e55df0f9f6da2f3a7d4d/data/2023-11-23-mt-2023-en.pdf
+2023-11-23,Wolfgang König,Vorstand (Consumer Brands),kauf,1885,71.00,133835.00,EUR,https://www.henkel.com/resource/blob/1824140/f75cec1cbeb3e55df0f9f6da2f3a7d4d/data/2023-11-23-mt-2023-en.pdf
+2024-01-03,Wolfgang König,Vorstand (Consumer Brands),kauf,1810,74.018,133973.62,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf
+2024-01-04,Wolfgang König,Vorstand (Consumer Brands),kauf,14,73.44,1028.16,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf
+2024-05-02,Mark Dorn,Vorstand (Adhesive Technologies),kauf,2772,74.3981,206231.32,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf
+2024-06-05,Wolfgang König,Vorstand (Consumer Brands),kauf,610,83.32,50825.25,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf
+2024-06-25,Mark Dorn,Vorstand (Adhesive Technologies),kauf,600,82.47,49482.90,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf
+2024-11-07,Mark Dorn,Vorstand (Adhesive Technologies),kauf,340,76.08,25867.20,EUR,https://www.henkel.com/resource/blob/1918034/4d19b80173491963528453260bd9fea6/data/2024-11-07-mt-2024-en.pdf

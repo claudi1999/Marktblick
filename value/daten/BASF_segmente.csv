@@ -1,0 +1,69 @@
+jahr,segment,art,umsatz,ebit,ebit_bereinigt,quelle
+2016,Chemicals,segment,12905,1953,2032,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192; Anhang Segmente 2016; alter Zuschnitt bis 2018); EBIT vor SE S. 76
+2016,Performance Products,segment,15558,1678,1777,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 82 (alter Zuschnitt bis 2018)
+2016,Functional Materials & Solutions,segment,18732,2199,1946,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 88 (alter Zuschnitt bis 2018)
+2016,Agricultural Solutions,segment,5569,1037,1087,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 94
+2016,Oil & Gas,segment,2768,499,517,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 99 (2019 in Wintershall Dea eingebracht)
+2016,Sonstige,sonstige,2018,-1091,-1050,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 100
+2017,Chemicals,segment,16331,4208,4233,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192; Anhang Segmente 2017; alter Zuschnitt bis 2018); EBIT vor SE S. 76
+2017,Performance Products,segment,16217,1510,1416,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 82 (alter Zuschnitt bis 2018)
+2017,Functional Materials & Solutions,segment,20745,1545,1617,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 88 (alter Zuschnitt bis 2018)
+2017,Agricultural Solutions,segment,5696,1015,1033,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 94
+2017,Oil & Gas,segment,3244,1043,793,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 99 (2019 in Wintershall Dea eingebracht)
+2017,Sonstige,sonstige,2242,-799,-764,BASF_Bericht_2017 S. 202 (PDF; gedruckt S. 192); EBIT vor SE S. 100
+2018,Chemicals,segment,11694,1573,1587,BASF_Bericht_2019 S. 223 (Anhang Segmente 2018; angepasst an Zuschnitt 2019); EBIT vor SE S. 67
+2018,Materials,segment,13270,2374,2400,BASF_Bericht_2019 S. 223; EBIT vor SE S. 72
+2018,Industrial Solutions,segment,9120,653,668,BASF_Bericht_2019 S. 223; EBIT vor SE S. 78
+2018,Surface Technologies,segment,11199,574,617,BASF_Bericht_2019 S. 223; EBIT vor SE S. 83 (ohne Construction Chemicals - angepasst)
+2018,Nutrition & Care,segment,5940,715,736,BASF_Bericht_2019 S. 223; EBIT vor SE S. 89
+2018,Agricultural Solutions,segment,6156,591,734,BASF_Bericht_2019 S. 223; EBIT vor SE S. 95
+2018,Sonstige,sonstige,2841,-506,-461,BASF_Bericht_2019 S. 223; EBIT vor SE S. 97 und S. 221 (inkl. Construction Chemicals)
+2019,Chemicals,segment,9532,622,791,BASF_Bericht_2019 S. 222 (Anhang Segmente 2019); EBIT vor SE S. 67
+2019,Materials,segment,11466,973,1003,BASF_Bericht_2019 S. 222; EBIT vor SE S. 72
+2019,Industrial Solutions,segment,8389,889,820,BASF_Bericht_2019 S. 222; EBIT vor SE S. 78
+2019,Surface Technologies,segment,13142,663,722,BASF_Bericht_2019 S. 222; EBIT vor SE S. 83 (ohne Construction Chemicals)
+2019,Nutrition & Care,segment,6075,644,793,BASF_Bericht_2019 S. 222; EBIT vor SE S. 89
+2019,Agricultural Solutions,segment,7814,928,1095,BASF_Bericht_2019 S. 222; EBIT vor SE S. 95
+2019,Sonstige,sonstige,2898,-667,-688,BASF_Bericht_2019 S. 222; EBIT vor SE S. 97 und S. 221 (inkl. Construction Chemicals)
+2020,Chemicals,segment,8071,-192,445,BASF_Bericht_2021 S. 217 (Anhang Segmente 2020); EBIT vor SE S. 73
+2020,Materials,segment,10736,-109,835,BASF_Bericht_2021 S. 217; EBIT vor SE S. 77
+2020,Industrial Solutions,segment,7644,630,822,BASF_Bericht_2021 S. 217; EBIT vor SE S. 80 (alter Zuschnitt ohne Chemie-/Raffineriekatalysatoren)
+2020,Surface Technologies,segment,16659,-587,484,BASF_Bericht_2021 S. 217; EBIT vor SE S. 83 (alter Zuschnitt: Catalysts + Coatings komplett)
+2020,Nutrition & Care,segment,6019,688,773,BASF_Bericht_2021 S. 217; EBIT vor SE S. 86
+2020,Agricultural Solutions,segment,7660,582,970,BASF_Bericht_2021 S. 217; EBIT vor SE S. 89
+2020,Sonstige,sonstige,2360,-1203,-769,BASF_Bericht_2021 S. 217; EBIT vor SE S. 92 und S. 215
+2021,Chemicals,segment,13579,2997,2974,BASF_Bericht_2021 S. 216 (Anhang Segmente 2021); EBIT vor SE S. 73
+2021,Materials,segment,15214,2345,2418,BASF_Bericht_2021 S. 216; EBIT vor SE S. 77
+2021,Industrial Solutions,segment,8876,965,1006,BASF_Bericht_2021 S. 216; EBIT vor SE S. 80 (alter Zuschnitt ohne Chemie-/Raffineriekatalysatoren)
+2021,Surface Technologies,segment,22659,761,800,BASF_Bericht_2021 S. 216; EBIT vor SE S. 83 (alter Zuschnitt: Catalysts + Coatings komplett)
+2021,Nutrition & Care,segment,6442,554,497,BASF_Bericht_2021 S. 216; EBIT vor SE S. 86
+2021,Agricultural Solutions,segment,8162,696,715,BASF_Bericht_2021 S. 216; EBIT vor SE S. 89
+2021,Sonstige,sonstige,3666,-641,-643,BASF_Bericht_2021 S. 216; EBIT vor SE S. 92 und S. 215
+2022,Chemicals,segment,14895,1758,1956,BASF_Bericht_2023 S. 246 (Anhang Segmente 2022); EBIT vor SE S. 78
+2022,Materials,segment,18443,1776,1840,BASF_Bericht_2023 S. 246; EBIT vor SE S. 82
+2022,Industrial Solutions,segment,9992,1097,1091,BASF_Bericht_2023 S. 246; EBIT vor SE S. 85 (alter Zuschnitt ohne Chemie-/Raffineriekatalysatoren)
+2022,Surface Technologies,segment,21283,612,902,BASF_Bericht_2023 S. 246; EBIT vor SE S. 88 (alter Zuschnitt: Catalysts + Coatings komplett)
+2022,Nutrition & Care,segment,8066,605,618,BASF_Bericht_2023 S. 246; EBIT vor SE S. 91
+2022,Agricultural Solutions,segment,10280,1221,1220,BASF_Bericht_2023 S. 246; EBIT vor SE S. 94
+2022,Sonstige,sonstige,4368,-523,-749,BASF_Bericht_2023 S. 246; EBIT vor SE S. 96 und S. 244
+2023,Chemicals,segment,10369,364,361,BASF_Bericht_2023 S. 245 (Anhang Segmente 2023); EBIT vor SE S. 78
+2023,Materials,segment,14149,378,826,BASF_Bericht_2023 S. 245; EBIT vor SE S. 82
+2023,Industrial Solutions,segment,8010,660,625,BASF_Bericht_2023 S. 245; EBIT vor SE S. 85 (alter Zuschnitt ohne Chemie-/Raffineriekatalysatoren)
+2023,Surface Technologies,segment,16204,366,938,BASF_Bericht_2023 S. 245; EBIT vor SE S. 88 (alter Zuschnitt: Catalysts + Coatings komplett)
+2023,Nutrition & Care,segment,6858,119,107,BASF_Bericht_2023 S. 245; EBIT vor SE S. 91
+2023,Agricultural Solutions,segment,10092,1131,1563,BASF_Bericht_2023 S. 245; EBIT vor SE S. 94
+2023,Sonstige,sonstige,3220,-778,-614,BASF_Bericht_2023 S. 245; EBIT vor SE S. 96 und S. 244
+2024,Chemicals,segment,10838,429,503,BASF_Bericht_2025 S. 331 (Anhang Segmente 2024 angepasst); EBIT vor SE S. 67
+2024,Materials,segment,13510,939,987,BASF_Bericht_2025 S. 331; EBIT vor SE S. 69
+2024,Industrial Solutions,segment,9223,959,994,BASF_Bericht_2025 S. 331; EBIT vor SE S. 71 (neuer Zuschnitt inkl. Chemie-/Raffineriekatalysatoren)
+2024,Surface Technologies,segment,8055,-392,203,BASF_Bericht_2025 S. 331; EBIT vor SE S. 76 (neuer Zuschnitt: ECMS + Battery Materials + nur Bautenanstrichmittel Brasilien)
+2024,Nutrition & Care,segment,6729,220,273,BASF_Bericht_2025 S. 331; EBIT vor SE S. 73
+2024,Agricultural Solutions,segment,9798,984,1270,BASF_Bericht_2025 S. 331; EBIT vor SE S. 79
+2024,Sonstige,sonstige,3290,-1328,-706,BASF_Bericht_2025 S. 331; EBIT vor SE S. 80
+2025,Chemicals,segment,10055,-374,-88,BASF_Bericht_2025 S. 330 (Anhang Segmente 2025); EBIT vor SE S. 67
+2025,Materials,segment,12742,635,722,BASF_Bericht_2025 S. 330; EBIT vor SE S. 69
+2025,Industrial Solutions,segment,8594,705,786,BASF_Bericht_2025 S. 330; EBIT vor SE S. 71
+2025,Surface Technologies,segment,8967,1141,587,BASF_Bericht_2025 S. 330; EBIT vor SE S. 76
+2025,Nutrition & Care,segment,6509,76,133,BASF_Bericht_2025 S. 330; EBIT vor SE S. 73
+2025,Agricultural Solutions,segment,9587,1342,1500,BASF_Bericht_2025 S. 330; EBIT vor SE S. 79
+2025,Sonstige,sonstige,3202,-1891,-752,BASF_Bericht_2025 S. 330; EBIT vor SE S. 80

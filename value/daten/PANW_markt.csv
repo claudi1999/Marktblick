@@ -1,0 +1,3 @@
+# kurs = Nasdaq (USD), Intraday 12.11.2026 (Vortagesschluss 334,47). aktien = 818 Mio. ausstehende Aktien per 31.08.2026: "PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf" S. 179 (Deckblatt 10-K FY2026)
+datum,kurs,aktien,boersenwert,waehrung,quelle
+2026-11-12,323.93,818,,USD,https://www.investing.com/equities/palo-alto-netwrk (Nasdaq Intraday 12.11.2026)

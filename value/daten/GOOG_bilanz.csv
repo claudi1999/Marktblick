@@ -1,0 +1,149 @@
+jahr,seite,position,betrag,klassifikation,sicherheit,begruendung,quelle
+2021,aktiv,Cash and cash equivalents,20945,nicht_operativ,hoch,Zinsertraege in OI&E (Finanzergebnis),GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Marketable securities,118704,nicht_operativ,hoch,Zinsen und Kursgewinne/-verluste in OI&E,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Accounts receivable net,39304,operativ,hoch,Forderungen aus Lieferungen und Leistungen,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Inventory,1170,operativ,hoch,Vorraete; Aufwand in Cost of revenues,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Other current/non-current assets - Derivate,961,nicht_operativ,mittel,"Derivate-Aktiva lt. Note 3 (in Other current und non-current assets); Ergebnis ueberwiegend in OI&E/AOCI",GOOG-10-k-q4-2022 S. 66
+2021,aktiv,Other non-current assets - Marketable equity securities mit Lock-up,1400,nicht_operativ,mittel,"Wertpapiere; Gewinne/Verluste in OI&E (Betrag lt. Bericht gerundet 1,4 Mrd.)",GOOG-10-k-q4-2022 S. 61
+2021,aktiv,Other current/non-current assets - operativer Rest,11020,operativ,niedrig,"Other current 8.020 + Other non-current 5.361 abzgl. Derivate und Lock-up-Wertpapiere; keine weitere Aufgliederung (Vorauszahlungen, Wandeldarlehen nicht trennbar)",GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Non-marketable securities (inkl. Equity-Methode),29549,nicht_operativ,hoch,"Neubewertungen und Equity-Ergebnis in OI&E (Note 7), nicht im Operating income",GOOG-10-k-q4-2022 S. 48 und S. 73
+2021,aktiv,Deferred income taxes (Aktiva),1284,nicht_operativ,hoch,Steuerposition,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Property and equipment net,97599,operativ,hoch,Sachanlagen (inkl. Finance-Lease-Nutzungsrechte); Abschreibungen im Operating income,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Operating lease assets,12959,operativ,hoch,Nutzungsrechte; Leasingaufwand im Operating income,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Intangible assets net,1417,operativ,hoch,Immaterielle Werte; Abschreibung im Operating income,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,aktiv,Goodwill,22956,operativ_goodwill,hoch,Goodwill,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Total stockholders equity,251635,eigenkapital,hoch,Eigenkapital,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Accounts payable,6037,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Accrued compensation and benefits,13889,operativ,hoch,Personalverbindlichkeiten; Aufwand im Operating income,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Accrued expenses - European Commission fines,9799,operativ,mittel,"EU-Bussen als Aufwand im Operating income gebucht (EBIT-Regel), obwohl schuldaehnlich",GOOG-10-k-q4-2022 S. 71 (gedr. 70)
+2021,passiv,Accrued expenses - Accrued customer liabilities,3505,operativ,hoch,Kundenverbindlichkeiten,GOOG-10-k-q4-2022 S. 71 (gedr. 70)
+2021,passiv,Accrued expenses - Accrued purchases of property and equipment,2415,operativ,hoch,Investitionsverbindlichkeiten (wie Lieferantenschulden),GOOG-10-k-q4-2022 S. 71 (gedr. 70)
+2021,passiv,Accrued expenses - Current operating lease liabilities,2189,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-q4-2022 S. 71 (gedr. 70)
+2021,passiv,Accrued expenses - kurzfr. Finance Lease und sonstige kurzfr. Schulden,113,nicht_operativ,hoch,Finanzschulden (Note 6: current portion in other accrued expenses),GOOG-10-k-q4-2022 S. 70 (gedr. 69)
+2021,passiv,Accrued expenses/Other long-term liabilities - Derivate,581,nicht_operativ,mittel,Derivate-Passiva lt. Note 3 (kurz- und langfristig),GOOG-10-k-q4-2022 S. 66
+2021,passiv,Other accrued expenses und Other long-term liabilities - operativer Rest,15647,operativ,niedrig,"Other accrued 14.136 abzgl. kurzfr. Schulden 113 + Other LT liabilities 2.205 abzgl. Derivate 581; enthaelt nicht trennbare kurzfr. Ertragsteuerschulden",GOOG-10-k-q4-2022 S. 48 und S. 71
+2021,passiv,Accrued revenue share,8996,operativ,hoch,TAC-Verbindlichkeiten; Aufwand in Cost of revenues,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Deferred revenue,3288,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Long-term debt (inkl. Finance Lease),14817,nicht_operativ,hoch,Finanzschulden; Zinsen in OI&E,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Deferred revenue non-current,535,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Income taxes payable non-current,9176,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Deferred income taxes (Passiva),5257,nicht_operativ,hoch,Steuerposition,GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2021,passiv,Operating lease liabilities,11389,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-q4-2022 S. 48 (gedr. 47)
+2022,aktiv,Cash and cash equivalents,21879,nicht_operativ,hoch,Zinsertraege in OI&E,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Marketable securities,91883,nicht_operativ,hoch,Zinsen und Kursgewinne/-verluste in OI&E,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Accounts receivable net,40258,operativ,hoch,Forderungen aus Lieferungen und Leistungen,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Other current/non-current assets - Derivate,676,nicht_operativ,mittel,"Derivate-Aktiva lt. Note 3; Ergebnis ueberwiegend in OI&E/AOCI",GOOG-10-k-2023-final S. 70
+2022,aktiv,Other non-current assets - Marketable equity securities mit Lock-up,803,nicht_operativ,hoch,Wertpapiere; Gewinne/Verluste in OI&E,GOOG-10-k-2023-final S. 65
+2022,aktiv,Other current/non-current assets - operativer Rest,18003,operativ,niedrig,"Other current 10.775 (inkl. Vorraete 2.670) + Other non-current 8.707 (inkl. Intangibles 2.084) abzgl. Derivate und Lock-up-Wertpapiere",GOOG-10-k-2023-final S. 52; GOOG-10-k-q4-2022 S. 48
+2022,aktiv,Non-marketable securities (inkl. Equity-Methode),30492,nicht_operativ,hoch,Neubewertungen und Equity-Ergebnis in OI&E (Note 7),GOOG-10-k-2023-final S. 52 und S. 77
+2022,aktiv,Deferred income taxes (Aktiva),5261,nicht_operativ,hoch,Steuerposition,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Property and equipment net,112668,operativ,hoch,Sachanlagen; Abschreibungen im Operating income,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Operating lease assets,14381,operativ,hoch,Nutzungsrechte,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,aktiv,Goodwill,28960,operativ_goodwill,hoch,Goodwill,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Total stockholders equity,256144,eigenkapital,hoch,Eigenkapital,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Accounts payable,5128,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Accrued compensation and benefits,14028,operativ,hoch,Personalverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Accrued expenses - European Commission fines,9106,operativ,mittel,"EU-Bussen als Aufwand im Operating income (EBIT-Regel), schuldaehnlich",GOOG-10-k-2023-final S. 75 (gedr. 74)
+2022,passiv,Accrued expenses - Accrued purchases of property and equipment,3019,operativ,hoch,Investitionsverbindlichkeiten,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2022,passiv,Accrued expenses - Accrued customer liabilities,3619,operativ,hoch,Kundenverbindlichkeiten,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2022,passiv,Accrued expenses - Current operating lease liabilities,2477,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-2023-final S. 75 (gedr. 74)
+2022,passiv,Accrued expenses - Income taxes payable net,1632,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2022,passiv,Accrued expenses - kurzfr. Finance Lease und sonstige kurzfr. Schulden,298,nicht_operativ,hoch,Finanzschulden (Note 6),GOOG-10-k-2023-final S. 74 (gedr. 73)
+2022,passiv,Accrued expenses/Other long-term liabilities - Derivate,810,nicht_operativ,mittel,Derivate-Passiva lt. Note 3,GOOG-10-k-2023-final S. 70
+2022,passiv,Other accrued expenses und Other long-term liabilities - operativer Rest,19152,operativ,mittel,"Other accrued 18.013 abzgl. kurzfr. Schulden 298 + Other LT liabilities 2.247 abzgl. Derivate 810",GOOG-10-k-2023-final S. 52 und S. 75
+2022,passiv,Accrued revenue share,8370,operativ,hoch,TAC-Verbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Deferred revenue,3908,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Long-term debt (inkl. Finance Lease),14701,nicht_operativ,hoch,Finanzschulden,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Deferred revenue non-current,599,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Income taxes payable non-current,9258,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Deferred income taxes (Passiva),514,nicht_operativ,hoch,Steuerposition,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2022,passiv,Operating lease liabilities,12501,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Cash and cash equivalents,24048,nicht_operativ,hoch,Zinsertraege in OI&E,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Marketable securities,86868,nicht_operativ,hoch,Zinsen und Kursgewinne/-verluste in OI&E,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Accounts receivable net,47964,operativ,hoch,Forderungen aus Lieferungen und Leistungen,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Other current/non-current assets - Derivate,453,nicht_operativ,mittel,"Derivate-Aktiva lt. Note 3; Ergebnis ueberwiegend in OI&E/AOCI",GOOG-10-k-2023-final S. 70
+2023,aktiv,Other non-current assets - Marketable equity securities mit Lock-up,1400,nicht_operativ,mittel,"Wertpapiere; Gewinne/Verluste in OI&E (Betrag lt. Bericht gerundet 1,4 Mrd.)",GOOG-10-k-2023-final S. 66
+2023,aktiv,Other current/non-current assets - operativer Rest,20848,operativ,niedrig,"Other current 12.650 + Other non-current 10.051 abzgl. Derivate und Lock-up-Wertpapiere; keine weitere Aufgliederung",GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Non-marketable securities (inkl. Equity-Methode),31008,nicht_operativ,hoch,Neubewertungen und Equity-Ergebnis in OI&E (Note 7),GOOG-10-k-2023-final S. 52 und S. 77
+2023,aktiv,Deferred income taxes (Aktiva),12169,nicht_operativ,hoch,Steuerposition,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Property and equipment net,134345,operativ,hoch,Sachanlagen; Abschreibungen im Operating income,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Operating lease assets,14091,operativ,hoch,Nutzungsrechte,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,aktiv,Goodwill,29198,operativ_goodwill,hoch,Goodwill,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Total stockholders equity,283379,eigenkapital,hoch,Eigenkapital,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Accounts payable,7493,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Accrued compensation and benefits,15140,operativ,hoch,Personalverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Accrued expenses - European Commission fines,9525,operativ,mittel,"EU-Bussen als Aufwand im Operating income (EBIT-Regel), schuldaehnlich",GOOG-10-k-2023-final S. 75 (gedr. 74)
+2023,passiv,Accrued expenses - Accrued purchases of property and equipment,4679,operativ,hoch,Investitionsverbindlichkeiten,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2023,passiv,Accrued expenses - Accrued customer liabilities,4140,operativ,hoch,Kundenverbindlichkeiten,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2023,passiv,Accrued expenses - Current operating lease liabilities,2791,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-2023-final S. 75 (gedr. 74)
+2023,passiv,Accrued expenses - Income taxes payable net,2748,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-k-2023-final S. 75 (gedr. 74)
+2023,passiv,Accrued expenses - kurzfr. Anleihen und Finance Lease,1363,nicht_operativ,hoch,"Finanzschulden: current portion notes 1.000 + Finance Lease/sonstige 363 (Note 6)",GOOG-10-k-2023-final S. 74 (gedr. 73)
+2023,passiv,Accrued expenses/Other long-term liabilities - Derivate,445,nicht_operativ,mittel,Derivate-Passiva lt. Note 3,GOOG-10-k-2023-final S. 70
+2023,passiv,Other accrued expenses und Other long-term liabilities - operativer Rest,22093,operativ,mittel,"Other accrued 22.285 abzgl. kurzfr. Schulden 1.363 + Other LT liabilities 1.616 abzgl. Derivate 445",GOOG-10-k-2023-final S. 52 und S. 75
+2023,passiv,Accrued revenue share,8876,operativ,hoch,TAC-Verbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Deferred revenue,4137,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Long-term debt (inkl. Finance Lease),13253,nicht_operativ,hoch,Finanzschulden,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Deferred revenue non-current,911,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Income taxes payable non-current,8474,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Deferred income taxes (Passiva),485,nicht_operativ,hoch,Steuerposition,GOOG-10-k-2023-final S. 52 (gedr. 51)
+2023,passiv,Operating lease liabilities,12460,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-k-2023-final S. 52 (gedr. 51)
+2024,aktiv,Cash and cash equivalents,23466,nicht_operativ,hoch,Zinsertraege in OI&E,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Marketable securities,72191,nicht_operativ,hoch,Zinsen und Kursgewinne/-verluste in OI&E,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Accounts receivable net,52340,operativ,hoch,Forderungen aus Lieferungen und Leistungen,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Other current/non-current assets - Derivate,1728,nicht_operativ,mittel,"Derivate-Aktiva lt. Note 3; Ergebnis ueberwiegend in OI&E/AOCI",GOOG-10-K-2025 S. 67
+2024,aktiv,Other non-current assets - Marketable equity securities mit Lock-up,266,nicht_operativ,hoch,Wertpapiere; Gewinne/Verluste in OI&E,GOOG-10-K-2025 S. 62
+2024,aktiv,Other current/non-current assets - operativer Rest,28594,operativ,niedrig,"Other current 15.714 + Other non-current 14.874 abzgl. Derivate und Lock-up-Wertpapiere; enthaelt nicht bezifferte Wandeldarlehen und Sicherheiten",GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Non-marketable securities (inkl. Equity-Methode),37982,nicht_operativ,hoch,Neubewertungen und Equity-Ergebnis in OI&E (Note 7),GOOG-10-K-2025 S. 49 und S. 75
+2024,aktiv,Deferred income taxes (Aktiva),17180,nicht_operativ,hoch,Steuerposition,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Property and equipment net,171036,operativ,hoch,Sachanlagen (inkl. Finance Lease 2.585); Abschreibungen im Operating income,GOOG-10-K-2025 S. 49 und S. 70
+2024,aktiv,Operating lease assets,13588,operativ,hoch,Nutzungsrechte,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,aktiv,Goodwill,31885,operativ_goodwill,hoch,Goodwill,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Total stockholders equity,325084,eigenkapital,hoch,Eigenkapital,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Accounts payable,7987,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Accrued compensation and benefits,15069,operativ,hoch,Personalverbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Accrued expenses - Accrued fines and settlements,9830,operativ,mittel,"Bussen/Vergleiche als Aufwand im Operating income (EBIT-Regel), schuldaehnlich",GOOG-10-K-2025 S. 74 (gedr. 73)
+2024,passiv,Accrued expenses - Accrued purchases of property and equipment,7104,operativ,hoch,Investitionsverbindlichkeiten,GOOG-10-K-2025 S. 74 (gedr. 73)
+2024,passiv,Accrued expenses - Accrued customer liabilities,4304,operativ,hoch,Kundenverbindlichkeiten,GOOG-10-K-2025 S. 74 (gedr. 73)
+2024,passiv,Accrued expenses - Payables to brokers for unsettled investment trades,3866,nicht_operativ,hoch,Gehoert zu Wertpapieren (Ergebnis in OI&E),GOOG-10-K-2025 S. 74 (gedr. 73)
+2024,passiv,Accrued expenses - Income taxes payable net,2905,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-K-2025 S. 74 (gedr. 73)
+2024,passiv,Accrued expenses - Current operating lease liabilities,2887,nicht_operativ,hoch,Leasingverbindlichkeit (Note 4),GOOG-10-K-2025 S. 70
+2024,passiv,Finance lease liabilities (kurz- und langfristig),1677,nicht_operativ,hoch,"Leasingverbindlichkeit: 235 in Accrued expenses, 1.442 in Other LT liabilities (Note 4)",GOOG-10-K-2025 S. 70
+2024,passiv,Accrued expenses - current portion of long-term notes,999,nicht_operativ,hoch,Finanzschulden (Note 6),GOOG-10-K-2025 S. 72 (gedr. 71)
+2024,passiv,Accrued expenses - Commercial paper,2300,nicht_operativ,niedrig,"Finanzschulden; Betrag lt. Bericht gerundet 2,3 Mrd., Ausweis in Accrued expenses angenommen (keine eigene Bilanzzeile)",GOOG-10-K-2025 S. 72 (gedr. 71)
+2024,passiv,Other long-term liabilities - Deferred tax liabilities,720,nicht_operativ,mittel,"Steuerposition; abgeleitet: bilanzierte latente Steueransprueche 17.180 minus netto 16.460 (Note 14)",GOOG-10-K-2025 S. 49 und S. 86
+2024,passiv,Accrued expenses/Other long-term liabilities - Derivate,612,nicht_operativ,mittel,Derivate-Passiva lt. Note 3,GOOG-10-K-2025 S. 67
+2024,passiv,Other accrued expenses und Other long-term liabilities - operativer Rest,18718,operativ,mittel,"Other accrued 23.219 + Other LT liabilities 4.694 abzgl. Leasing, Anleihen, CP, latente Steuern und Derivate; enthaelt langfr. Deferred revenue",GOOG-10-K-2025 S. 49 und S. 74
+2024,passiv,Accrued revenue share,9802,operativ,hoch,TAC-Verbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Deferred revenue,5036,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Long-term debt,10883,nicht_operativ,hoch,Finanzschulden,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Income taxes payable non-current,8782,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-K-2025 S. 49 (gedr. 48)
+2024,passiv,Operating lease liabilities,11691,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Cash and cash equivalents,30708,nicht_operativ,hoch,Zinsertraege in OI&E,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Marketable securities,96135,nicht_operativ,hoch,Zinsen und Kursgewinne/-verluste in OI&E,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Accounts receivable net,62886,operativ,hoch,Forderungen aus Lieferungen und Leistungen,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Other current/non-current assets - Derivate,732,nicht_operativ,mittel,"Derivate-Aktiva lt. Note 3; Ergebnis ueberwiegend in OI&E/AOCI",GOOG-10-K-2025 S. 67
+2025,aktiv,Other current/non-current assets - operativer Rest,31822,operativ,niedrig,"Other current 16.309 + Other non-current 16.245 abzgl. Derivate; Lock-up-Wertpapiere und Wandeldarlehen 2025 nicht beziffert",GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Non-marketable securities (inkl. Equity-Methode),68687,nicht_operativ,hoch,Neubewertungen (Gewinn Equity securities 2025: 24.080) und Equity-Ergebnis in OI&E (Note 7),GOOG-10-K-2025 S. 49 und S. 75
+2025,aktiv,Deferred income taxes (Aktiva),9113,nicht_operativ,hoch,Steuerposition,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Property and equipment net,246597,operativ,hoch,Sachanlagen (inkl. Finance Lease 4.797); Abschreibungen im Operating income,GOOG-10-K-2025 S. 49 und S. 70
+2025,aktiv,Operating lease assets,15221,operativ,hoch,Nutzungsrechte,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,aktiv,Goodwill,33380,operativ_goodwill,hoch,Goodwill,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Total stockholders equity,415265,eigenkapital,hoch,Eigenkapital,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Accounts payable,12200,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Accrued compensation and benefits,17546,operativ,hoch,Personalverbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Accrued expenses - Accrued fines and settlements,15594,operativ,mittel,"Bussen/Vergleiche als Aufwand im Operating income (EBIT-Regel), schuldaehnlich",GOOG-10-K-2025 S. 74 (gedr. 73)
+2025,passiv,Accrued expenses - Accrued purchases of property and equipment,8877,operativ,hoch,Investitionsverbindlichkeiten,GOOG-10-K-2025 S. 74 (gedr. 73)
+2025,passiv,Accrued expenses - Accrued customer liabilities,5029,operativ,hoch,Kundenverbindlichkeiten,GOOG-10-K-2025 S. 74 (gedr. 73)
+2025,passiv,Accrued expenses - Payables to brokers for unsettled investment trades,950,nicht_operativ,hoch,Gehoert zu Wertpapieren (Ergebnis in OI&E),GOOG-10-K-2025 S. 74 (gedr. 73)
+2025,passiv,Accrued expenses - Income taxes payable net,523,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-K-2025 S. 74 (gedr. 73)
+2025,passiv,Accrued expenses - Current operating lease liabilities,3209,nicht_operativ,hoch,Leasingverbindlichkeit (Note 4),GOOG-10-K-2025 S. 70
+2025,passiv,Finance lease liabilities (kurz- und langfristig),2500,nicht_operativ,hoch,"Leasingverbindlichkeit: 441 in Accrued expenses, 2.059 in Other LT liabilities (Note 4)",GOOG-10-K-2025 S. 70
+2025,passiv,Accrued expenses - current portion of long-term notes,1996,nicht_operativ,hoch,Finanzschulden (Note 6; kein Commercial paper per 31.12.2025),GOOG-10-K-2025 S. 72 (gedr. 71)
+2025,passiv,Other long-term liabilities - Deferred tax liabilities,919,nicht_operativ,mittel,"Steuerposition; abgeleitet: bilanzierte latente Steueransprueche 9.113 minus netto 8.194 (Note 14)",GOOG-10-K-2025 S. 49 und S. 86
+2025,passiv,Accrued expenses/Other long-term liabilities - Derivate,379,nicht_operativ,mittel,Derivate-Passiva lt. Note 3,GOOG-10-K-2025 S. 67
+2025,passiv,Other accrued expenses und Other long-term liabilities - operativer Rest,24030,operativ,mittel,"Other accrued 24.584 + Other LT liabilities 8.449 abzgl. Leasing, Anleihen, latente Steuern und Derivate; enthaelt langfr. Deferred revenue und Garantieverpflichtungen",GOOG-10-K-2025 S. 49 und S. 74
+2025,passiv,Accrued revenue share,10864,operativ,hoch,TAC-Verbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Deferred revenue,6578,operativ,hoch,Vertragsverbindlichkeiten,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Long-term debt,46547,nicht_operativ,hoch,"Finanzschulden (2025 neu: 22,5 Mrd. USD- und 13,25 Mrd. EUR-Anleihen)",GOOG-10-K-2025 S. 49 und S. 72
+2025,passiv,Income taxes payable non-current,9531,nicht_operativ,hoch,Ertragsteuerschuld,GOOG-10-K-2025 S. 49 (gedr. 48)
+2025,passiv,Operating lease liabilities,12744,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),GOOG-10-K-2025 S. 49 (gedr. 48)

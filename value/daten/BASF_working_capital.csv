@@ -1,0 +1,38 @@
+jahr,position,seite,betrag,cashflow_zeile,quelle
+2016,Vorraete,aktiv,10005,Veraenderung der Vorraete,BASF_Bericht_2017 S. 180 (Bilanz); identisch BASF_Bericht_2023 S. 318
+2016,Forderungen aus Lieferungen und Leistungen,aktiv,10952,Veraenderung der Forderungen (inkl. uebrige Forderungen),BASF_Bericht_2017 S. 180 (Bilanz); identisch BASF_Bericht_2019 S. 293
+2016,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,4610,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2017 S. 180 (Bilanz)
+2017,Vorraete,aktiv,10303,Veraenderung der Vorraete,BASF_Bericht_2017 S. 180 (Bilanz); identisch BASF_Bericht_2023 S. 318
+2017,Forderungen aus Lieferungen und Leistungen,aktiv,11190,Veraenderung der Forderungen (inkl. uebrige Forderungen),"BASF_Bericht_2017 S. 180 (Bilanz; urspruenglicher Ausweis inkl. Bank Acceptance Drafts, gleiche Abgrenzung wie 2016 - angepasst 10.801 laut BASF_Bericht_2019 S. 293 Fussnote c bewusst nicht verwendet)"
+2017,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,4971,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2017 S. 180 (Bilanz)
+2018,Vorraete,aktiv,12166,Veraenderung der Vorraete,"BASF_Bericht_2019 S. 197 (Bilanz, Vorjahresspalte; ohne Oel und Gas - in Veraeusserungsgruppe 14.607 ohne Aufgliederung)"
+2018,Forderungen aus Lieferungen und Leistungen,aktiv,10665,Veraenderung der Forderungen,"BASF_Bericht_2019 S. 197 (Bilanz, Vorjahresspalte; neue Abgrenzung ohne Bank Acceptance Drafts; ohne Oel und Gas)"
+2018,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,5122,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,"BASF_Bericht_2019 S. 198 (Bilanz, Vorjahresspalte; ohne Oel und Gas)"
+2019,Vorraete,aktiv,11223,Veraenderung der Vorraete,BASF_Bericht_2019 S. 197 (Bilanz); identisch BASF_Bericht_2023 S. 318 (Zehnjahresuebersicht)
+2019,Forderungen aus Lieferungen und Leistungen,aktiv,9093,Veraenderung der Forderungen (2020: inkl. uebrige Forderungen),BASF_Bericht_2019 S. 197 (Bilanz); identisch BASF_Bericht_2023 S. 318
+2019,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,5087,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2019 S. 198 (Bilanz)
+2019,Vorraete in Veraeusserungsgruppen Pigmente und Bauchemie,aktiv,682,Veraenderung der Vorraete,BASF_Bericht_2019 S. 218 (Veraeusserungsgruppen 31.12.2019: 383+299; Geschaefte 2019 in KFR enthalten)
+2019,Forderungen LuL in Veraeusserungsgruppen Pigmente und Bauchemie,aktiv,631,Veraenderung der Forderungen,BASF_Bericht_2019 S. 218 (109+522)
+2019,Verbindlichkeiten LuL in Veraeusserungsgruppen Pigmente und Bauchemie,passiv,242,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2019 S. 218 (51+191)
+2020,Vorraete,aktiv,10010,Veraenderung der Vorraete,BASF_Bericht_2021 S. 196 (Bilanz)
+2020,Forderungen aus Lieferungen und Leistungen,aktiv,9466,Veraenderung der Forderungen (inkl. uebrige Forderungen),BASF_Bericht_2021 S. 196 (Bilanz)
+2020,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,5291,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2021 S. 197 (Bilanz)
+2021,Vorraete,aktiv,13868,Veraenderung der Vorraete,BASF_Bericht_2021 S. 196 (Bilanz)
+2021,Vorraete in Veraeusserungsgruppe Kaolinmineralien,aktiv,44,Veraenderung der Vorraete,BASF_Bericht_2021 S. 212 (Veraeusserungsgruppen; Geschaeft bis 2022 im Konzern)
+2021,Forderungen aus Lieferungen und Leistungen,aktiv,11942,Veraenderung der Forderungen (inkl. uebrige Forderungen),BASF_Bericht_2021 S. 196 (Bilanz)
+2021,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,7826,Veraenderung der geschaeftsbedingten Verbindlichkeiten und sonstigen Rueckstellungen,BASF_Bericht_2021 S. 197 (Bilanz)
+2022,Vorraete,aktiv,16028,Veraenderung der Vorraete,BASF_Bericht_2023 S. 229 (Bilanz)
+2022,Forderungen aus Lieferungen und Leistungen,aktiv,12055,Veraenderung der Forderungen aus Lieferungen und Leistungen,BASF_Bericht_2023 S. 229 (Bilanz)
+2022,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,8434,Veraenderung der Verbindlichkeiten aus Lieferungen und Leistungen,BASF_Bericht_2023 S. 230 (Bilanz)
+2023,Vorraete,aktiv,13876,Veraenderung der Vorraete,BASF_Bericht_2023 S. 229 (Bilanz)
+2023,Forderungen aus Lieferungen und Leistungen,aktiv,10414,Veraenderung der Forderungen aus Lieferungen und Leistungen,BASF_Bericht_2023 S. 229 (Bilanz)
+2023,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,6741,Veraenderung der Verbindlichkeiten aus Lieferungen und Leistungen,BASF_Bericht_2023 S. 230 (Bilanz)
+2024,Vorraete,aktiv,13681,Veraenderung der Vorraete,BASF_Bericht_2025 S. 304 (Bilanz; inkl. Coatings - nicht angepasst)
+2024,Forderungen aus Lieferungen und Leistungen,aktiv,10393,Veraenderung der Forderungen aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 304 (Bilanz; inkl. Coatings)
+2024,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,6923,Veraenderung der Verbindlichkeiten aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 305 (Bilanz; inkl. Coatings)
+2025,Vorraete,aktiv,12168,Veraenderung der Vorraete,BASF_Bericht_2025 S. 304 (Bilanz; ohne Coatings)
+2025,Vorraete in Veraeusserungsgruppe Coatings,aktiv,535,Veraenderung der Vorraete,BASF_Bericht_2025 S. 324 (Veraeusserungsgruppe Coatings) und S. 55
+2025,Forderungen aus Lieferungen und Leistungen,aktiv,8325,Veraenderung der Forderungen aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 304 (Bilanz; ohne Coatings)
+2025,Forderungen LuL in Veraeusserungsgruppe Coatings,aktiv,764,Veraenderung der Forderungen aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 324 und S. 55
+2025,Verbindlichkeiten aus Lieferungen und Leistungen,passiv,5484,Veraenderung der Verbindlichkeiten aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 305 (Bilanz; ohne Coatings)
+2025,Verbindlichkeiten LuL in Veraeusserungsgruppe Coatings,passiv,305,Veraenderung der Verbindlichkeiten aus Lieferungen und Leistungen,BASF_Bericht_2025 S. 324 und S. 57

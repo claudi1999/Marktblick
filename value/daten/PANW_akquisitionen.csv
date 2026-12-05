@@ -1,0 +1,23 @@
+jahr,ziel,kaufpreis,goodwill,wertminderung,wertminderung_jahr,quelle
+2017,"LightCyber (Verhaltensanalyse), bar",103.1,,,,PANW 2018 Annual Report & Proxy.pdf S. 164
+2018,"Evident.io (Cloud-Sicherheit, später Prisma Cloud), bar",292.9,209.8,,,PANW 2018 Annual Report & Proxy.pdf S. 163; keine Goodwill-Wertminderung FY2020-2026 lt. 10-K (Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL.pdf S. 206; PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf S. 249)
+2018,Secdo (Endpoint Detection & Response),82.7,68.6,,,PANW 2018 Annual Report & Proxy.pdf S. 164; PANW 2020 Annual Report & Proxy.pdf S. 183
+2019,RedLock (Cloud-Sicherheitsanalyse),158.2,113.6,,,PANW 2020 Annual Report & Proxy.pdf S. 183
+2019,"Demisto (SOAR, heute Cortex XSOAR)",474.2,387.8,,,PANW 2020 Annual Report & Proxy.pdf S. 182
+2019,"Twistlock (Container-Sicherheit, Prisma Cloud)",378.1,300.6,,,PANW 2020 Annual Report & Proxy.pdf S. 180-181
+2019,PureSec (Serverless-Sicherheit),36.8,24.4,,,PANW 2020 Annual Report & Proxy.pdf S. 181
+2020,"Zingbox (IoT-Sicherheit), bar",66.4,48.1,,,PANW 2020 Annual Report & Proxy.pdf S. 180
+2020,Aporeto (Machine-Identity-Sicherheit),144.1,111.3,,,PANW 2020 Annual Report & Proxy.pdf S. 179
+2020,"CloudGenix (SD-WAN, Prisma Access/SASE)",402.7,301.2,,,PANW 2020 Annual Report & Proxy.pdf S. 178
+2021,"The Crypsis Group (Incident Response, Unit 42)",227.7,157.6,,,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL.pdf S. 214-216
+2021,"Expanse (Attack Surface Management, Cortex); davon 340,7 in Aktien",797.2,598.2,,,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL.pdf S. 214
+2021,"Bridgecrew (Code-to-Cloud-Sicherheit, Prisma Cloud)",156.9,129.6,,,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL.pdf S. 214
+2023,"Cider Security (Anwendungssicherheit, Prisma Cloud)",198.3,164.6,,,PANW -- 2024 Annual Report and Proxy.pdf S. 248 (gedr. S. 79)
+2024,Dig Security (Data Security Posture Management),255.4,186.4,,,PANW -- 2024 Annual Report and Proxy.pdf S. 247 (gedr. S. 78); PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf S. 263
+2024,"Talon Cyber Security (Enterprise Browser, Prisma SASE)",458.6,236.9,,,PANW -- 2024 Annual Report and Proxy.pdf S. 247 (gedr. S. 78); PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf S. 264
+2025,"IBM QRadar SaaS-Assets (Kunden/IP, Migration zu Cortex XSIAM); 500 bar + bedingter Kaufpreis 649 (Spanne unabgezinst 0,3-0,5 Mrd.) - 6 Rückzahlung",1143,701,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 261-262 (10-K S. 83-84)"
+2025,Protect AI (KI-Sicherheit),635,516,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 262"
+2026,"Chronosphere (Observability, neue Plattform); vorläufige Kaufpreisallokation",2951,2364,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 258 (10-K S. 80)"
+2026,"CyberArk (Identity Security, heute Idira; größter Kauf der Firmengeschichte): 2.308 bar + 18.488 in 112 Mio. eigenen Aktien + 265 Ersatz-Awards; immaterielle Werte 6.279; vorläufig",21061,14800,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 258-259 (10-K S. 80-81); Prüfer-CAM S. 239"
+2026,Koi Security (Agentic Endpoint Security),231,169,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 260"
+2026,Portkey (AI Gateway),117,110,,,"""PANW_PXY_2026 Combo_WO55_WR (Final) (1).pdf"" S. 260"

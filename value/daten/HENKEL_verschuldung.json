@@ -1,0 +1,85 @@
+{
+ "stichtag": 2025,
+ "zinsen_im_operativen_cf": false,
+ "quelle_zinsen": "2025-annual-report S. 348 (gedr. 346): 'Interest paid -109' steht im Cashflow aus Finanzierungstaetigkeit unter 'Dividends and interest paid' (inkl. Leasingzinsen, Fussnote S. 349); erhaltene Zinsen (91) im Investitions-CF. Der operative Cashflow (2.535) ist also VOR Zinsen. Henkel zieht im Free Cashflow 'Net interest paid' (-18) separat ab (S. 349). Gleiches Muster in allen Berichten 2016-2025 (z. B. 2017-annual-report S. 116, 2021-annual-report S. 182) und im Halbjahresbericht 2026 S. 28.",
+ "branche_typ": "normal",
+ "branche_begruendung": "Einschaetzung: Konsumgueter (Consumer Brands: Waschmittel, Haarpflege) und Klebstoffe (Adhesive Technologies) mit stabilen Margen (bereinigte EBIT-Marge-Prognose 2026 14,5-16,0 %, 2025-annual-report S. 150); Adhesive Technologies ist teils industrienah/konjunkturabhaengig, insgesamt aber kein ausgepraegt zyklisches Profil. Keine Finanzsparte.",
+ "faelligkeiten": [
+  {"jahr": "2026", "betrag": 1660, "quelle": "2025-annual-report S. 343 (kurzfristige Borrowings 1.660) und S. 397: Anleihe GBP 350 Mio. (401, faellig 30.09.2026), Anleihe USD 250 Mio. (213, faellig 17.11.2026), Commercial Paper 331, kurzfristige Bankverbindlichkeiten 708 (inkl. 47 erhaltene Sicherheiten, S. 398); Rest aufgelaufene Zinsen"},
+  {"jahr": "2027", "betrag": 650, "quelle": "2025-annual-report S. 397/S. 33: 2,625 % Anleihe 650 Mio. EUR, faellig 13.09.2027 (Buchwert 655 inkl. Fair-Value-Hedge-Anpassung)"},
+  {"jahr": "2027-2030", "betrag": 227, "quelle": "2025-annual-report S. 397 (langfristige Bankverbindlichkeiten 227) und S. 426 (Restlaufzeit 1-5 Jahre, Cashflow 239); Einzeljahre nicht aufgeschluesselt"},
+  {"jahr": "2032", "betrag": 500, "quelle": "2025-annual-report S. 397/S. 33: 0,5 % Anleihe 500 Mio. EUR, faellig 17.11.2032"}
+ ],
+ "zinsstruktur": {
+  "fix_anteil": 37,
+  "variabel_anteil": 63,
+  "nach_absicherung": true,
+  "absicherung": "Fix nach Sicherung: GBP-Anleihe (401, per Zins-Waehrungsswap in fixe EUR-Zahlungen), USD-Anleihe 1,75 % (213), EUR-Anleihe 0,5 % (500) = 1.114 von 3.042. Variabel: EUR-Anleihe 650 Mio. per Zinsswap (Nominal 650, Fair Value Hedge) von fix auf variabel gedreht, Commercial Paper 331, Bankverbindlichkeiten 935 (Zinsbindung < 1 Jahr). Vor Sicherung waeren alle Anleihen (1.777) fix. Henkel weist die Zinsrisikoposition nur netto (Aktiva minus Passiva) aus: fix -920, variabel +1.029 nach Sicherung; +100 Basispunkte = 20 Mio. EUR Ergebnis-/Eigenkapitaleffekt (10 GuV, 9 OCI).",
+  "quelle": "2025-annual-report S. 397 (Anleihen, Fussnoten 2-4; Bankverbindlichkeiten variabel), S. 414 (Zinsswaps 650 Fair Value Hedge, Zins-Waehrungsswaps 401), S. 428-430 (Zinsrisikoposition, Sensitivitaet); Prozentwerte selbst berechnet (1.114 / 3.042)"
+ },
+ "durchschnittszins": null,
+ "instrumente": [
+  {"name": "1,25 % Anleihe GBP 350 Mio. 2019/2026", "betrag": 401, "zins": 1.25, "faellig": "2026", "art": "fix", "quelle": "2025-annual-report S. 397 und S. 33 (faellig 30.09.2026; per Zins-Waehrungsswap in fixe EUR-Zahlungen getauscht)"},
+  {"name": "1,75 % Sustainability-Linked-Anleihe USD 250 Mio. 2021/2026", "betrag": 213, "zins": 1.75, "faellig": "2026", "art": "fix", "quelle": "2025-annual-report S. 397-398 und S. 33 (faellig 17.11.2026; SPT-3 verfehlt -> Aufschlag 0,25 Prozentpunkte bei Rueckzahlung; als Net-Investment-Hedge designiert)"},
+  {"name": "2,625 % Sustainability-Linked-Anleihe EUR 650 Mio. 2022/2027", "betrag": 655, "zins": 2.625, "faellig": "2027", "art": "variabel (per Zinsswap)", "quelle": "2025-annual-report S. 397-398 und S. 33 (faellig 13.09.2027; Kupon per Swap auf variabel; SPT-3 verfehlt -> +0,375 Prozentpunkte im letzten Laufzeitjahr; Rendite bei Emission 2,701 %)"},
+  {"name": "0,5 % Sustainability-Linked-Anleihe EUR 500 Mio. 2021/2032", "betrag": 500, "zins": 0.5, "faellig": "2032", "art": "fix", "quelle": "2025-annual-report S. 397 und S. 33 (faellig 17.11.2032; Step-up 0 Prozentpunkte)"},
+  {"name": "Commercial Paper (EUR- und USD-Programm je 2 Mrd.)", "betrag": 331, "zins": null, "faellig": "2026", "art": "kurzfristig/variabel", "quelle": "2025-annual-report S. 397"},
+  {"name": "Kurzfristige Bankverbindlichkeiten (inkl. 47 erhaltene Barsicherheiten)", "betrag": 708, "zins": null, "faellig": "2026", "art": "variabel", "quelle": "2025-annual-report S. 397-398"},
+  {"name": "Langfristige Bankverbindlichkeiten", "betrag": 227, "zins": null, "faellig": "2027-2030 (Restlaufzeit 1-5 Jahre)", "art": "variabel", "quelle": "2025-annual-report S. 397, S. 426"},
+  {"name": "Neu 07.01.2026: Anleihe CNY 1,5 Mrd. (ca. 182 Mio. EUR), Laufzeit 3 Jahre", "betrag": 182, "zins": null, "faellig": "2029", "art": "unbekannt (Kupon nicht genannt)", "quelle": "2025-annual-report S. 459 (Nachtragsbericht)"},
+  {"name": "Neu H1 2026: Anleiheemissionen zur Akquisitionsfinanzierung (Einzelheiten/Kupons nicht genannt)", "betrag": 1869, "zins": null, "faellig": "unbekannt", "art": "unbekannt", "quelle": "2026-henkel-halbjahresfinanzbericht S. 28 (Emissionen von Anleihen 1.869) und S. 17; Anleihen ohne Sicherungsbeziehung 30.06.2026 Buchwert 3.031 (31.12.2025: 1.116), S. 41"}
+ ],
+ "refinanzierungszins": {
+  "wert": 3.25,
+  "begruendung": "Juengste EUR-Anleihe mit bekannter Rendite: 650 Mio. EUR 2022/2027 mit 2,701 % Rendite bei Emission (2025-annual-report S. 33). Die 2026 begebenen Anleihen (1.869 Mio. EUR) werden im Halbjahresbericht ohne Kupon genannt. Bei Rating A/A2 und heutigem Zinsniveau fuer mehrjaehrige EUR-Unternehmensanleihen rund 3-3,5 % angenommen.",
+  "quelle": "Einschaetzung"
+ },
+ "covenants": [],
+ "rating": [
+  {"agentur": "S&P", "note": "A / A-1", "ausblick": "stabil", "quelle": "2025-annual-report S. 108 (gedr. 106); bestaetigt im 2026-henkel-halbjahresfinanzbericht S. 20"},
+  {"agentur": "Moody's", "note": "A2 / P-1", "ausblick": "stabil", "quelle": "2025-annual-report S. 108; 2026-henkel-halbjahresfinanzbericht S. 20"},
+  {"agentur": "Scope Ratings", "note": "A / S-1", "ausblick": "stabil", "quelle": "2025-annual-report S. 108; 2026-henkel-halbjahresfinanzbericht S. 20"}
+ ],
+ "kreditlinien": {
+  "betrag": 2000,
+  "genutzt": 0,
+  "laufzeit": "2030",
+  "quelle": "2025-annual-report S. 108 (zugesagte Kreditlinien 2,0 Mrd. EUR per 31.12.2025 ungenutzt) und S. 424 (syndizierte Linie 2,0 Mrd. EUR, im Juli 2025 verlaengert bis Juli 2030 plus Verlaengerungsoption 1 Jahr; zusaetzlich bilaterale Kredite 0,1 Mrd. EUR revolvierend bis 1 Jahr). Backup fuer CP-Programme (2 Mrd. EUR + 2 Mrd. USD)."
+ },
+ "gebundenes_cash": [],
+ "klumpen": [
+  {"beschreibung": "Akquisitionswelle 2026: ATP Adhesive Systems (903), Not Your Mother's (786), OLAPLEX (1.525, Zahlung 07.07.2026 nach Halbjahresstichtag), Stahl (2,1 Mrd. EUR, Closing ausstehend). Finanzschulden stiegen von 3.042 (31.12.2025) auf 6.092 (30.06.2026), Nettofinanzposition von +109 auf -1.855 - ohne OLAPLEX und Stahl. Nach beiden Zahlungen ist eine deutlich hoehere Nettoverschuldung zu erwarten.",
+   "stufe": "mittel",
+   "quelle": "2026-henkel-halbjahresfinanzbericht S. 4, S. 18, S. 36-38, S. 41; 2025-annual-report S. 459; Stufe und Ausblick = Einschaetzung"},
+  {"beschreibung": "Faelligkeiten 2026 = 1.660 von 3.042 (55 %) per 31.12.2025, davon 614 Anleihen (GBP, USD) und 1.039 Commercial Paper/Bankkredite; gedeckt durch Cash 2.708 + sofort verfuegbare Wertpapiere 389",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 342-343, S. 377, S. 397; Stufe = Einschaetzung"},
+  {"beschreibung": "Kurzfristfinanzierung stark ueber Commercial Paper (EUR/USD je 2 Mrd.) - per 30.06.2026 'Sonstige Finanzschulden' (CP + Banken) 2.399 (31.12.2025: 1.266); revolvierende CP-Nettoaufnahme H1 2026 1.430. Absicherung durch 2 Mrd. syndizierte Linie",
+   "stufe": "gering",
+   "quelle": "2026-henkel-halbjahresfinanzbericht S. 41, S. 45; 2025-annual-report S. 424; Stufe = Einschaetzung"},
+  {"beschreibung": "Finanzierung zentral ueber Henkel AG & Co. KGaA (alle Anleihen dort begeben); variable Zinsposition in CNY -476, USD -293 (netto Passiva)",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 107, S. 397, S. 429"}
+ ],
+ "weitere_risiken": [
+  {"beschreibung": "Pensionen: Anwartschaftsbarwert 3.948, Planvermoegen 3.631, Nettoverpflichtung 317 (Rueckstellung 492, Ueberdeckung 175 unter sonstigen Vermoegenswerten); Deutschland 2.660 DBO; Nettozinsaufwand Pensionen 17 (separat im Sonstigen Finanzergebnis). Zusaetzlich Erstattungsansprueche gegen Henkel Trust e.V./externe Pensionsfonds 121",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 389, S. 434, S. 377"},
+  {"beschreibung": "Sustainability-Linked-Anleihen: SPT-3 (Recyclingkunststoff) 2025 verfehlt -> +0,25 Prozentpunkte Aufschlag bei Rueckzahlung der USD-Anleihe, +0,375 Prozentpunkte im letzten Jahr der 650-Mio.-EUR-Anleihe",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 398, S. 32"},
+  {"beschreibung": "Change of Control: Henkel hat keine wesentlichen Vereinbarungen, die unter der Bedingung eines Kontrollwechsels infolge eines Uebernahmeangebots stehen; Familien-Stimmrechtspool haelt 61,85 % der Stimmrechte",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 41, S. 454"},
+  {"beschreibung": "Lieferantenfinanzierung (Supplier Finance): betroffene Lieferantenverbindlichkeiten 647 (Vorjahr 747), davon bereits von Banken an Lieferanten ausgezahlt 429; Zahlungsziele 84-137 Tage vs. 46-97 Tage ohne Programm - wirkt schuldenaehnlich auf den operativen CF",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 401; Stufe = Einschaetzung"},
+  {"beschreibung": "Zinsaenderung: +100 Basispunkte = 20 Mio. EUR (10 GuV/Cashflow, 9 Eigenkapital); vor den Akquisitionsanleihen 2026 gering",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 430"},
+  {"beschreibung": "Eventualverbindlichkeiten 5 (Gewaehrleistungen/Buergschaften) plus 26 im Zusammenhang mit geplanter Akquisition; Bestellobligo Sachanlagen 109; Zahlungsverpflichtungen fuer Anteilserwerbe 24 (31.12.2025). Keine Vermoegenswerte/Vorraete als Sicherheit verpfaendet",
+   "stufe": "gering",
+   "quelle": "2025-annual-report S. 454, S. 374, S. 380"}
+ ],
+ "notizen": "- Finanzschulden ('Borrowings') enthalten KEIN Leasing; Leasing (666) steht unter 'Other financial liabilities' (2025-annual-report S. 399). Henkel-Nettofinanzposition 31.12.2025: +109 (Nettoliquiditaet) = Cash 2.708 + sofort monetarisierbare Wertpapiere/Termingelder 394 (davon 389 kurzfristig) + gestellte Sicherheiten 2 - Borrowings 3.042 + Derivate netto 47 (S. 106, S. 377, S. 399). CSV-Rechnung (FS kurz + lang + Leasing - Cash) = 1.000; Differenz = Leasing 666 + Wertpapiere 394 + Sicherheiten/Derivate 49. Vorjahre: NFP lt. Henkel 2016 -2.301, 2017 -3.225, 2018 -2.895, 2019 -2.045, 2020 -888, 2021 -292, 2022 -1.276, 2023 +12, 2024 -93 (2017-annual-report S. 84; 2019-annual-report S. 100; 2025-annual-report S. 106); Abweichungen zur CSV (Cash + kurzfr. Finanzanlagen - FS) erklaeren sich durch gestellte Sicherheiten (2021: 147), Derivate und 2022 durch Cash in Veraeusserungsgruppe (135).\n- Faelligkeiten Summe 3.037 vs. Borrowings 3.042 (Differenz = Fair-Value-Hedge-Anpassung 650-Mio.-Anleihe bzw. Zinsabgrenzung).\n- Zinsaufwand = GuV-Zeile 'Interest expense' (2025: 99; davon Zinsen an Dritte 98, Zinsanteil Devisentermingeschaefte 1, S. 434; Leasingzinsen 25, S. 375). Nicht enthalten: Pensionszinsen netto -17, Waehrungsverluste -73, sonstige Finanzaufwendungen -63 (inkl. IAS-29-Effekte Tuerkei -39). Ab 2020 enthaelt 'Interest expense' den Zinsanteil von Devisentermingeschaeften (2020: 15, 2021: 19, 2022: 27, 2023: 20, 2024: 5, 2025: 1); 2016-2019 entsprach 'Interest expense' den Zinsen an Dritte.\n- Gezahlte Zinsen im Finanzierungs-CF (zinsen_im_operativen_cf = false). 2023 Umstellung: erhaltene Zinsen in den Investitions-CF, Zinsanteil Devisentermine in gezahlte Zinsen (2023-annual-report S. 219, Vorjahr 2022 angepasst).\n- Aktivierte Fremdkapitalkosten: keine (2025-annual-report S. 374; 2017-annual-report S. 134).\n- Durchschnittszins: nicht genannt -> null.\n- Covenants: in keinem Bericht 2016-2025 werden Financial Covenants oder Rating-Trigger erwaehnt -> leere Liste.\n- Hybridanleihe: In den Berichten 2017-2025 und im Halbjahresbericht 2026 keine Hybridanleihe gefunden (weder im Eigen- noch im Fremdkapital); die fruehere Hybridanleihe ist in den vorliegenden Quellen nicht mehr enthalten.\n- Leasing 2016-2018 nur Finanzierungsleasing IAS 17 (17/13/5), nicht vergleichbar mit IFRS 16 ab 2019 (551); Leasing-Abschreibungen erst ab 2019 ausgewiesen.\n- Aufnahme/Rueckzahlung: 'Other changes in borrowings' (CP, kurzfr. Bankkredite) nur netto; 2016/2017 auch Anleihen nur netto ('Repayment / Issuance of bonds' +2.221/+535), daher Rueckzahlung 0 = nicht separat ausgewiesen. 2018 Tilgung syndizierter USD-Bankkredit (Repayment of non-current bank liabilities -947, 2019-annual-report S. 142).\n- Kreditlinien-Historie: 1,5 Mrd. bis 2023 (2019-annual-report S. 215), 1,6 Mrd. (2023-annual-report S. 147), 2,0 Mrd. bis 2030 (2025). Anleiheprogramme: Debt Issuance 10 Mrd. EUR und CNY 15 Mrd. (ca. 2 Mrd. EUR) (2025-annual-report S. 424).\n- Gebundenes Cash: keine Verfuegungsbeschraenkungen genannt. Saisonalitaet: Nettofinanzposition unter dem Jahr schwaecher (30.06.2025: -494 vs. 31.12.2024: -93 und 31.12.2025: +109; Dividendenzahlung im 2. Quartal), 2026-henkel-halbjahresfinanzbericht S. 18.\n- UNTERJAEHRIG 30.06.2026 (2026-henkel-halbjahresfinanzbericht S. 22-23, S. 28, S. 41): Finanzschulden 6.091 (lang 3.261, kurz 2.830), Cash 3.987, Leasing 685, Nettofinanzposition -1.855; Umlaufvermoegen 11.927, Vorraete 2.712, kurzfr. Verbindlichkeiten 9.944; Anleiheemissionen 1.869, CP netto +1.430, Bankkredite -382; Zinsaufwand H1 68 (Vorjahr 53), gezahlte Zinsen 46; Leverage 0,9x, Zinsdeckung 27,6x (S. 19). OLAPLEX-Zahlung 1.525 am 07.07.2026 und Stahl (2,1 Mrd.) noch nicht enthalten. Q3-Mitteilung 2026 S. 7: keine wesentlichen Aenderungen der Finanzlage gegenueber 30.06.2026 (Angabe des Unternehmens).\n- Kennzahlen lt. Henkel 2025: Leverage (erweiterte NFP/EBITDA) 0,3x, Zinsdeckung EBITDA/(Zinsaufwand + Pensionszinsen) 31,8x, EK-Quote 63,3 % (2025-annual-report S. 108)."
+}

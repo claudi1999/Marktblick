@@ -1,0 +1,15 @@
+jahr,ziel,kaufpreis,goodwill,wertminderung,wertminderung_jahr,quelle
+2016,"Chemetall (Oberflächentechnik, von Albemarle); Kaufpreis 3,1 Mrd. US$ - Spalte kaufpreis = Auszahlungen für Akquisitionen 2016 gesamt inkl. Yinfan (EUR-Kaufpreis nicht separat genannt); 2026 mit Coatings an Carlyle verkauft",2849,1564,786,2020,BASF_Bericht_2017 S.198; BASF_Bericht_2021 S.237 (Goodwill-Wertminderung Surface Treatment 786 Mio. € in 2020)
+2018,"Saatgut-, Glufosinat-, Gemüsesaatgut- und Trait-Geschäfte von Bayer",7475,1188,,,"BASF_Bericht_2019 S.210-211 (Gesamtkaufpreis 7.475, Goodwill 1.188); keine Goodwill-Wertminderung Agricultural Solutions bis 2025 (BASF_Bericht_2025 S.360)"
+2020,Polyamidgeschäft (PA 6.6) von Solvay,1319,21,,,BASF_Bericht_2021 S.208 (Kaufpreis 1.319; Goodwill 21 = alle Akquisitionen 2020)
+2021,BASF Shanshan Battery Materials (51 %),616,254,,,"BASF_Bericht_2021 S.207; 2023 Wertminderungen 370 Mio. € auf Sachanlagen in Surface Technologies v. a. Batteriematerialien (BASF_Bericht_2023 S.270), keine Goodwill-Wertminderung (S.269)"
+2024,MDI-Anlage Shanghai (Trennung Joint Venture mit Huntsman),192,0,,,BASF_Bericht_2025 S.318-319
+2026,"AgBiTech (100 %, biologischer Pflanzenschutz); Kaufpreis nicht veröffentlicht",,,,,BASF_Bericht_2025 S.89; BASF_Halbjahresfinanzbericht_2026 S.5
+2019,"Zusammenschluss Wintershall mit DEA (Wintershall Dea, Equity-Beteiligung) - kein Kaufpreis; Wertminderungen/Entkonsolidierung Russland 2022: 6.517 Mio. € BASF-Anteil nach Steuern, überwiegend eingebrachtes Wintershall-Vermögen, daher nicht als Akquisitions-Wertminderung gezählt",,,,,BASF_Bericht_2019 S.8-9; BASF_Bericht_2023 S.256
+2019,Desinvestition: Papier- und Wasserchemikalien an Solenis (gegen 49 % Beteiligung),,,,,BASF_Bericht_2019 S.43
+2020,"Desinvestition: Bauchemie an Lone Star - Verkaufspreis 3,17 Mrd. € ohne Barmittel/Finanzschulden",,,,,BASF_Bericht_2019 S.43; BASF_Bericht_2021 S.209
+2021,"Desinvestition: Pigmente an DIC - Kaufpreis 1.150 Mio. €, Verkaufspreis nach Anpassungen 1.010 Mio. €",,,,,BASF_Bericht_2019 S.43; BASF_Bericht_2021 S.209
+2024,"Desinvestition: E&P-Geschäft Wintershall Dea an Harbour Energy - BASF-Anteil Barzahlung 1,29 Mrd. US$ plus 39,59 % an Harbour; Einzahlung 1.725 Mio. €",,,,,"BASF_Bericht_2025 S.59, S.321"
+2025,"Desinvestition: Brasilianische Bautenanstrichmittel an Sherwin-Williams - 1,15 Mrd. US$, Verkaufspreis 981 Mio. €, Abgangsgewinn nach Steuern 400 Mio. €",,,,,BASF_Bericht_2025 S.320-321
+2026,"Desinvestition: Coatings an Carlyle - Unternehmenswert 7,7 Mrd. €, Barzufluss vor Steuern rund 5,8 Mrd. €, 40 % an Surventis, Veräußerungsgewinn 3.507 Mio. €",,,,,"BASF_Halbjahresfinanzbericht_2026 S.5, S.8"
+2026,Desinvestition: Teilverkauf Harbour-Energy-Anteile - Einzahlungen 831 Mio. € (H1) + 434 Mio. € (Q3),,,,,BASF_Halbjahresfinanzbericht_2026 S.12; BASF_Quartalsmitteilung_03-2026 (2) S.10

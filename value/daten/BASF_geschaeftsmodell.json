@@ -1,0 +1,86 @@
+{
+  "kurzbeschreibung": "BASF ist der groesste Chemiekonzern der Welt mit Sitz in Ludwigshafen. Das Unternehmen stellt aus Erdoel- und Erdgasprodukten (z. B. Naphtha) Grund- und Zwischenchemikalien her und veredelt sie in vernetzten Grossanlagen (\"Verbund\") weiter zu Kunststoffen, Zusatzstoffen, Inhaltsstoffen fuer Kosmetik und Ernaehrung, Katalysatoren und Batteriematerialien. Daneben verkauft BASF Saatgut und Pflanzenschutzmittel an die Landwirtschaft.",
+  "wie_verdient_es_geld": "BASF verkauft vor allem Produkte, keine Dienstleistungen: Chemikalien und Werkstoffe werden in grossen Mengen an Industriekunden geliefert. Der Preis richtet sich bei den Basis- und Zwischenprodukten weitgehend nach Rohstoffkosten, Kapazitaeten und Angebot am Weltmarkt. Bei Spezialitaeten (z. B. Pflanzenschutz, Kosmetik-Inhaltsstoffe) spielen Leistung und Innovation eine groessere Rolle. Abos oder Lizenzgebuehren spielen keine nennenswerte Rolle. Verdient wird an der Spanne zwischen Verkaufspreis und Rohstoff-/Energiekosten (\"Marge\"), und diese schwankt stark.",
+  "wer_zahlt_und_warum": "Rund 75.000 Geschaeftskunden (vor allem globale Grosskunden und Mittelstaendler), fast nur Business-to-Business. Die groessten Kundenbranchen sind Chemie und Kunststoffe (ueber 20 % des Umsatzes), danach Transport/Automobil, Landwirtschaft und Konsumgueter (je 10-20 %). Die Kunden brauchen die Stoffe als Vorprodukte fuer ihre eigene Produktion; ein einzelnes BASF-Produkt ist meist ein kleiner, aber unverzichtbarer Kostenanteil. Bei vielen Basisprodukten koennen die Kunden aber auf andere Anbieter ausweichen, weil die Ware austauschbar ist (Einschaetzung).",
+  "quelle_beschreibung": "BASF_Bericht_2025 S. 11-14, S. 25-28, S. 154-155",
+  "umsatzquellen": [
+    {"name": "Materials", "anteil": 21.4, "beschreibung": "Kunststoffe und Vorprodukte (Polyurethane/MDI, Polyamide, technische Kunststoffe), v. a. fuer Automobil, Bau und Konsumgueter; Umsatz 2025 12.742 Mio. EUR", "quelle": "BASF_Bericht_2025 S. 12 (Anteil), S. 26, S. 330"},
+    {"name": "Chemicals", "anteil": 16.9, "beschreibung": "Basischemikalien und Zwischenprodukte (Petrochemicals, Intermediates); Kern des Verbunds, beliefert auch die anderen Segmente; Umsatz 2025 10.055 Mio. EUR", "quelle": "BASF_Bericht_2025 S. 12, S. 25, S. 330"},
+    {"name": "Agricultural Solutions", "anteil": 16.1, "beschreibung": "Saatgut, Pflanzenschutz (Herbizide 3.059, Fungizide 2.838, Insektizide 1.089, Saatgutbehandlung 575, Saatgut & Traits 2.026 Mio. EUR), digitale Landwirtschaft; Umsatz 2025 9.587 Mio. EUR", "quelle": "BASF_Bericht_2025 S. 12, S. 28, S. 79"},
+    {"name": "Surface Technologies", "anteil": 15.0, "beschreibung": "Abgaskatalysatoren und Edelmetallhandel (ECMS, seit 2026 'Metivo') sowie Batteriematerialien; Umsatz 2025 8.967 Mio. EUR, stark durch Edelmetallpreise aufgeblaeht; Coatings seit Q3 2025 nicht fortgefuehrt", "quelle": "BASF_Bericht_2025 S. 12, S. 27, S. 75; BASF_Quartalsmitteilung_03-2026 (2) S. 21"},
+    {"name": "Industrial Solutions", "anteil": 14.4, "beschreibung": "Inhalts- und Zusatzstoffe fuer industrielle Anwendungen (Dispersionen & Harze, Performance Chemicals, Chemie-/Raffineriekatalysatoren) fuer Lacke, Bau, Elektronik, Klebstoffe, Papier, Automobil; Umsatz 2025 8.594 Mio. EUR", "quelle": "BASF_Bericht_2025 S. 12, S. 26, S. 330"},
+    {"name": "Nutrition & Care", "anteil": 10.9, "beschreibung": "Inhaltsstoffe fuer Kosmetik, Wasch- und Reinigungsmittel (Care Chemicals) sowie Vitamine, Carotinoide, Futtermittel-Enzyme, Aromen, Pharma-Inhaltsstoffe (Nutrition & Health); Umsatz 2025 6.509 Mio. EUR", "quelle": "BASF_Bericht_2025 S. 12, S. 27, S. 330"},
+    {"name": "Sonstige", "anteil": 5.4, "beschreibung": "Rohstoffverkaeufe, Dienstleistungen u. Ae.; Umsatz 2025 3.202 Mio. EUR. Anteil selbst berechnet (3.202 / 59.657 Mio. EUR), im Bericht nicht als Prozentzahl genannt", "quelle": "berechnet aus BASF_Bericht_2025 S. 330 und S. 155"}
+  ],
+  "kundengruppen": [
+    {"name": "Chemie und Kunststoffe (> 20 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155 (nur Spanne angegeben, keine genaue Zahl)"},
+    {"name": "Transport und Automobil (10-20 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Landwirtschaft (10-20 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Konsumgueter (10-20 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Bauindustrie (< 10 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Elektronik (< 10 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Energie und Rohstoffe (< 10 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"},
+    {"name": "Gesundheit und Ernaehrung (< 10 %)", "anteil": null, "quelle": "BASF_Bericht_2025 S. 155"}
+  ],
+  "regionen_umsatz_mrd_eur_2025": [
+    {"name": "Europa", "umsatz": 24.4, "quelle": "BASF_Bericht_2025 S. 6 (nach Sitz der Gesellschaften)"},
+    {"name": "Nordamerika", "umsatz": 16.1, "quelle": "BASF_Bericht_2025 S. 6"},
+    {"name": "Asien-Pazifik", "umsatz": 14.8, "quelle": "BASF_Bericht_2025 S. 6"},
+    {"name": "Suedamerika, Afrika, Naher Osten", "umsatz": 4.4, "quelle": "BASF_Bericht_2025 S. 6"}
+  ],
+  "merkmale": {
+    "wiederkehrend": {
+      "antwort": "teilweise",
+      "begruendung": "Die Produkte werden in der Produktion der Kunden verbraucht und laufend nachbestellt; Landwirte kaufen jede Saison neu Saatgut und Pflanzenschutz (Fakt: Kunden aus weiterverarbeitenden Industrien und Landwirtschaft). Die Nachfrage kehrt also wieder, aber Mengen und Preise schwanken mit Konjunktur und Rohstoffen stark; eine vertragliche Bindung ist nicht erkennbar (Einschaetzung). Beispiel Schwankung: Agricultural Solutions Q3 2026 Mengen -17,3 % wegen Witterung und vorgezogener Verkaeufe.",
+      "quelle": "BASF_Bericht_2025 S. 13, S. 28, S. 154; BASF_Quartalsmitteilung_03-2026 (2) S. 23; Einschaetzung"
+    },
+    "abos_vertraege": {
+      "antwort": "nein",
+      "begruendung": "Kein Abo- oder Lizenzmodell. Der Bericht erwaehnt langfristige Kundenvertraege nur bei Battery Materials (Vertraege mit wichtigen Kunden zur Auslastung der Kapazitaeten). Langfristige Vertraege nennt BASF sonst vor allem auf der Einkaufsseite (Strom, Edel- und Batteriemetalle). Wie viel Umsatz vertraglich abgesichert ist, wird nicht angegeben (Einschaetzung: ueberwiegend auftragsbezogenes Geschaeft).",
+      "quelle": "BASF_Bericht_2025 S. 17, S. 315, S. 394; Einschaetzung"
+    },
+    "grundbeduerfnis": {
+      "antwort": "teilweise",
+      "begruendung": "Agricultural Solutions (16,1 % Umsatz) und Teile von Nutrition & Care (Vitamine, Futtermittel-Enzyme) dienen der Nahrungsmittelversorgung. Der Grossteil sind aber Vorprodukte fuer Industrie, Auto, Bau und Konsumgueter, deren Nachfrage von der Konjunktur abhaengt. Chemie ist Ausgangspunkt fuer nahezu alle Industrien und damit insgesamt unverzichtbar, einzelne Produkte jedoch nicht (Einschaetzung).",
+      "quelle": "BASF_Bericht_2025 S. 12, S. 15, S. 27-28; Einschaetzung"
+    },
+    "regulatorisches_monopol": {
+      "antwort": "nein",
+      "begruendung": "Keine Konzessionen, Netze oder regulierten Preise. Teilweise Markteintrittsbarriere: Pflanzenschutzmittel duerfen nur dort verkauft werden, wo eine Zulassung vorliegt; aufwendige Zulassungen schuetzen Agricultural Solutions etwas (Einschaetzung). Regulierung wirkt fuer BASF ueberwiegend als Kostenrisiko (Chemikalien-, Energie- und Klimagesetzgebung in der EU).",
+      "quelle": "BASF_Bericht_2025 S. 97, S. 102, S. 154; Einschaetzung"
+    },
+    "starke_vermoegenswerte": {
+      "antwort": "ja",
+      "begruendung": "Sieben Verbundstandorte (Ludwigshafen, Antwerpen, Freeport, Geismar, Kuantan, Nanjing, neu Zhanjiang mit rund 8,7 Mrd. EUR Investition), die Anlagen intelligent vernetzen und Kostenvorteile bringen; in mehr als 80 % der Geschaeftseinheiten der Core Businesses unter den drei Marktfuehrern; 898 neue Patente 2025 und fuehrende Position im Patent Asset Index; F&E-Aufwand 2,0 Mrd. EUR; Innovationspipeline Agrar mit > 7,5 Mrd. EUR Umsatzpotenzial bis 2034. Einschraenkung: Der Wert von Ludwigshafen leidet unter hohen europaeischen Energiepreisen (bei 16 % der Anlagen kurz- bis mittelfristiges Wettbewerbsrisiko).",
+      "quelle": "BASF_Bericht_2025 S. 6, S. 11, S. 14, S. 18, S. 42, S. 78, S. 173"
+    },
+    "zyklik": {
+      "antwort": "zyklisch",
+      "begruendung": "Groesste Chancen und Risiken liegen laut BASF in der Ausweitung oder dem Rueckgang der Margen, v. a. bei Chemicals. Die Preise folgen Rohstoffen und Kapazitaeten (Preiseffekt 2021 +24,8 %, 2023 -10,0 %); das EBIT vor Sondereinfluessen fiel von 7.768 Mio. EUR (2021) auf 3.806 Mio. EUR (2023) und 2.887 Mio. EUR (2025). Hauptabnehmer (Chemie, Auto, Bau) sind selbst konjunkturabhaengig; Agrar haengt zusaetzlich vom Wetter ab.",
+      "quelle": "BASF_Bericht_2025 S. 51, S. 96-97; BASF_Bericht_2021 S. 56; BASF_Bericht_2023 S. 61; daten/BASF_preis_notizen.md"
+    }
+  },
+  "moat": {
+    "gesamt": "schmal",
+    "begruendung": "BASF hat echte Vorteile: Groesse, integrierte Verbundstandorte mit Kosten- und Logistikvorteilen und fuehrende Marktpositionen; in Agrar zusaetzlich Patente und Zulassungen. Diese Vorteile schuetzen die Rendite aber nicht verlaesslich: Die Preise wechseln mit dem Chemiezyklus das Vorzeichen, Wettbewerber aus Asien, Nordamerika und Nahost haben guenstigere Rohstoffe und Energie, und der ROCE lag 2024/2025 nur bei 5,1 % bzw. 5,8 %. Deshalb hoechstens ein schmaler Burggraben (Einschaetzung), am ehesten bei Agricultural Solutions und einzelnen Wertschoepfungsketten wie MDI.",
+    "quellen": [
+      {"art": "standort_verbund", "staerke": "mittel", "begruendung": "Verbundkonzept als 'wesentliche Staerke': vernetzte Anlagen, Groessen- und Verbundvorteile, grundsaetzliche Kostenvorteile, CO2-Fussabdruck einiger Produkte deutlich unter Wettbewerbern; Verbund sparte 2023 rund 17,3 Mio. MWh Energie. Der Vorteil wird in Europa durch strukturell hoehere Gaspreise teilweise aufgezehrt (Anlagenschliessungen in Ludwigshafen).", "quelle": "BASF_Bericht_2025 S. 11, S. 25; BASF_Bericht_2023 S. 26, S. 104"},
+      {"art": "skaleneffekte", "staerke": "mittel", "begruendung": "In mehr als 80 % der Geschaeftseinheiten der Core Businesses unter den Top 3; Materials mit World-Scale-Anlagen und vollintegrierten Polyurethan-/Polyamid-Ketten; Monomers unter den drei groessten Kapazitaeten bei Polyamiden und Isocyanaten. Groesse schuetzt aber nicht vor Ueberkapazitaeten im Markt (Chemicals 2025 Preise -8,8 %).", "quelle": "BASF_Bericht_2025 S. 14, S. 26, S. 66"},
+      {"art": "patente_technologie", "staerke": "mittel", "begruendung": "898 neue Patente 2025, fuehrend im Patent Asset Index der Chemie; ca. 11 Mrd. EUR Umsatz mit Produkten, die in den letzten fuenf Jahren eingefuehrt wurden; Agrar mit 990 Mio. EUR F&E und Pipeline > 7,5 Mrd. EUR Umsatzpotenzial. Im Basisgeschaeft schuetzen Patente wenig, weil die Produkte standardisiert sind (Einschaetzung).", "quelle": "BASF_Bericht_2025 S. 23, S. 42, S. 78-79"},
+      {"art": "lizenzen_regulierung", "staerke": "schwach", "begruendung": "Zulassungspflicht fuer Pflanzenschutzmittel erschwert den Markteintritt in Agrar; gilt aber nur fuer rund 16 % des Umsatzes und schuetzt nicht vor Generika-Preisdruck (z. B. Glufosinat-Ammonium 2024).", "quelle": "BASF_Bericht_2025 S. 97, S. 154; BASF_Halbjahresfinanzbericht_2024 S. 19"},
+      {"art": "wechselkosten", "staerke": "schwach", "begruendung": "Bei massgeschneiderten Loesungen und gemeinsamen Produktentwicklungen (Performance Materials, Katalysatoren) gibt es eine gewisse Bindung. Bei Basischemikalien sind Wechselkosten gering; BASF musste 2024/2025 bei steigenden Mengen die Preise senken und senkte z. B. bei Performance Chemicals Preise, um Marktanteile zu halten.", "quelle": "BASF_Bericht_2025 S. 26-27, S. 48; BASF_Quartalsmitteilung_03-2024 S. 17; Einschaetzung"},
+      {"art": "kostenvorteil", "staerke": "schwach", "begruendung": "Weltweit gesehen hat BASF bei Rohstoffen und Energie keinen Vorteil: Wettbewerber in Asien, Nordamerika und Nahost profitieren von vorteilhaften Rohstoff- und Energiepreisen. Vollabschreibung einer Chemicals-Anlage in Nordamerika 2025 wegen nachteiliger Kostenposition.", "quelle": "BASF_Bericht_2025 S. 14, S. 101, S. 362"},
+      {"art": "marke", "staerke": "schwach", "begruendung": "Im B2B-Geschaeft kauft der Kunde nach Spezifikation, Preis und Lieferzuverlaessigkeit; Markennamen (z. B. Neopor) spielen eine Nebenrolle. Nur wenige Produkte gehen direkt an Endverbraucher.", "quelle": "BASF_Bericht_2025 S. 25, S. 154; Einschaetzung"}
+    ]
+  },
+  "risiken": [
+    {"art": "wettbewerb", "stufe": "hoch", "beschreibung": "Wettbewerber vor allem aus Asien (China), Nordamerika und Nahost gewinnen dank guenstigerer Rohstoff- und Energiepreise und Handelspolitik an Bedeutung; Produzenten in rohstoffreichen Laendern dringen in die Spezialchemie vor. Globale Ueberkapazitaeten drueckten 2025 die Chemicals-Preise um 8,8 %. Preisdruck und neue Wettbewerber besonders bei Agricultural Solutions und Industrial Solutions.", "quelle": "BASF_Bericht_2025 S. 14, S. 66, S. 97, S. 101"},
+    {"art": "regulierung", "stufe": "mittel", "beschreibung": "Hohe Regulierungsdichte in Europa (Chemikalien-, Industrie- und Energiegesetzgebung, CO2-Bepreisung), unabgestimmte globale Standards, Protektionismus und Zoelle (2026 hoehere zollbezogene Risiken), verzoegerte Produktzulassungen. Als energieintensives Unternehmen ist BASF von CO2-Preisen direkt betroffen. Chancen: Nachfrage nach Daemmstoffen, Katalysatoren, Batteriematerialien.", "quelle": "BASF_Bericht_2025 S. 97, S. 99, S. 102, S. 104"},
+    {"art": "substitution", "stufe": "mittel", "beschreibung": "In ambitionierten Klimaszenarien verlieren fossile Einsatzstoffe sowie darauf basierende Produktionstechnologien und Produktsegmente an Bedeutung; BASF muss Produktion dekarbonisieren und auf alternative Rohstoffe umstellen, was nur bei Zahlungsbereitschaft der Kunden rentabel ist. Abgaskatalysatoren (ECMS) operieren in einer Branche mit geringem Wachstum; Einschaetzung: Elektromobilitaet ersetzt langfristig Verbrennungsmotoren und damit diese Nachfrage.", "quelle": "BASF_Bericht_2025 S. 17, S. 101, S. 104; Einschaetzung"},
+    {"art": "technologie", "stufe": "mittel", "beschreibung": "Battery Materials: schnelles Wachstum, aber hohe Markt- und Technologierisiken (2024 Wertberichtigungen im Batteriematerialiengeschaeft). Neue CO2-arme Technologien sind kapitalintensiv und kurzfristig oft nicht rentabel. Grosse digitale Marktplaetze fuer Chemikalien koennten bestehende Kunden- und Lieferbeziehungen veraendern.", "quelle": "BASF_Bericht_2025 S. 17, S. 19, S. 101, S. 104, S. 338"},
+    {"art": "sonstiges", "stufe": "hoch", "beschreibung": "Energie- und Standortkosten Europa: Geringes Marktwachstum und strukturell hoehere Gaspreise schwaechen die Wettbewerbsfaehigkeit; Schliessung mehrerer Anlagen in Ludwigshafen, Wertminderungen 2025 (Ludwigshafen, Nordamerika) und 2026 bei Monomers (318 Mio. EUR). Europa ist mit 24,4 Mrd. EUR die groesste Umsatzregion.", "quelle": "BASF_Bericht_2023 S. 26; BASF_Bericht_2025 S. 6, S. 173, S. 362; BASF_Quartalsmitteilung_03-2026 (2) S. 4, S. 7"},
+    {"art": "sonstiges", "stufe": "mittel", "beschreibung": "Geopolitik und Rohstoffe: Krieg in der Ukraine, Lage im Nahen Osten und Handelskonflikte mit den USA koennen Lieferketten und Energieversorgung stoeren; Wechselkurse (v. a. US-Dollar) beeinflussen die Wettbewerbsfaehigkeit. Witterung beeinflusst Agricultural Solutions.", "quelle": "BASF_Bericht_2025 S. 90, S. 96, S. 100"}
+  ],
+  "branche_typ": "zyklisch",
+  "fazit": "BASF wird als Lieferant von Grundstoffen fuer fast alle Industrien voraussichtlich gebraucht werden; Groesse, Verbund und Marktpositionen machen das Unternehmen widerstandsfaehig gegen das Verschwinden (Einschaetzung). Die Ertragskraft ist aber stark zyklisch und strukturell unter Druck: Europa hat einen Energie- und Kostennachteil, Konkurrenz aus China und Nahost waechst, und Preissetzungsmacht zeigt sich nur in Agrar und einzelnen Spezialitaeten. Fuer eine langfristige Eigentuemerin ist das Geschaeftsmodell robust im Bestand, aber nicht robust in der Rendite (Einschaetzung)."
+}

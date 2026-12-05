@@ -1,0 +1,2 @@
+datum,kurs,aktien,boersenwert,waehrung,quelle
+2026-11-02,278.04,12294,3418000,USD,"https://finance.yahoo.com/quote/GOOG/ (Nasdaq-Schluss 02.11.2026 Klasse C; Boersenwert intraday alle Klassen lt. Yahoo); aktien = A 5888 + B 827 + C 5579 Mio. per 21.10.2026 lt. GOOG-10-Q-Q3-2026 S. 2"

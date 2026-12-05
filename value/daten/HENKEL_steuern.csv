@@ -1,0 +1,11 @@
+jahr,ergebnis_vor_steuern,ertragsteuern,erwartete_steuerquote,quelle
+2016,2742,649,31.0,"2017-annual-report S. 110 (PDF 114, GuV), S. 164 (PDF 168, Ueberleitung: erwarteter Steueraufwand 850 bei 31 %)"
+2017,3004,463,31.0,"2017-annual-report S. 110 (PDF 114, GuV), S. 164 (PDF 168, Ueberleitung 31 %; latenter Steuerertrag 294 aus US-Steuerreform)"
+2018,3051,721,31.0,"2019-annual-report S. 138 (PDF 139, GuV, Vorjahr angepasst), S. 225 (PDF 226, Ueberleitung: erwarteter Steueraufwand 946 bei 31 %)"
+2019,2811,708,31.0,"2019-annual-report S. 138 (PDF 139, GuV), S. 225 (PDF 226, Ueberleitung: erwarteter Steueraufwand 871 bei 31 %)"
+2020,1925,501,31.2,"2021-annual-report S. 178 (PDF 179, GuV), S. 275 (PDF 276, Ueberleitung: erwarteter Steueraufwand 601 bei 31,2 %)"
+2021,2149,519,31.2,"2021-annual-report S. 178 (PDF 179, GuV), S. 275 (PDF 276, Ueberleitung: erwarteter Steueraufwand 671 bei 31,2 %)"
+2022,1689,436,31.2,"2023-annual-report S. 212 (PDF 214, GuV), S. 327 (PDF 329, Ueberleitung: erwarteter Steueraufwand 527 bei 31,2 %)"
+2023,1888,549,31.2,"2023-annual-report S. 212 (PDF 214, GuV), S. 327 (PDF 329, Ueberleitung: erwarteter Steueraufwand 589 bei 31,2 %)"
+2024,2723,691,31.2,"2025-annual-report S. 342 (PDF 344, GuV), S. 433 (PDF 435, Ueberleitung: erwarteter Steueraufwand 850 bei 31,2 %)"
+2025,2729,670,31.2,"2025-annual-report S. 342 (PDF 344, GuV), S. 433 (PDF 435, Ueberleitung: erwarteter Steueraufwand 852 bei 31,2 %)"

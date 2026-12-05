@@ -1,0 +1,8 @@
+jahr,capex,akquisitionen,desinvestitionen,dividenden,aktienrueckkaeufe,rueckkauf_kurs,schuldenabbau,quelle
+2020,22281,738,2800,0,31149,,-9661,"GOOG-10-k-q4-2022 S.52 (KFR); Tilgung 2.100 - Aufnahme 11.761; Desinvestitionen = Verkauf von Anteilen an konsolidierten Einheiten (Minderheitsanteile, z. B. Other Bets), kein Unternehmensverkauf"
+2021,24640,2618,310,0,50274,123.52,1236,"GOOG-10-k-q4-2022 S.52 (KFR), S.77 (407 Mio. Aktien für 50.274 -> Ø gerechnet, splitbereinigt); Tilgung 21.435 - Aufnahme 20.199"
+2022,31485,6969,35,0,59296,111.88,1196,"GOOG-10-k-q4-2022 S.52 (KFR), S.77 (530 Mio. Aktien -> Ø gerechnet); Tilgung 54.068 - Aufnahme 52.872; Akquisitionen v. a. Mandiant"
+2023,32251,495,8,0,61504,117.77,760,"GOOG-10-k-2023-final S.56 (KFR), S.81 (528 Mio. Aktien für 62.184 -> Ø gerechnet); Tilgung 11.550 - Aufnahme 10.790"
+2024,52535,2931,1154,7363,62222,163.71,-888,"GOOG-10-K-2025 S.53 (KFR), S.79 (379 Mio. Aktien für 62.047 -> Ø gerechnet); erste Dividende 2024; Tilgung 12.701 - Aufnahme 13.589"
+2025,91447,1592,400,10049,45709,189.16,-32137,"GOOG-10-K-2025 S.53 (KFR), S.79 (240 Mio. Aktien für 45.398 -> Ø gerechnet); Tilgung 32.427 - Aufnahme 64.564"
+2026,131953,34103,3758,8167,0,,-76343,"NUR 9 MONATE (Jan-Sep 2026): GOOG-10-Q-Q3-2026 S.10 (KFR); Wiz 29,5 Mrd., Intersect 5,9 Mrd.; Dividenden inkl. 234 Vorzugsdividende; Tilgung 8.879 - Aufnahme 85.222; zusätzlich Kapitalerhöhungen 42.870 (Stammaktien) + 19.063 (Wandelvorzugsaktien), GOOG-10-Q-Q3-2026 S.57"

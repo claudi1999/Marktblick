@@ -1,0 +1,12 @@
+# Fiktive Beispieldaten zum Testen der Charts - keine echte Firma
+firma,waehrung,einheit,jahr,umsatz,bruttogewinn,operatives_ergebnis,nettogewinn,operativer_cashflow,capex,free_cashflow,eps_verwaessert,aktien_verwaessert,eigenkapital,langfristige_schulden,quelle
+Beispiel AG,CHF,Mio.,2016,4200,1890,610,430,640,210,430,2.15,200,3100,1200,Geschaeftsbericht 2016 S. 88
+Beispiel AG,CHF,Mio.,2017,4510,2050,680,470,700,230,470,2.36,199,3350,1150,Geschaeftsbericht 2017 S. 91
+Beispiel AG,CHF,Mio.,2018,4790,2180,720,505,760,260,500,2.55,198,3600,1100,Geschaeftsbericht 2018 S. 90
+Beispiel AG,CHF,Mio.,2019,5020,2290,740,520,790,250,540,2.65,196,3820,1050,Geschaeftsbericht 2019 S. 94
+Beispiel AG,CHF,Mio.,2020,4650,2060,590,380,720,200,520,1.95,195,3900,1300,Geschaeftsbericht 2020 S. 97
+Beispiel AG,CHF,Mio.,2021,5380,2480,820,590,880,280,600,3.04,194,4200,1250,Geschaeftsbericht 2021 S. 92
+Beispiel AG,CHF,Mio.,2022,5910,2700,900,640,910,330,580,3.32,193,4450,1200,Geschaeftsbericht 2022 S. 95
+Beispiel AG,CHF,Mio.,2023,6280,2910,980,710,1020,340,680,3.70,192,4750,1150,Geschaeftsbericht 2023 S. 99
+Beispiel AG,CHF,Mio.,2024,6720,3140,1060,780,1110,350,760,4.08,191,5100,1100,Geschaeftsbericht 2024 S. 101
+Beispiel AG,CHF,Mio.,2025,7150,3370,1150,850,1200,370,830,4.47,190,5450,1050,Geschaeftsbericht 2025 S. 103

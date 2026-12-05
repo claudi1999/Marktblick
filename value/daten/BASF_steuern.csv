@@ -1,0 +1,11 @@
+jahr,ergebnis_vor_steuern,ertragsteuern,erwartete_steuerquote,quelle
+2016,5395,1140,,"BASF_Bericht_2017 S. 168 (PDF 178, GuV), S. 199 (PDF 209, Ueberleitung: nur 15 % Koerperschaftsteuer als Basis - daher leer)"
+2017,6882,1290,,"BASF_Bericht_2019 S. 291 (Zehnjahresuebersicht, angepasst ohne Oel und Gas: EBT 6.882, Ergebnis nach Steuern fortgef. Geschaeft 5.592 -> Steuern 1.290); unangepasst 7.800/1.448 laut BASF_Bericht_2017 S. 168 (PDF 178)"
+2018,5233,1117,,"BASF_Bericht_2019 S. 194 (GuV angepasst - Bauchemie nicht fortgefuehrt), S. 234 (Ueberleitung: 15 % Koerperschaftsteuer als Basis - daher leer)"
+2019,3302,756,,"BASF_Bericht_2019 S. 194 (GuV), S. 234 (Ueberleitung: 15 % Koerperschaftsteuer als Basis - daher leer)"
+2020,-1562,-91,,"BASF_Bericht_2021 S. 194 (GuV), S. 232 (Ueberleitung: nur 15 % Koerperschaftsteuer als Basis, kein Konzernsatz - daher leer)"
+2021,7448,1430,,"BASF_Bericht_2021 S. 194 (GuV), S. 232 (Ueberleitung: nur 15 % Koerperschaftsteuer als Basis, kein Konzernsatz - daher leer)"
+2022,1190,1581,30,"BASF_Bericht_2023 S. 227 (GuV), S. 261 (Ueberleitung, Tarifbelastung Deutschland 30 %; Anhang nennt 1.580)"
+2023,1420,1041,30,"BASF_Bericht_2023 S. 227 (GuV), S. 261 (Ueberleitung, Tarifbelastung Deutschland 30 %)"
+2024,1861,573,30,"BASF_Bericht_2025 S. 302 (GuV angepasst - Coatings nicht fortgefuehrt), S. 350 (Ueberleitung 30 %)"
+2025,2447,907,30,"BASF_Bericht_2025 S. 302 (GuV), S. 350 (Ueberleitung 30 %)"

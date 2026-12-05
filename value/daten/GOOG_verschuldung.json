@@ -1,0 +1,201 @@
+{
+ "stichtag": 2025,
+ "zinsen_im_operativen_cf": true,
+ "quelle_zinsen": "US GAAP: bezahlte Zinsen sind im operativen Cashflow enthalten. Alphabet weist die bezahlten Zinsen insgesamt NICHT aus (keine Zeile 'Cash paid for interest' in GOOG-10-K-2025 S. 53, GOOG-10-k-2023-final S. 56, GOOG-10-k-q4-2022 S. 52 - nur Steuern). Belegt ist nur: 'Operating cash flows used for finance leases' 35/31/65 (2023/2024/2025) im operativen CF (GOOG-10-K-2025 S. 70). Spalte gezahlte_zinsen daher leer.",
+ "branche_typ": "normal",
+ "branche_begruendung": "Einschaetzung: Internet-/Werbe- und Cloud-Konzern mit hohen, stabilen Gewinnen und operativem Cashflow (2025: 164.713, GOOG-10-K-2025 S. 53); Werbung ist konjunkturabhaengig, aber keine Finanzsparte, kein Rohstoff- oder Versorgergeschaeft. Achtung: stark steigender KI-Capex (2025: 91.4 Mrd., 9M 2026: 132.0 Mrd.; GOOG-10-K-2025 S. 39, GOOG-10-Q-Q3-2026 S. 56) wird seit 2025 zunehmend mit Anleihen, Leasing und Eigenkapital finanziert.",
+ "faelligkeiten": [
+  {
+   "jahr": "2026",
+   "betrag": 2000,
+   "quelle": "GOOG-10-K-2025 S. 73 (future principal payments for long-term debt, Nominal, ohne Leasing)"
+  },
+  {
+   "jahr": "2027",
+   "betrag": 1000,
+   "quelle": "GOOG-10-K-2025 S. 73"
+  },
+  {
+   "jahr": "2028",
+   "betrag": 2676,
+   "quelle": "GOOG-10-K-2025 S. 73"
+  },
+  {
+   "jahr": "2029",
+   "betrag": 1764,
+   "quelle": "GOOG-10-K-2025 S. 73"
+  },
+  {
+   "jahr": "2030",
+   "betrag": 5500,
+   "quelle": "GOOG-10-K-2025 S. 73"
+  },
+  {
+   "jahr": "2031+",
+   "betrag": 36145,
+   "quelle": "GOOG-10-K-2025 S. 73 (Thereafter; laengste Laufzeit 2075 lt. S. 72)"
+  }
+ ],
+ "zinsstruktur": {
+  "fix_anteil": 99.0,
+  "variabel_anteil": 1.0,
+  "nach_absicherung": false,
+  "absicherung": "31.12.2025: Nennwert 49.085, davon nur 500 Floating Rate Notes 2028 (SOFR + 0,52 %), Rest festverzinslich; keine Zinsswaps (Fair-Value-Hedges Zinsderivate Nominal 0 per 31.12.2025 lt. GOOG-10-Q-Q3-2026 S. 22); kein CP ausstehend. Prozentwerte berechnet: 48.585 bzw. 500 von 49.085. UNTERJAEHRIG 30.09.2026: Floating Rate Notes 1,8 Mrd. USD (SOFR + 0,44-0,60 %) und 2,3 Mrd. AUD (BBSW + 0,65-0,90 %) sowie neu Zinsswaps Nominal 7.000 (fest -> variabel, Fair-Value-Hedges) bei Nennwert 127.485 (GOOG-10-Q-Q3-2026 S. 21-22, S. 28).",
+  "quelle": "GOOG-10-K-2025 S. 72 (Fussnote 1); GOOG-10-Q-Q3-2026 S. 22"
+ },
+ "durchschnittszins": null,
+ "instrumente": [
+  {
+   "name": "2016 US-Dollar-Notes 2,00 % (2026)",
+   "betrag": 2000,
+   "zins": 2.0,
+   "faellig": "2026",
+   "art": "fix",
+   "quelle": "GOOG-10-K-2025 S. 72 (Effektivzins 2,23 %); per 30.09.2026 getilgt (0) lt. GOOG-10-Q-Q3-2026 S. 28"
+  },
+  {
+   "name": "2020 US-Dollar-Notes, Tranche 2027",
+   "betrag": 1000,
+   "zins": null,
+   "faellig": "2027",
+   "art": "fix",
+   "quelle": "GOOG-10-K-2025 S. 72-73 (Faelligkeit 2027: 1.000; Kupon der Serie 2020 nur als Spanne 0,80-2,25 % genannt, Einzelkupon nicht im Bericht)"
+  },
+  {
+   "name": "2025 US-Dollar Floating Rate Notes 2028 (SOFR + 0,52 %)",
+   "betrag": 500,
+   "zins": null,
+   "faellig": "2028",
+   "art": "variabel",
+   "quelle": "GOOG-10-K-2025 S. 72 Fussnote 1 (vierteljaehrlich angepasst)"
+  },
+  {
+   "name": "2,375 % Euro-Notes 2028 (Rest der Faelligkeit 2028)",
+   "betrag": 2176,
+   "zins": 2.375,
+   "faellig": "2028",
+   "art": "fix",
+   "quelle": "Kupon/Faelligkeit: GOOG-10-K-2025 S. 1 (Nasdaq-Listing '2.375% Senior Notes due 2028'); Betrag = Faelligkeit 2028 2.676 (S. 73) minus FRN 500 (S. 72), berechnet - Einzelbetrag im Bericht nicht genannt"
+  },
+  {
+   "name": "2025 US-Dollar-Notes (Mai + Nov. 2025), gesamt",
+   "betrag": 22500,
+   "zins": null,
+   "faellig": "2028-2075",
+   "art": "fix",
+   "quelle": "GOOG-10-K-2025 S. 72 (Kupons 3,88-5,70 %; gew. Kupon Mai 4,89 %, Nov. 4,92 %; inkl. 500 FRN)"
+  },
+  {
+   "name": "2025 Euro-Notes (EUR 13,25 Mrd.), gesamt",
+   "betrag": 15585,
+   "zins": null,
+   "faellig": "2028-2064",
+   "art": "fix",
+   "quelle": "GOOG-10-K-2025 S. 72 (Kupons 2,38-4,38 %; gew. Kupon Mai 3,31 %, Nov. 3,44 %)"
+  },
+  {
+   "name": "2020 US-Dollar-Notes, gesamt",
+   "betrag": 9000,
+   "zins": null,
+   "faellig": "2027-2060",
+   "art": "fix",
+   "quelle": "GOOG-10-K-2025 S. 72 (Kupons 0,80-2,25 %, Effektivzins 0,93-2,33 %)"
+  },
+  {
+   "name": "UNTERJAEHRIG: 2026 US-Dollar-Notes (Q1 + Q3 2026)",
+   "betrag": 45000,
+   "zins": null,
+   "faellig": "2028-2066",
+   "art": "fix",
+   "quelle": "GOOG-10-Q-Q3-2026 S. 28 (Kupons 3,70-6,50 %; Q1: 20.000 gew. Kupon 4,80 %, GOOG-10-Q-Q2-2026 S. 26; Q3: 23.800 fix + 1.300 FRN gew. Kupon 5,55 %, GOOG-10-Q-Q3-2026 S. 27); enthaelt Faelligkeiten ab 2028"
+  },
+  {
+   "name": "UNTERJAEHRIG: 2026 Fremdwaehrungs-Notes (GBP, CHF, EUR, CAD, JPY, AUD)",
+   "betrag": 34707,
+   "zins": null,
+   "faellig": "2029-2126",
+   "art": "fix",
+   "quelle": "GOOG-10-Q-Q3-2026 S. 28 (7.287 GBP 4,13-6,13 %; 3.671 CHF 0,43-1,87 %; 10.228 EUR 3,20-4,80 %; 6.001 CAD 3,65-5,00 %; 3.659 JPY 1,97-4,60 %; 3.861 AUD 5,20-6,90 % inkl. FRN; Summe berechnet)"
+  }
+ ],
+ "refinanzierungszins": {
+  "wert": 5.55,
+  "begruendung": "Gewichteter Kupon der juengsten USD-Emission Q3 2026 (23,8 Mrd. fix + 1,3 Mrd. variabel, gew. Laufzeit 15 Jahre). Vergleich: Q1 2026 USD 4,80 % (15 J.), Nov. 2025 USD 4,92 % (20 J.), Euro Q2 2026 3,90 % (13 J.), AUD Q3 2026 5,82 %. Fremdwaehrungen guenstiger im Kupon, aber mit Waehrungsrisiko.",
+  "quelle": "GOOG-10-Q-Q3-2026 S. 27; GOOG-10-Q-Q2-2026 S. 26; GOOG-10-K-2025 S. 72"
+ },
+ "covenants": [],
+ "rating": [],
+ "kreditlinien": {
+  "betrag": 10000,
+  "genutzt": 0,
+  "laufzeit": "4.000 bis April 2026 (per 30.09.2026 verlaengert bis April 2027), 6.000 bis April 2030",
+  "quelle": "GOOG-10-K-2025 S. 73 und S. 40; GOOG-10-Q-Q3-2026 S. 29. Zusaetzlich Commercial-Paper-Programm bis 25.000, per 31.12.2025 und 30.09.2026 nichts ausstehend (31.12.2024: 2,3 Mrd. zu 4,4 %), GOOG-10-K-2025 S. 72, GOOG-10-Q-Q3-2026 S. 27. UNTERJAEHRIG 30.06.2026: Kreditfazilitaeten insgesamt 11,7 Mrd., davon 1,3 Mrd. beansprucht zu SOFR + 1,5-2,25 % (GOOG-10-Q-Q2-2026 S. 27)."
+ },
+ "gebundenes_cash": [
+  {
+   "beschreibung": "Vermoegen konsolidierter VIEs (v. a. Other Bets), nur zur Begleichung von VIE-Verbindlichkeiten verwendbar, ueberwiegend in Zahlungsmitteln (31.12.2024: 8.700)",
+   "betrag": 5600,
+   "quelle": "GOOG-10-K-2025 S. 71 ('$5.6 billion', 'primarily included in cash and cash equivalents')"
+  }
+ ],
+ "klumpen": [
+  {
+   "beschreibung": "Abnahmeverpflichtungen (Purchase Commitments) fuer technische Infrastruktur, Vorraete, Energie-Take-or-pay, Content-Lizenzen: 31.12.2025 149.100, davon 113.000 kurzfristig. UNTERJAEHRIG 30.09.2026: 924.400, davon 213.400 innert 12 Monaten (ueberwiegend bis 2031) - ein Vielfaches der Finanzschulden.",
+   "stufe": "hoch",
+   "quelle": "GOOG-10-K-2025 S. 41; GOOG-10-Q-Q3-2026 S. 58"
+  },
+  {
+   "beschreibung": "Noch nicht begonnene Leasingvertraege (v. a. Rechenzentren, Energie) ausserhalb der Bilanz: 31.12.2025 5.800 kurz- + 52.700 langfristig (Beginn 2026-2031, Laufzeiten bis 25 Jahre); zusaetzlich PPA Jan. 2026 9.900 (2027-2047). UNTERJAEHRIG 30.09.2026: 130.500.",
+   "stufe": "hoch",
+   "quelle": "GOOG-10-K-2025 S. 39; GOOG-10-Q-Q3-2026 S. 57-58"
+  },
+  {
+   "beschreibung": "Backstops/Garantien fuer Rechenzentren und Energie Dritter: 31.12.2025 Kreditderivate 16.900 + Finanzgarantien 5.700. UNTERJAEHRIG 30.09.2026: Backstops 75.700 (davon 48.000 als Kreditderivate, 27.700 kuenftige Backstops, davon 10.000 an Crux AI, nahestehend) + Finanzgarantien 22.800.",
+   "stufe": "hoch",
+   "quelle": "GOOG-10-K-2025 S. 41, S. 67, S. 76; GOOG-10-Q-Q3-2026 S. 19, S. 58-59"
+  },
+  {
+   "beschreibung": "Kartell-/Rechtsrisiken: kurzfristig zurueckgestellte Bussen und Vergleiche 15.594 (31.12.2025; 30.09.2026: 13.800), v. a. EU-Bussen (Android EUR 4,1 Mrd. vor EuGH; AdTech EUR 3,0 Mrd., Bankgarantie statt Zahlung). Offen: US-Search-Urteil (Berufung beider Seiten), AdTech-Verfahren DOJ (Sept. 2026 nur Verhaltensauflagen, keine Zerschlagung) und Texas, DMA-Verfahren, Sammelklagen - Verlust nicht schaetzbar lt. Alphabet.",
+   "stufe": "mittel",
+   "quelle": "GOOG-10-K-2025 S. 39, S. 74, S. 77-78; GOOG-10-Q-Q3-2026 S. 35, S. 58"
+  },
+  {
+   "beschreibung": "Waehrungsklumpen Anleihen: 31.12.2025 Euro-Notes 15.585 von 49.085 Nennwert (32 %); UNTERJAEHRIG 30.09.2026 Fremdwaehrungs-Notes (EUR, GBP, CHF, CAD, JPY, AUD) 49.764 von 127.485 (39 %, berechnet). Teilweise als Net-Investment-Hedge designiert.",
+   "stufe": "mittel",
+   "quelle": "GOOG-10-K-2025 S. 72, S. 66; GOOG-10-Q-Q3-2026 S. 21, S. 28"
+  },
+  {
+   "beschreibung": "Sehr rasches Schuldenwachstum: Nennwert Notes 12.000 (2024) -> 49.085 (2025) -> 127.485 (30.09.2026); dazu Eigenkapitalaufnahmen 2026 (20,5 Mrd. Aktien, 10,0 Mrd. Privatplatzierung, 19,0 Mrd. Mandatory Convertible Preferred 6,25 %, ATM 12,4 Mrd.) zur Finanzierung des KI-Capex und Wiz-Kauf (29,5 Mrd. bar, Maerz 2026).",
+   "stufe": "mittel",
+   "quelle": "GOOG-10-K-2025 S. 72; GOOG-10-Q-Q3-2026 S. 28, S. 31, S. 57"
+  }
+ ],
+ "weitere_risiken": [
+  {
+   "beschreibung": "Keine Financial Covenants, Rating-Trigger oder Sicherheiten fuer die Senior Notes genannt (unbesichert, gleichrangig, Fix-Notes jederzeit kuendbar durch Alphabet).",
+   "stufe": "gering",
+   "quelle": "GOOG-10-K-2025 S. 73; GOOG-10-Q-Q3-2026 S. 28"
+  },
+  {
+   "beschreibung": "Waymo: Okt. 2026 besicherter Term Loan 5.000, faellig Okt. 2032, Zins Term SOFR + 5,25 %, besichert durch Waymo-Vermoegen/-Toechter, ohne Garantie von Alphabet (nach Stichtag 30.09.2026).",
+   "stufe": "gering",
+   "quelle": "GOOG-10-Q-Q3-2026 S. 28, S. 57"
+  },
+  {
+   "beschreibung": "Mandatory Convertible Preferred Stock 6,25 % (Juni 2026, Nettoerloes 19,0 Mrd., im Eigenkapital 18.023): fester Dividendenaufwand (Q3 2026: 234), wandelt in Aktien - nicht in Finanzschulden aufgenommen.",
+   "stufe": "gering",
+   "quelle": "GOOG-10-Q-Q3-2026 S. 5, S. 57"
+  },
+  {
+   "beschreibung": "Langfristige Steuerverbindlichkeiten (v. a. unsichere Steuerpositionen) 9.531 (31.12.2025; 30.09.2026: 12.219), Zeitpunkt nicht schaetzbar; Russland-Verfahren mit aufzinsenden Strafen.",
+   "stufe": "gering",
+   "quelle": "GOOG-10-K-2025 S. 41, S. 79; GOOG-10-Q-Q3-2026 S. 58"
+  },
+  {
+   "beschreibung": "Risikobericht: Zugang zum Kapitalmarkt und Management der Verschuldung (inkl. Leasing, Backstops, Garantien) als Risiko genannt; Rueckkaufrechte fuer Hardware unter Einstandspreis.",
+   "stufe": "mittel",
+   "quelle": "GOOG-10-Q-Q3-2026 S. 62"
+  }
+ ],
+ "notizen": "- Alphabet hat per 31.12.2025 eine Nettoliquiditaet: Finanzschulden 48.543 (1.996 kurz + 46.547 lang) + Leasing 18.454 minus Cash 30.708 und Marketable securities 96.135 = -59.846 (berechnet; GOOG-10-K-2025 S. 49, S. 70, S. 72). Eine Nettoverschuldung weist Alphabet nicht aus. Buchwert Notes lt. MD&A 48,5 Mrd. (S. 40) = CSV. Abgleich mit nettofinanzschulden in GOOG.csv (dort inkl. Finance Leases, ohne Operating Leases): 2025 48.543 + 2.500 - 126.843 = -75.800, 2024 3.299 + 10.883 + 1.677 - 95.657 = -79.798, 2021 12.844 + 2.086 - 139.649 = -124.719 - stimmt exakt.\n- Faelligkeiten (Nennwert) 49.085 vs. Buchwert 48.543: Differenz = Disagio/Emissionskosten 542 (S. 72).\n- zinsaufwand = Interest expense NETTO nach Aktivierung (2025: 736 + aktiviert 447 = brutto 1.183); Dashboard addiert aktivierte_zinsen. Enthaelt Finance-Lease-Zinsen (2025: 65, S. 69). Operating-Lease-Kosten (2025: 3.345) laufen im operativen Aufwand, kein Zinsanteil separat. Keine Pensionszinsen separat relevant.\n- gezahlte_zinsen: nicht ausgewiesen -> leer. MD&A nennt kuenftige Zinszahlungen auf Notes per 31.12.2025: 1.800 kurzfristig, 35.700 langfristig (GOOG-10-K-2025 S. 40).\n- leasing_abschreibungen leer: Finance-Lease-Amortisation 469/413/553 (2023-2025, S. 69) ist vermutlich bereits in der Abschreibung auf Sachanlagen enthalten (Finance-Lease-Assets in P&E, S. 59); Operating-Lease-Abschreibung nicht separat ausgewiesen.\n- Leasing 2021-2023: Finance Leases nur als 'Future finance lease payments, net and other' im Debt-Note (2.086/2.142/1.746), nicht von 'other' trennbar; ab 2024 Finance Leases separat (1.677/2.500, GOOG-10-K-2025 S. 70) und nicht mehr in Long-term debt.\n- Commercial Paper 31.12.2024 nur gerundet ('$2.3 billion') ausgewiesen -> 2.300 in finanzschulden_kurz 2024.\n- Aufnahme/Rueckzahlung Finanzschulden enthalten auch Zahlungsstroeme aus Kontraktfertiger-Arrangements (Komponentenkauf fuer Server), v. a. 2021/2022 (52.872/54.068) - keine echte Kreditaufnahme (GOOG-10-k-q4-2022 S. 39; GOOG-10-K-2025 S. 40). 2023-2025 um Finance-Lease-Tilgung gekuerzt.\n- kurzfristige_finanzanlagen = Marketable securities inkl. kleiner Aktienanteile (Marketable equity 4.813 per 2024, 6.313 per 2025; GOOG-10-K-2025 S. 62-63).\n- Vorraete 2023/2024 nicht separat ausgewiesen (in Other current assets) -> leer; 2025: 2.439 lt. GOOG-10-Q-Q3-2026 S. 5.\n- Covenants: keine genannt -> leere Liste. Rating: in den Berichten keine Ratingnoten genannt -> leere Liste.\n- Keine Saisonalitaet erkennbar; Cash-Anstieg 2026 stammt aus Anleihe- und Aktienemissionen.\n- UNTERJAEHRIG 30.06.2026 (GOOG-10-Q-Q2-2026 S. 5, S. 26-27, S. 29): Cash 55.911, Marketable securities 186.563, Umlaufvermoegen 343.524, Vorraete 9.991, kurzfr. Verbindlichkeiten 126.111, Long-term debt 98.165, aktueller Teil Notes 1.999, Nennwert Notes 101.085; Zinsaufwand 6M 2026 1.811 (6M 2025: 295) netto nach Aktivierung 628.\n- UNTERJAEHRIG 30.09.2026 (GOOG-10-Q-Q3-2026 S. 5, S. 10, S. 26, S. 28, S. 31): Cash 56.334, Marketable securities 208.764, Umlaufvermoegen 374.665, Vorraete 13.308, kurzfr. Verbindlichkeiten 134.501, Long-term debt 125.102, aktueller Teil Notes 1.016, Nennwert 127.485 (inkl. Other long-term debt 1.221); Operating Leases 20.508, Finance Leases 3.705. Zinsaufwand 9M 2026 2.778 (9M 2025: 438) netto nach Aktivierung ca. 1,0 Mrd. ('$1.0 billion'); Q3 2026: 967 (Q3 2025: 143). Zinsertrag 9M 2026 4.579. KFR 9M 2026: Aufnahme 85.222, Tilgung 8.879 (inkl. Finance-Lease 1.950), operativer CF 127.149, Capex 131.953. 2016-Notes 2.000 (2 %) in 2026 getilgt.\n- Hybridkapital: keines als Schulden gebucht. Mandatory Convertible Preferred (6,25 %) im Eigenkapital ab Juni 2026 - wandelt zwingend in Aktien, daher kein klassisches Hybridkapital (Einschaetzung)."
+}

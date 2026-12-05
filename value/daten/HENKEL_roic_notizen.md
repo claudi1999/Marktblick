@@ -1,0 +1,19 @@
+## Wichtige Entscheidungen
+- Datenbasis: Jeder Stichtag stammt aus dem neuesten Bericht. 2016/17 kommen aus dem Bericht 2017, 2018/19 aus 2019, 2020/21 aus 2021, 2022/23 aus 2023 und 2024/25 aus 2025. Die Vorjahre sind jeweils in der angepassten Fassung übernommen (2018: Put-Optionen, 2020/21: Ertragsteuer-Umgliederung, 2024: Kaufpreisallokation Seal for Life). Rundungsdifferenzen zwischen Aktiva und Passiva betragen höchstens 1 Mio.
+- Goodwill: Ab 2018 ist er in der Bilanz separat ausgewiesen, für 2016/17 stammt er aus dem Anlagenspiegel (2017-annual-report S. 126). Der Goodwill-Anteil der Veräußerungsgruppen (2022: 90, 2023: 33, 2024: 55; Anhang 9) ist ebenfalls als `operativ_goodwill` markiert. Der Goodwill macht 41-43 % der Bilanzsumme aus. Der ROIC ohne Goodwill liegt deshalb weit über dem ROIC mit Goodwill.
+- At Equity: Es gibt praktisch keine at-Equity-Beteiligungen (0-7 Mio., innerhalb der sonstigen finanziellen Vermögenswerte). Das Beteiligungsergebnis liegt im Finanzergebnis, daher sind die Beteiligungen nicht operativ.
+- Leasing: Die Nutzungsrechte stecken seit 2019 in den Sachanlagen und sind operativ. Die Leasingverbindlichkeiten (in den sonstigen finanziellen Verbindlichkeiten, Anhang 19) gelten als Finanzierung. Durch IFRS 16 steigt das IC ab 2019 um rund 0,5-0,6 Mrd.
+- Mischpositionen nach Anhang 3/4/19:
+  - Sonstige finanzielle Vermögenswerte: Nur die "Sundry financial assets" (Kautionen, Forderungen an Lieferanten und Mitarbeiter) sind operativ (mittel). Nicht operativ sind Finanzforderungen (u. a. EU-Emissionsrechte-Swaps zur Liquiditätssteuerung), Derivate, Beteiligungen, die Forderung an den Henkel Trust (Pensionserstattung), Wertpapiere und Sicherheiten.
+  - Sonstige Vermögenswerte: Pensionsüberdeckung und Erstattungsansprüche sind nicht operativ. Sonstige Steuern, Anzahlungen und Abgrenzungen sind operativ.
+  - Sonstige finanzielle Verbindlichkeiten: Die Verbindlichkeiten gegenüber Kunden sind operativ. Derivate, Kaufpreis- und Put-Verbindlichkeiten (eSalon, Henkel Beauty & IB, Darex) sowie das Finanzierungsleasing vor 2019 sind nicht operativ.
+- Rückstellungen: Die sonstigen Rückstellungen (Restrukturierung, Vertrieb, Personal, Übrige) zählen vollständig als operativ (mittel). Die Ertragsteuerrückstellungen (bis 2017 separat ausgewiesen) und die Pensionen sind nicht operativ. Lieferantenfinanzierung (2025: 647 Mio.) bleibt in den Lieferverbindlichkeiten und damit operativ.
+- Veräußerungsgruppen: Sie gehören zum fortgeführten Geschäft (Portfoliobereinigung, Ergebnis im EBIT) und sind daher operativ. Ausnahme Russland 2022: Zahlungsmittel (135) und Finanzschulden (110) sind nicht operativ abgegrenzt (2023-annual-report S. 263).
+
+## Sondereffekte
+- 2016: Übernahme von Sun Products, Goodwill-Zugang 2.560 (2017-annual-report S. 125). 2017: Goodwill-Zugänge 1.358 (S. 125), gleichzeitig -1.067 aus Währungsumrechnung. Die Steuerquote 2017 liegt bei 15,4 %, weil die US-Steuerreform einen latenten Steuerertrag von 294 brachte (S. 164). roic.py normalisiert dieses Jahr.
+- 2020: niedriges EBIT (2.019), darin u. a. eine Goodwill-Wertminderung von 31 (2021-annual-report S. 206).
+- 2022: Goodwill-Wertminderung 88 (2023-annual-report S. 249), Russland als Veräußerungsgruppe und ein hoher Vorratsbestand (3.180).
+- Steuerquote 2023 29,1 %: Laut Überleitung kamen mehr nicht abzugsfähige Aufwendungen (170 nach 117) und weniger Entlastungen für Vorjahre (-44 nach -98) zusammen (2023-annual-report S. 327).
+- 2024: Akquisition Seal for Life (Goodwill-Zugänge 970) und Währungseffekt +508. 2025: Goodwill -1.225 allein aus Währungsumrechnung (2025-annual-report S. 364). Das IC 2025 sinkt also stark ohne operativen Grund.
+- Das EBIT ist berichtet (nicht bereinigt) und enthält Restrukturierungsaufwand. Der ROIC einzelner Jahre (2020, 2022) ist dadurch gedrückt.

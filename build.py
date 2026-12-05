@@ -1344,6 +1344,7 @@ def main(argv=None):
     ap.add_argument("--time-budget", type=float, default=300, help="Minuten für den Datenabruf")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--today", help="Datum überschreiben (JJJJ-MM-TT), nur für Tests")
+    ap.add_argument("--stocks-neu", action="store_true", help="Stocks-Tab sofort komplett neu aufbauen")
     args = ap.parse_args(argv)
 
     start = time.monotonic()
@@ -1407,6 +1408,15 @@ def main(argv=None):
     if mdata:
         dump(os.path.join(OUT_DIR, "metals.json"), mdata)
     dump(os.path.join(OUT_DIR, "news_archive.json"), news_archive)
+
+    # Stocks-Tab: Value-Screener (einmal täglich neu, sonst aus dem Zwischenspeicher)
+    try:
+        from pathlib import Path
+        import stocks
+        ua = os.environ.get("SEC_USER_AGENT", "").strip() if not args.no_fetch else ""
+        stocks.build(Path(OUT_DIR), Path(DATA_DIR), now, ua or None, force=args.stocks_neu)
+    except Exception as e:
+        log(f"Stocks übersprungen: {e}")
     log(f"Fertig in {(time.monotonic() - start) / 60:.1f} Minuten. Stand: {asof}")
 
 

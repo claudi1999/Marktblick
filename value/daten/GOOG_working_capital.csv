@@ -1,0 +1,52 @@
+jahr,position,seite,betrag,cashflow_zeile,quelle
+2021,Forderungen aus Lieferungen und Leistungen (Accounts receivable net),aktiv,39304,"Accounts receivable, net",GOOG-10-k-q4-2022 S. 48 (Bilanz)
+2021,Vorraete (Inventory),aktiv,1170,Other assets,GOOG-10-k-q4-2022 S. 48 (Bilanz; ab Bericht 2023 in Other current assets enthalten)
+2021,Sonstige kurzfristige Vermoegenswerte (Other current assets),aktiv,8020,Other assets,GOOG-10-k-q4-2022 S. 48 (Bilanz)
+2021,Verbindlichkeiten aus Lieferungen und Leistungen (Accounts payable),passiv,6037,Accounts payable,GOOG-10-k-q4-2022 S. 48 (Bilanz; inkl. nicht bezifferter Verbindlichkeiten fuer Sachanlagenkaeufe)
+2021,Personalverbindlichkeiten (Accrued compensation and benefits),passiv,13889,Accrued expenses and other liabilities,GOOG-10-k-q4-2022 S. 48 (Bilanz)
+2021,EU-Kartellstrafen (in Accrued expenses),passiv,9799,Accrued expenses and other liabilities,GOOG-10-k-q4-2022 S. 71 (Anhang Accrued expenses)
+2021,Kundenverbindlichkeiten (Accrued customer liabilities),passiv,3505,Accrued expenses and other liabilities,GOOG-10-k-q4-2022 S. 71
+2021,Uebrige Accrued expenses (Other accrued expenses and current liabilities),passiv,14136,Accrued expenses and other liabilities,GOOG-10-k-q4-2022 S. 71 (enthaelt noch kurzfristige Ertragsteuerschulden - nicht separat ausgewiesen)
+2021,Abgegrenzte Umsatzbeteiligungen (Accrued revenue share),passiv,8996,Accrued revenue share,GOOG-10-k-q4-2022 S. 48 (Bilanz)
+2021,Erhaltene Vorauszahlungen (Deferred revenue kurzfristig),passiv,3288,Deferred revenue,GOOG-10-k-q4-2022 S. 48 (Bilanz)
+2022,Forderungen aus Lieferungen und Leistungen (Accounts receivable net),aktiv,40258,"Accounts receivable, net",GOOG-10-k-2023-final S. 52 (Bilanz)
+2022,Sonstige kurzfristige Vermoegenswerte inkl. Vorraete (Other current assets),aktiv,10775,Other assets,GOOG-10-k-2023-final S. 52 (Bilanz; = Inventory 2670 + Other 8105 laut GOOG-10-k-q4-2022 S. 48)
+2022,Verbindlichkeiten aus Lieferungen und Leistungen (Accounts payable),passiv,5128,Accounts payable,GOOG-10-k-2023-final S. 52 (Bilanz; inkl. nicht bezifferter Verbindlichkeiten fuer Sachanlagenkaeufe)
+2022,Personalverbindlichkeiten (Accrued compensation and benefits),passiv,14028,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 52 (Bilanz)
+2022,EU-Kartellstrafen (in Accrued expenses),passiv,9106,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75 (Anhang Accrued expenses)
+2022,Kundenverbindlichkeiten (Accrued customer liabilities),passiv,3619,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75
+2022,Uebrige Accrued expenses (Other accrued expenses and current liabilities),passiv,18013,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75 (ohne Ertragsteuerschulden 1632)
+2022,Abgegrenzte Umsatzbeteiligungen (Accrued revenue share),passiv,8370,Accrued revenue share,GOOG-10-k-2023-final S. 52 (Bilanz)
+2022,Erhaltene Vorauszahlungen (Deferred revenue kurzfristig),passiv,3908,Deferred revenue,GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,Forderungen aus Lieferungen und Leistungen (Accounts receivable net),aktiv,47964,"Accounts receivable, net",GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,Sonstige kurzfristige Vermoegenswerte inkl. Vorraete (Other current assets),aktiv,12650,Other assets,GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,Verbindlichkeiten aus Lieferungen und Leistungen (Accounts payable),passiv,7493,Accounts payable,GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,Abzug: Verbindlichkeiten fuer Sachanlagenkaeufe in Accounts payable,passiv,-2756,Accounts payable (Investitions-CF),"GOOG-10-K-2025 S. 53: Purchases of property and equipment included in accrued liabilities and accounts payable 7435 minus Accrued purchases of property and equipment 4679 (GOOG-10-k-2023-final S. 75) = 2756"
+2023,Personalverbindlichkeiten (Accrued compensation and benefits),passiv,15140,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,EU-Kartellstrafen (in Accrued expenses),passiv,9525,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75
+2023,Kundenverbindlichkeiten (Accrued customer liabilities),passiv,4140,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75
+2023,Uebrige Accrued expenses (Other accrued expenses and current liabilities),passiv,22285,Accrued expenses and other liabilities,GOOG-10-k-2023-final S. 75 (ohne Ertragsteuerschulden 2748)
+2023,Abgegrenzte Umsatzbeteiligungen (Accrued revenue share),passiv,8876,Accrued revenue share,GOOG-10-k-2023-final S. 52 (Bilanz)
+2023,Erhaltene Vorauszahlungen (Deferred revenue kurzfristig),passiv,4137,Deferred revenue,GOOG-10-k-2023-final S. 52 (Bilanz)
+2024,Forderungen aus Lieferungen und Leistungen (Accounts receivable net),aktiv,52340,"Accounts receivable, net",GOOG-10-K-2025 S. 49 (Bilanz)
+2024,Sonstige kurzfristige Vermoegenswerte inkl. Vorraete (Other current assets),aktiv,15714,Other assets,GOOG-10-K-2025 S. 49 (Bilanz)
+2024,Verbindlichkeiten aus Lieferungen und Leistungen (Accounts payable),passiv,7987,Accounts payable,GOOG-10-K-2025 S. 49 (Bilanz)
+2024,Abzug: Verbindlichkeiten fuer Sachanlagenkaeufe in Accounts payable,passiv,-3222,Accounts payable (Investitions-CF),GOOG-10-K-2025 S. 53 (10326) minus Accrued purchases of property and equipment 7104 (S. 74) = 3222
+2024,Personalverbindlichkeiten (Accrued compensation and benefits),passiv,15069,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 49 (Bilanz)
+2024,Bussen und Vergleiche (Accrued fines and settlements),passiv,9830,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74 (breitere Abgrenzung als bisher EC fines)
+2024,Kundenverbindlichkeiten (Accrued customer liabilities),passiv,4304,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74
+2024,Uebrige Accrued expenses (Other accrued expenses and current liabilities),passiv,23219,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74 (ohne Ertragsteuerschulden 2905 und Broker-Verbindlichkeiten 3866)
+2024,Abzug: kurzfristige Operating-Lease-Verbindlichkeiten (in Other accrued enthalten),passiv,-2887,Accrued expenses and other liabilities (Leasing - wie 2021-2023 ausgeschlossen),GOOG-10-K-2025 S. 70 (Operating leases: Accrued expenses and other liabilities 2887); 2021-2023 separat ausgewiesen und nicht erfasst
+2024,Abgegrenzte Umsatzbeteiligungen (Accrued revenue share),passiv,9802,Accrued revenue share,GOOG-10-K-2025 S. 49 (Bilanz)
+2024,Erhaltene Vorauszahlungen (Deferred revenue kurzfristig),passiv,5036,Deferred revenue,GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Forderungen aus Lieferungen und Leistungen (Accounts receivable net),aktiv,62886,"Accounts receivable, net",GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Sonstige kurzfristige Vermoegenswerte inkl. Vorraete (Other current assets),aktiv,16309,Other assets,GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Verbindlichkeiten aus Lieferungen und Leistungen (Accounts payable),passiv,12200,Accounts payable,GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Abzug: Verbindlichkeiten fuer Sachanlagenkaeufe in Accounts payable,passiv,-6213,Accounts payable (Investitions-CF),GOOG-10-K-2025 S. 53 (15090) minus Accrued purchases of property and equipment 8877 (S. 74) = 6213
+2025,Personalverbindlichkeiten (Accrued compensation and benefits),passiv,17546,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Bussen und Vergleiche (Accrued fines and settlements),passiv,15594,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74 (inkl. EC-Busse Adtech 3.5 Mrd.)
+2025,Kundenverbindlichkeiten (Accrued customer liabilities),passiv,5029,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74
+2025,Uebrige Accrued expenses (Other accrued expenses and current liabilities),passiv,24584,Accrued expenses and other liabilities,GOOG-10-K-2025 S. 74 (ohne Ertragsteuerschulden 523 und Broker-Verbindlichkeiten 950)
+2025,Abzug: kurzfristige Operating-Lease-Verbindlichkeiten (in Other accrued enthalten),passiv,-3209,Accrued expenses and other liabilities (Leasing - wie 2021-2023 ausgeschlossen),GOOG-10-K-2025 S. 70 (Operating leases: Accrued expenses and other liabilities 3209); 2021-2023 separat ausgewiesen und nicht erfasst
+2025,Abgegrenzte Umsatzbeteiligungen (Accrued revenue share),passiv,10864,Accrued revenue share,GOOG-10-K-2025 S. 49 (Bilanz)
+2025,Erhaltene Vorauszahlungen (Deferred revenue kurzfristig),passiv,6578,Deferred revenue,GOOG-10-K-2025 S. 49 (Bilanz)

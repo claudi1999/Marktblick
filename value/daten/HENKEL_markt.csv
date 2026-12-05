@@ -1,0 +1,4 @@
+# kurs = Vorzugsaktie HEN3 (Xetra). aktien = Stamm- + Vorzugsaktien gesamt 437,958750 Mio. (259,795875 Stamm + 178,162875 Vorzug): 2025-annual-report S. 37 (Uebernahmerelevante Angaben); Boersenwert = kurs*aktien ist nur eine Naeherung, da die Stammaktie anders notiert (Stammkurs vom 11.11.2026 nicht gefunden)
+datum,kurs,aktien,boersenwert,waehrung,quelle
+2026-11-11,87.10,437.96,,EUR,https://aktienkurs-orderbuch.finanznachrichten.de/hen3.htm (Xetra 11.11.2026 15:17 Uhr; Vorzugsaktie)
+2026-11-11,87.10,404.85,,EUR,"https://aktienkurs-orderbuch.finanznachrichten.de/hen3.htm (Xetra 11.11.2026 15:17 Uhr; Vorzugsaktie; Kurs wie Vorzeile). Korrektur aktien: im Umlauf 404,85 Mio. = 437.958.750 ausgegeben minus eigene Aktien 6.385.914 Stamm + 26.721.914 Vorzug zum 30.06.2026 (2026-henkel-halbjahresfinanzbericht S. 39; Rueckkaufprogramm am 24.03.2026 abgeschlossen, S. 4)"

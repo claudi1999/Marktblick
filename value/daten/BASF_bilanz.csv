@@ -1,0 +1,317 @@
+jahr,seite,position,betrag,klassifikation,sicherheit,begruendung,quelle
+2016,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,10073,operativ_goodwill,hoch,Goodwill laut Segmentbericht; Wertminderungen im EBIT,BASF_Bericht_2017 S. 192 (PDF 202)
+2016,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,5089,operativ,hoch,Sonstige immaterielle Werte laut Segmentbericht (15.162 - 10.073); Abschreibungen im EBIT,BASF_Bericht_2017 S. 170 und S. 192 (PDF 180/202)
+2016,aktiv,Sachanlagen,26413,operativ,hoch,Abschreibungen im EBIT,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,At Equity bilanzierte Beteiligungen,4647,operativ,mittel,Equity-Ergebnis 2016 vollstaendig im EBIT (GuV-Zeile vor Ergebnis der Betriebstaetigkeit); EBIT 2016 nicht angepasst,BASF_Bericht_2017 S. 168 und S. 170 (PDF 178/180)
+2016,aktiv,Sonstige Finanzanlagen,605,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,Latente Steueransprueche,2513,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,953,nicht_operativ,mittel,"Anhang 18: Darlehen/Zinsen 568, Derivate 176, Finanzierungsleasing 29, ueberdeckte Pensionsplaene 66, Steuererstattungsansprueche 114",BASF_Bericht_2017 S. 208 (PDF 218)
+2016,aktiv,Uebrige Forderungen langfristig - operativ,257,operativ,mittel,"Anhang 18: Versicherungserstattungen 6, Sonstige 126, Rechnungsabgrenzungen 62, Sonstige 63",BASF_Bericht_2017 S. 208 (PDF 218)
+2016,aktiv,Vorraete,10005,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,Forderungen aus Lieferungen und Leistungen,10952,operativ,hoch,Working Capital,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,1344,nicht_operativ,niedrig,"Anhang 18: Darlehen/Zinsen 250, Derivate 342, Finanzierungsleasing 5, Steuererstattungsansprueche 747 (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2017 S. 208 (PDF 218)
+2016,aktiv,Uebrige Forderungen kurzfristig - operativ,1734,operativ,mittel,"Anhang 18: Versicherungserstattungen 14, Sonstige 406, Rechnungsabgrenzungen 258, Mitarbeiter 10, Edelmetallhandel 690, Sonstige 356",BASF_Bericht_2017 S. 208 (PDF 218)
+2016,aktiv,Kurzfristige Wertpapiere,536,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,1375,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Eigenkapital (inkl. Anteile anderer Gesellschafter),32568,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,8209,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Sonstige Rueckstellungen langfristig - Uebrige (ueberwiegend Steuerrueckstellungen),1083,nicht_operativ,niedrig,Anhang 23: Uebrige 1.406 abzgl. kurzfristig 323; laut Anhang ueberwiegend langfristige Steuerrueckstellungen,BASF_Bericht_2017 S. 217 (PDF 227)
+2016,passiv,Sonstige Rueckstellungen langfristig - operativ,2584,operativ,mittel,"Rueckbau, Umwelt, Personal, Verkaufsgeschaefte, Restrukturierung, Prozesse; Aufwand im EBIT",BASF_Bericht_2017 S. 170 und S. 217 (PDF 180/227)
+2016,passiv,Latente Steuerschulden,3317,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Finanzschulden (langfristig),12545,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,539,nicht_operativ,mittel,"Anhang 24: Derivate 78, Finanzierungsleasing 84, Darlehen/Zinsen 280, sonstige finanzielle Verb. 97",BASF_Bericht_2017 S. 220 (PDF 230)
+2016,passiv,Uebrige Verbindlichkeiten langfristig - operativ,334,operativ,mittel,"Anhang 24: soziale Sicherheit, Personal, passive RAP, Sonstige (keine Finanzinstrumente)",BASF_Bericht_2017 S. 220 (PDF 230)
+2016,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,4610,operativ,hoch,Working Capital,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Rueckstellungen (kurzfristig),2802,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2017 S. 170 und S. 217 (PDF 180/227)
+2016,passiv,Steuerschulden,1288,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2017 S. 170 und S. 200 (PDF 180/210)
+2016,passiv,Finanzschulden (kurzfristig),3767,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2016,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1583,nicht_operativ,niedrig,"Anhang 24: Derivate 571, Finanzierungsleasing 22, Darlehen/Zinsen 199, sonstige finanzielle Verb. 791",BASF_Bericht_2017 S. 220 (PDF 230)
+2016,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1267,operativ,mittel,"Anhang 24: erhaltene Anzahlungen 556, soziale Sicherheit, Personal, Edelmetallhandel, passive RAP, Sonstige",BASF_Bericht_2017 S. 220 (PDF 230)
+2017,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte (ohne Oil & Gas),7849,operativ_goodwill,hoch,Goodwill laut Segmentbericht 9.353 abzgl. Oil & Gas 1.504,BASF_Bericht_2017 S. 192 (PDF 202)
+2017,aktiv,Geschaefts-/Firmenwerte Oil & Gas,1504,nicht_operativ,mittel,Segment Oil & Gas: EBIT 2017 in BASF.csv ohne Oel und Gas angepasst (nicht fortgefuehrt) - daher nicht operativ,BASF_Bericht_2017 S. 192 (PDF 202)
+2017,aktiv,Immaterielle Vermoegenswerte ohne Goodwill (ohne Oil & Gas),3437,operativ,hoch,Sonstige immaterielle Werte laut Segmentbericht 4.241 abzgl. Oil & Gas 804,BASF_Bericht_2017 S. 170 und S. 192 (PDF 180/202)
+2017,aktiv,Sonstige immaterielle Vermoegenswerte Oil & Gas,804,nicht_operativ,mittel,Segment Oil & Gas: EBIT 2017 in BASF.csv ohne Oel und Gas angepasst (nicht fortgefuehrt) - daher nicht operativ,BASF_Bericht_2017 S. 192 (PDF 202)
+2017,aktiv,Sachanlagen (ohne Oil & Gas),18895,operativ,hoch,Bilanzwert 25.258 abzgl. Segment Oil & Gas 6.363; Abschreibungen im EBIT,BASF_Bericht_2017 S. 170 und S. 192 (PDF 180/202)
+2017,aktiv,Sachanlagen Oil & Gas,6363,nicht_operativ,mittel,Segment Oil & Gas: EBIT 2017 in BASF.csv ohne Oel und Gas angepasst (nicht fortgefuehrt) - daher nicht operativ,BASF_Bericht_2017 S. 192 (PDF 202)
+2017,aktiv,At Equity bilanzierte Beteiligungen (ohne Oil & Gas),2159,operativ,mittel,Bilanzwert 4.715 abzgl. Oil & Gas 2.556; Equity-Ergebnis im EBIT,BASF_Bericht_2017 S. 168 und S. 192 (PDF 178/202)
+2017,aktiv,At Equity bilanzierte Beteiligungen Oil & Gas,2556,nicht_operativ,mittel,Segment Oil & Gas: EBIT 2017 in BASF.csv ohne Oel und Gas angepasst (nicht fortgefuehrt) - daher nicht operativ,BASF_Bericht_2017 S. 192 (PDF 202)
+2017,aktiv,Sonstige Finanzanlagen,606,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2017 S. 170 (PDF 180)
+2017,aktiv,Latente Steueransprueche,2118,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,1093,nicht_operativ,mittel,"Anhang 18: Darlehen/Zinsen 782, Derivate 91, Finanzierungsleasing 25, ueberdeckte Pensionsplaene 70, Steuererstattungsansprueche 125",BASF_Bericht_2017 S. 208 (PDF 218)
+2017,aktiv,Uebrige Forderungen langfristig - operativ,239,operativ,mittel,"Anhang 18: Versicherungserstattungen 0, Sonstige 111, Rechnungsabgrenzungen 54, Sonstige 74",BASF_Bericht_2017 S. 208 (PDF 218)
+2017,aktiv,Vorraete,10303,operativ,hoch,Working Capital; Aufwand im EBIT (Oil-&-Gas-Anteil nicht separierbar),BASF_Bericht_2017 S. 170 (PDF 180)
+2017,aktiv,Forderungen aus Lieferungen und Leistungen,11190,operativ,hoch,Working Capital (Oil-&-Gas-Anteil nicht separierbar),BASF_Bericht_2017 S. 170 (PDF 180)
+2017,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,1357,nicht_operativ,niedrig,"Anhang 18: Darlehen/Zinsen 245, Derivate 321, Finanzierungsleasing 4, Steuererstattungsansprueche 787 (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2017 S. 208 (PDF 218)
+2017,aktiv,Uebrige Forderungen kurzfristig - operativ,1748,operativ,mittel,"Anhang 18: Versicherungserstattungen 41, Sonstige 329, Rechnungsabgrenzungen 249, Mitarbeiter 8, Edelmetallhandel 746, Sonstige 375",BASF_Bericht_2017 S. 208 (PDF 218)
+2017,aktiv,Kurzfristige Wertpapiere,52,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,6495,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Eigenkapital (inkl. Anteile anderer Gesellschafter),34756,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,6293,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Sonstige Rueckstellungen langfristig - Uebrige (ueberwiegend Steuerrueckstellungen),1002,nicht_operativ,niedrig,Anhang 23: Uebrige 1.312 abzgl. kurzfristig 310; laut Anhang ueberwiegend langfristige Steuerrueckstellungen,BASF_Bericht_2017 S. 217 (PDF 227)
+2017,passiv,Sonstige Rueckstellungen langfristig - Rueckbauverpflichtungen (Oil & Gas),1279,nicht_operativ,niedrig,Anhang 23: Rueckbau 1.296 abzgl. kurzfristig 17; betreffen insbesondere Oil & Gas (Aktiva Oil & Gas ebenfalls nicht operativ; 31.12.2018 nur noch 86),BASF_Bericht_2017 S. 217 (PDF 227); BASF_Bericht_2019 S. 260
+2017,passiv,Sonstige Rueckstellungen langfristig - operativ,1197,operativ,mittel,"Umwelt, Personal, Verkaufsgeschaefte, Restrukturierung, Prozesse (langfristiger Teil); Aufwand im EBIT",BASF_Bericht_2017 S. 170 und S. 217 (PDF 180/227)
+2017,passiv,Latente Steuerschulden,2731,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Finanzschulden (langfristig),15535,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,766,nicht_operativ,mittel,"Anhang 24: Derivate 290, Finanzierungsleasing 99, Darlehen/Zinsen 283, sonstige finanzielle Verb. 94",BASF_Bericht_2017 S. 220 (PDF 230)
+2017,passiv,Uebrige Verbindlichkeiten langfristig - operativ,329,operativ,mittel,"Anhang 24: soziale Sicherheit, Personal, passive RAP, Sonstige (keine Finanzinstrumente)",BASF_Bericht_2017 S. 220 (PDF 230)
+2017,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,4971,operativ,hoch,Working Capital,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Rueckstellungen kurzfristig - Rueckbauverpflichtungen (Oil & Gas),17,nicht_operativ,niedrig,Kurzfristiger Teil Rueckbau; betrifft insbesondere Oil & Gas,BASF_Bericht_2017 S. 217 (PDF 227)
+2017,passiv,Rueckstellungen kurzfristig - operativ,3212,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT (3.229 abzgl. Rueckbau 17)",BASF_Bericht_2017 S. 170 und S. 217 (PDF 180/227)
+2017,passiv,Steuerschulden,1119,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2017 S. 170 und S. 200 (PDF 180/210)
+2017,passiv,Finanzschulden (kurzfristig),2497,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2017 S. 170 (PDF 180)
+2017,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1800,nicht_operativ,niedrig,"Anhang 24: Derivate 274, Finanzierungsleasing 25, Darlehen/Zinsen 212, sonstige finanzielle Verb. 1.289 (v. a. Geldanlagen von Equity-Gesellschaften)",BASF_Bericht_2017 S. 220 (PDF 230)
+2017,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1264,operativ,mittel,"Anhang 24: erhaltene Anzahlungen 564, soziale Sicherheit, Personal, Edelmetallhandel, passive RAP, Sonstige",BASF_Bericht_2017 S. 220 (PDF 230)
+2018,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,9211,operativ_goodwill,hoch,Goodwill laut Segmentbericht; Wertminderungen im EBIT,BASF_Bericht_2019 S. 223
+2018,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,7343,operativ,hoch,Sonstige immaterielle Werte laut Segmentbericht; Abschreibungen im EBIT,BASF_Bericht_2019 S. 197 und S. 223
+2018,aktiv,Sachanlagen,20780,operativ,hoch,Abschreibungen im EBIT,BASF_Bericht_2019 S. 197
+2018,aktiv,At Equity bilanzierte Beteiligungen,2203,operativ,mittel,Equity-Ergebnis 2018 (269) im EBIT 5.974; Oel-und-Gas-Beteiligungen bereits in Veraeusserungsgruppe,BASF_Bericht_2019 S. 194 und S. 197
+2018,aktiv,Sonstige Finanzanlagen,570,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2019 S. 197
+2018,aktiv,Latente Steueransprueche,2342,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2019 S. 197
+2018,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,538,nicht_operativ,mittel,"Anhang 18: Darlehen/Zinsen, Derivate, Finanzierungsleasing, ueberdeckte Pensionsplaene, Steuererstattungsansprueche",BASF_Bericht_2019 S. 249
+2018,aktiv,Uebrige Forderungen langfristig - operativ,348,operativ,mittel,"Anhang 18: Sonstige, Rechnungsabgrenzungen, Mitarbeiter",BASF_Bericht_2019 S. 249
+2018,aktiv,Vorraete,12166,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2019 S. 197
+2018,aktiv,Forderungen aus Lieferungen und Leistungen,10665,operativ,hoch,Working Capital,BASF_Bericht_2019 S. 197
+2018,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,1649,nicht_operativ,niedrig,"Anhang 18: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts, Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2019 S. 249
+2018,aktiv,Uebrige Forderungen kurzfristig - operativ,1490,operativ,mittel,"Anhang 18: Sonstige, Rechnungsabgrenzungen, Mitarbeiter, Edelmetallhandelspositionen",BASF_Bericht_2019 S. 249
+2018,aktiv,Kurzfristige Wertpapiere,344,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2019 S. 197
+2018,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2300,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2019 S. 197
+2018,aktiv,Vermoegen von Veraeusserungsgruppen,14607,nicht_operativ,mittel,Zur Veraeusserung gehalten (Oel und Gas sowie Bauchemie),BASF_Bericht_2019 S. 197
+2018,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),36109,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2019 S. 198
+2018,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,7434,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2019 S. 198
+2018,passiv,Steuerrueckstellungen und latente Steuerschulden,2346,nicht_operativ,hoch,Steuerposition (Steuerrueckstellungen seit 2019 hier statt in Sonstigen Rueckstellungen; 2018 angepasst),BASF_Bericht_2019 S. 198 und S. 291
+2018,passiv,Sonstige Rueckstellungen (langfristig),1301,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT",BASF_Bericht_2019 S. 198 und S. 260
+2018,passiv,Finanzschulden (langfristig),15332,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2019 S. 198
+2018,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,437,nicht_operativ,mittel,"Anhang 24: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2019 S. 264
+2018,passiv,Uebrige Verbindlichkeiten langfristig - operativ,268,operativ,mittel,"Anhang 24: soziale Sicherheit, Personal, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2019 S. 264
+2018,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,5122,operativ,hoch,Working Capital,BASF_Bericht_2019 S. 198
+2018,passiv,Rueckstellungen (kurzfristig),3252,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2019 S. 198 und S. 260
+2018,passiv,Steuerschulden,695,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2019 S. 198 und S. 236
+2018,passiv,Finanzschulden (kurzfristig),5509,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2019 S. 198
+2018,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1303,nicht_operativ,niedrig,"Anhang 24: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2019 S. 264
+2018,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1695,operativ,mittel,"Anhang 24: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2019 S. 264
+2018,passiv,Schulden von Veraeusserungsgruppen,5753,nicht_operativ,mittel,Zur Veraeusserung gehalten,BASF_Bericht_2019 S. 198
+2019,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,8105,operativ_goodwill,hoch,Goodwill laut Segmentbericht; Wertminderungen im EBIT,BASF_Bericht_2019 S. 222
+2019,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,6420,operativ,hoch,Sonstige immaterielle Werte laut Segmentbericht; Abschreibungen im EBIT,BASF_Bericht_2019 S. 197 und S. 222
+2019,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing ab IFRS 16),21792,operativ,hoch,Abschreibungen im EBIT,BASF_Bericht_2019 S. 197
+2019,aktiv,Integrale at Equity bilanzierte Beteiligungen,1885,operativ,mittel,Bilanzwert 15.008 abzgl. nicht-integrale 13.123; Ergebnis integraler Gesellschaften im EBIT (EBIT 2019 spaeter auf 4.201 angepasst),BASF_Bericht_2019 S. 197; BASF_Bericht_2021 S. 228
+2019,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,13123,nicht_operativ,mittel,Wintershall Dea 12.401 + assoziierte 722 (Stand 1.1.2020); Ergebnis im Beteiligungsergebnis nach EBIT (EBIT 2019 angepasst),BASF_Bericht_2021 S. 228; BASF_Bericht_2019 S. 208
+2019,aktiv,Sonstige Finanzanlagen,636,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2019 S. 197
+2019,aktiv,Latente Steueransprueche,2887,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2019 S. 197
+2019,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,644,nicht_operativ,mittel,"Anhang 18: Darlehen/Zinsen, Derivate, Finanzierungsleasing, ueberdeckte Pensionsplaene, Steuererstattungsansprueche",BASF_Bericht_2019 S. 249
+2019,aktiv,Uebrige Forderungen langfristig - operativ,468,operativ,mittel,"Anhang 18: Sonstige, Rechnungsabgrenzungen, Mitarbeiter",BASF_Bericht_2019 S. 249
+2019,aktiv,Vorraete,11223,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2019 S. 197
+2019,aktiv,Forderungen aus Lieferungen und Leistungen,9093,operativ,hoch,Working Capital,BASF_Bericht_2019 S. 197
+2019,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,1951,nicht_operativ,niedrig,"Anhang 18: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts, Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2019 S. 249
+2019,aktiv,Uebrige Forderungen kurzfristig - operativ,1839,operativ,mittel,"Anhang 18: Sonstige, Rechnungsabgrenzungen, Mitarbeiter, Edelmetallhandelspositionen",BASF_Bericht_2019 S. 249
+2019,aktiv,Kurzfristige Wertpapiere,444,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2019 S. 197
+2019,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2427,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2019 S. 197
+2019,aktiv,Vermoegen Veraeusserungsgruppe Bauchemie,2735,nicht_operativ,hoch,Bauchemie nicht fortgefuehrt - Ergebnis nicht im EBIT 2019,BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,aktiv,Veraeusserungsgruppe Pigmente - Geschaefts-/Firmenwerte,336,operativ_goodwill,mittel,Pigmente fortgefuehrt - Ergebnis im EBIT 2019,BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,aktiv,Veraeusserungsgruppe Pigmente - operative Vermoegenswerte,869,operativ,mittel,"Pigmente fortgefuehrt - Ergebnis im EBIT 2019: immaterielle 22, Sachanlagen 266, at Equity 65, Vorraete 383, Forderungen LuL 109, uebrige Forderungen 24",BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,aktiv,Veraeusserungsgruppe Pigmente - Finanzanlagen/latente Steuern/Zahlungsmittel,73,nicht_operativ,hoch,"Sonstige Finanzanlagen 8, latente Steueransprueche 58, Zahlungsmittel 7",BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),42350,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2019 S. 198
+2019,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,7683,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2019 S. 198
+2019,passiv,Steuerrueckstellungen und latente Steuerschulden,2280,nicht_operativ,hoch,Steuerposition (Steuerrueckstellungen seit 2019 hier statt in Sonstigen Rueckstellungen; 2018 angepasst),BASF_Bericht_2019 S. 198 und S. 291
+2019,passiv,Sonstige Rueckstellungen (langfristig),1340,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT",BASF_Bericht_2019 S. 198 und S. 260
+2019,passiv,Finanzschulden (langfristig),15015,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2019 S. 198
+2019,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1316,nicht_operativ,mittel,"Anhang 24: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2019 S. 264
+2019,passiv,Uebrige Verbindlichkeiten langfristig - operativ,362,operativ,mittel,"Anhang 24: soziale Sicherheit, Personal, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2019 S. 264
+2019,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,5087,operativ,hoch,Working Capital,BASF_Bericht_2019 S. 198
+2019,passiv,Rueckstellungen (kurzfristig),2938,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2019 S. 198 und S. 260
+2019,passiv,Steuerschulden,756,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2019 S. 198 und S. 236
+2019,passiv,Finanzschulden (kurzfristig),3362,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2019 S. 198
+2019,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1806,nicht_operativ,niedrig,"Anhang 24: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2019 S. 264
+2019,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1621,operativ,mittel,"Anhang 24: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2019 S. 264
+2019,passiv,Schulden Veraeusserungsgruppe Bauchemie,676,nicht_operativ,hoch,Bauchemie nicht fortgefuehrt - Ergebnis nicht im EBIT 2019,BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,passiv,Veraeusserungsgruppe Pigmente - operative Schulden,122,operativ,mittel,"Pigmente fortgefuehrt - Ergebnis im EBIT 2019: Verbindlichkeiten LuL 51, Rueckstellungen 29, uebrige Verbindlichkeiten 42 (nicht weiter aufgeteilt)",BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2019,passiv,Veraeusserungsgruppe Pigmente - Pensionen/Steuern,236,nicht_operativ,hoch,"Pensionen 213, latente Steuerschulden 17, Steuerschulden 6",BASF_Bericht_2019 S. 218 (Anhang Veraeusserungsgruppen)
+2020,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,6959,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2021 S. 217
+2020,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,6186,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2021 S. 196-197 und S. 217
+2020,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),19647,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Integrale at Equity bilanzierte Beteiligungen,1878,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2021 S. 196-197
+2020,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,10874,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Sonstige Finanzanlagen,582,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2021 S. 196-197
+2020,aktiv,Latente Steueransprueche,3386,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,503,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene, Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2021 S. 247
+2020,aktiv,Uebrige Forderungen langfristig - operativ,409,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende",BASF_Bericht_2021 S. 247
+2020,aktiv,Vorraete,10010,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Forderungen aus Lieferungen und Leistungen,9466,operativ,hoch,Working Capital,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,2108,nicht_operativ,niedrig,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel), Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2021 S. 247
+2020,aktiv,Uebrige Forderungen kurzfristig - operativ,2565,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende",BASF_Bericht_2021 S. 247
+2020,aktiv,Kurzfristige Wertpapiere,207,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,4330,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2020,aktiv,Vermoegen von Veraeusserungsgruppen (Pigmente),1182,operativ,niedrig,"Pigmentgeschaeft fortgefuehrt bis Verkauf 30.06.2021 - Ergebnis im EBIT; keine Aufgliederung 31.12.2020, ueberwiegend operativ (2019: 94 % operativ inkl. Goodwill)",BASF_Bericht_2021 S. 196-197 und S. 209; Struktur BASF_Bericht_2019 S. 218
+2020,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),34398,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2021 S. 196-197
+2020,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,8566,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2020,passiv,Latente Steuerschulden,1447,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2021 S. 196-197
+2020,passiv,Steuerrueckstellungen,587,nicht_operativ,mittel,Ertragsteuerposition,BASF_Bericht_2021 S. 196-197
+2020,passiv,Sonstige Rueckstellungen (langfristig),1484,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2021 S. 196-197
+2020,passiv,Finanzschulden (langfristig),15819,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2020,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1388,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2021 S. 254
+2020,passiv,Uebrige Verbindlichkeiten langfristig - operativ,323,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2021 S. 254
+2020,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,5291,operativ,hoch,Working Capital,BASF_Bericht_2021 S. 196-197
+2020,passiv,Rueckstellungen (kurzfristig),2825,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2021 S. 196-197
+2020,passiv,Steuerschulden,988,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang aber auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2021 S. 196-197
+2020,passiv,Finanzschulden (kurzfristig),3395,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2020,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,2055,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2021 S. 254
+2020,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1385,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2021 S. 254
+2020,passiv,Schulden von Veraeusserungsgruppen (Pigmente),341,nicht_operativ,niedrig,Keine Aufgliederung 31.12.2020; ueberwiegend Pensionen (2019: 213 von 358),BASF_Bericht_2021 S. 196-197; Struktur BASF_Bericht_2019 S. 218
+2021,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,7520,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2021 S. 216
+2021,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,5979,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2021 S. 196-197 und S. 216
+2021,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),21553,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Integrale at Equity bilanzierte Beteiligungen,2540,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2021 S. 196-197
+2021,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,9843,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Sonstige Finanzanlagen,575,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2021 S. 196-197
+2021,aktiv,Latente Steueransprueche,2600,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,1327,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene, Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2021 S. 247
+2021,aktiv,Uebrige Forderungen langfristig - operativ,395,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende",BASF_Bericht_2021 S. 247
+2021,aktiv,Vorraete,13868,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Forderungen aus Lieferungen und Leistungen,11942,operativ,hoch,Working Capital,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,2927,nicht_operativ,niedrig,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel), Steuererstattungsansprueche (Ertrag- und sonstige Steuern nicht getrennt)",BASF_Bericht_2021 S. 247
+2021,aktiv,Uebrige Forderungen kurzfristig - operativ,2641,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende",BASF_Bericht_2021 S. 247
+2021,aktiv,Kurzfristige Wertpapiere,208,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2624,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2021,aktiv,Veraeusserungsgruppe Kaolin - Geschaefts-/Firmenwerte,5,operativ_goodwill,mittel,Kaolinmineralien fortgefuehrt - Ergebnis im EBIT,BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2021,aktiv,Veraeusserungsgruppe Kaolin - Sachanlagen und Vorraete,197,operativ,mittel,"Kaolinmineralien fortgefuehrt - Ergebnis im EBIT: Sachanlagen 153, Vorraete 44",BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2021,aktiv,Veraeusserungsgruppe Windpark HKZ - integrale at-Equity-Beteiligung,565,operativ,mittel,Integrale at-Equity-Beteiligung - Ergebnis im EBIT,BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2021,aktiv,Veraeusserungsgruppe Windpark HKZ - uebrige Forderungen (PPA),73,nicht_operativ,niedrig,"Fair Value physischer PPAs (Buchwert 71 laut S. 270) - Wertaenderung erfolgsneutral im Eigenkapital, wie Derivate",BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2021,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),42081,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2021 S. 196-197
+2021,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,6160,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2021,passiv,Latente Steuerschulden,1499,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2021 S. 196-197
+2021,passiv,Steuerrueckstellungen,415,nicht_operativ,mittel,Ertragsteuerposition,BASF_Bericht_2021 S. 196-197
+2021,passiv,Sonstige Rueckstellungen (langfristig),1782,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2021 S. 196-197
+2021,passiv,Finanzschulden (langfristig),13764,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2021,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1270,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2021 S. 254
+2021,passiv,Uebrige Verbindlichkeiten langfristig - operativ,330,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2021 S. 254
+2021,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,7826,operativ,hoch,Working Capital,BASF_Bericht_2021 S. 196-197
+2021,passiv,Rueckstellungen (kurzfristig),3935,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2021 S. 196-197
+2021,passiv,Steuerschulden,1161,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang aber auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2021 S. 196-197
+2021,passiv,Finanzschulden (kurzfristig),3420,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2021 S. 196-197
+2021,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,2029,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2021 S. 254
+2021,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1650,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2021 S. 254
+2021,passiv,Veraeusserungsgruppen Kaolin/Windpark - latente Steuerschulden,37,nicht_operativ,hoch,Latente Steuerschulden 20 + 17,BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2021,passiv,Veraeusserungsgruppen Kaolin/Windpark - Rueckstellungen und uebrige Verbindlichkeiten,24,operativ,mittel,Sonstige Rueckstellungen 17 und uebrige Verbindlichkeiten 6 (Bilanz 61 vs. Anhang 60 - Rundung),BASF_Bericht_2021 S. 212 (Anhang Veraeusserungsgruppen) und S. 62
+2022,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,7696,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2023 S. 246
+2022,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,5577,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2023 S. 229-230 und S. 246
+2022,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),22967,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Integrale at Equity bilanzierte Beteiligungen,2356,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2023 S. 229-230
+2022,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,4645,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Sonstige Finanzanlagen,1120,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2023 S. 229-230
+2022,aktiv,Latente Steueransprueche,880,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,1440,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene, Forderungen fuer Steuern vom Einkommen und vom Ertrag",BASF_Bericht_2023 S. 275
+2022,aktiv,Uebrige Forderungen langfristig - operativ,370,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende",BASF_Bericht_2023 S. 275
+2022,aktiv,Vorraete,16028,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Forderungen aus Lieferungen und Leistungen,12055,operativ,hoch,Working Capital,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,3519,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel), Forderungen fuer Steuern vom Einkommen und vom Ertrag",BASF_Bericht_2023 S. 275
+2022,aktiv,Uebrige Forderungen kurzfristig - operativ,3072,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende",BASF_Bericht_2023 S. 275
+2022,aktiv,Kurzfristige Wertpapiere,232,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2022,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2516,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2022,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),40923,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2023 S. 229-230
+2022,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,2810,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2022,passiv,Latente Steuerschulden,1543,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2023 S. 229-230
+2022,passiv,Steuerrueckstellungen,330,nicht_operativ,mittel,Ertragsteuerposition,BASF_Bericht_2023 S. 229-230
+2022,passiv,Sonstige Rueckstellungen (langfristig),1650,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2023 S. 229-230
+2022,passiv,Finanzschulden (langfristig),15171,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2022,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1325,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2023 S. 282
+2022,passiv,Uebrige Verbindlichkeiten langfristig - operativ,281,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2023 S. 282
+2022,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,8434,operativ,hoch,Working Capital,BASF_Bericht_2023 S. 229-230
+2022,passiv,Rueckstellungen (kurzfristig),3799,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2023 S. 229-230
+2022,passiv,Steuerschulden,995,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang aber auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2023 S. 229-230
+2022,passiv,Finanzschulden (kurzfristig),3844,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2022,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1830,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2023 S. 282
+2022,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1538,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2023 S. 282
+2023,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,7499,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2023 S. 245
+2023,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,4717,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2023 S. 229-230 und S. 245
+2023,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),24080,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Integrale at Equity bilanzierte Beteiligungen,2054,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2023 S. 229-230
+2023,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,4518,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Sonstige Finanzanlagen,1099,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2023 S. 229-230
+2023,aktiv,Latente Steueransprueche,617,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,908,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene, Forderungen fuer Steuern vom Einkommen und vom Ertrag",BASF_Bericht_2023 S. 275
+2023,aktiv,Uebrige Forderungen langfristig - operativ,431,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende",BASF_Bericht_2023 S. 275
+2023,aktiv,Vorraete,13876,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Forderungen aus Lieferungen und Leistungen,10414,operativ,hoch,Working Capital,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,2497,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel), Forderungen fuer Steuern vom Einkommen und vom Ertrag",BASF_Bericht_2023 S. 275
+2023,aktiv,Uebrige Forderungen kurzfristig - operativ,2007,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende",BASF_Bericht_2023 S. 275
+2023,aktiv,Kurzfristige Wertpapiere,53,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2023,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2624,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2023,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),36646,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2023 S. 229-230
+2023,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,2896,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2023,passiv,Latente Steuerschulden,1140,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2023 S. 229-230
+2023,passiv,Steuerrueckstellungen,335,nicht_operativ,mittel,Ertragsteuerposition,BASF_Bericht_2023 S. 229-230
+2023,passiv,Sonstige Rueckstellungen (langfristig),1684,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2023 S. 229-230
+2023,passiv,Finanzschulden (langfristig),17085,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2023,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1496,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2023 S. 282
+2023,passiv,Uebrige Verbindlichkeiten langfristig - operativ,243,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2023 S. 282
+2023,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,6741,operativ,hoch,Working Capital,BASF_Bericht_2023 S. 229-230
+2023,passiv,Rueckstellungen (kurzfristig),3214,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2023 S. 229-230
+2023,passiv,Steuerschulden,801,nicht_operativ,niedrig,"Ueberwiegend Ertragsteuern, enthaelt laut Anhang aber auch sonstige Steuern (keine Aufteilung)",BASF_Bericht_2023 S. 229-230
+2023,passiv,Finanzschulden (kurzfristig),2182,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2023 S. 229-230
+2023,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1518,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2023 S. 282
+2023,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1413,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2023 S. 282
+2024,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,7721,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2025 S. 331
+2024,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,4262,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2025 S. 304-305 und S. 331
+2024,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),27197,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Integrale at Equity bilanzierte Beteiligungen,2399,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2025 S. 304-305
+2024,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,3411,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Sonstige Finanzanlagen,1165,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2025 S. 304-305
+2024,aktiv,Latente Steueransprueche,574,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Ertragsteuerforderungen (langfristig),88,nicht_operativ,hoch,Ertragsteuerposition (seit Bericht 2025 separat ausgewiesen),BASF_Bericht_2025 S. 304-305
+2024,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,1901,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene",BASF_Bericht_2025 S. 367
+2024,aktiv,Uebrige Forderungen langfristig - operativ,465,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende, sonstige Steuerforderungen",BASF_Bericht_2025 S. 367
+2024,aktiv,Vorraete,13681,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Forderungen aus Lieferungen und Leistungen,10393,operativ,hoch,Working Capital,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Ertragsteuerforderungen (kurzfristig),740,nicht_operativ,hoch,Ertragsteuerposition (seit Bericht 2025 separat ausgewiesen),BASF_Bericht_2025 S. 304-305
+2024,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,1058,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel)",BASF_Bericht_2025 S. 367
+2024,aktiv,Uebrige Forderungen kurzfristig - operativ,2198,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende, sonstige Steuerforderungen, Emissionsrechte",BASF_Bericht_2025 S. 367
+2024,aktiv,Kurzfristige Wertpapiere,67,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2914,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2024,aktiv,Vermoegen von Veraeusserungsgruppen (v. a. Food and Health Performance Ingredients),181,operativ,niedrig,Fortgefuehrt - Abgangsgewinn 2025 in sonstigen betrieblichen Ertraegen (EBIT); keine Aufgliederung,"BASF_Bericht_2025 S. 304-305, S. 55 und S. 320"
+2024,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),36884,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2025 S. 304-305
+2024,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,2403,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2024,passiv,Latente Steuerschulden,1005,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2025 S. 304-305
+2024,passiv,Ertragsteuerrueckstellungen,335,nicht_operativ,hoch,Ertragsteuerposition,BASF_Bericht_2025 S. 304-305
+2024,passiv,Sonstige Rueckstellungen (langfristig),1883,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2025 S. 304-305
+2024,passiv,Finanzschulden (langfristig),19122,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2024,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1456,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2025 S. 376
+2024,passiv,Uebrige Verbindlichkeiten langfristig - operativ,288,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2025 S. 376
+2024,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,6923,operativ,hoch,Working Capital,BASF_Bericht_2025 S. 304-305
+2024,passiv,Rueckstellungen (kurzfristig),3320,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2025 S. 304-305
+2024,passiv,Ertragsteuerschulden,404,nicht_operativ,hoch,Ertragsteuerposition (sonstige Steuern seit Bericht 2025 in Uebrigen Verbindlichkeiten),BASF_Bericht_2025 S. 304-305
+2024,passiv,Finanzschulden (kurzfristig),2639,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2024,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,2084,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2025 S. 376
+2024,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1630,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2025 S. 376
+2024,passiv,Schulden von Veraeusserungsgruppen (v. a. Food and Health Performance Ingredients),39,operativ,niedrig,Fortgefuehrtes Geschaeft - keine Aufgliederung; unwesentlich,BASF_Bericht_2025 S. 304-305 und S. 320
+2025,aktiv,Immaterielle Vermoegenswerte - Geschaefts-/Firmenwerte,6553,operativ_goodwill,hoch,Goodwill laut Segmentbericht (davon Geschaefts-/Firmenwerte); Wertminderungen im EBIT,BASF_Bericht_2025 S. 330
+2025,aktiv,Immaterielle Vermoegenswerte ohne Goodwill,3139,operativ,hoch,Bilanzwert abzueglich Goodwill; Abschreibungen im EBIT,BASF_Bericht_2025 S. 304-305 und S. 330
+2025,aktiv,Sachanlagen (inkl. Nutzungsrechte aus Leasing),25405,operativ,hoch,Abschreibungen im EBIT; Nutzungsrechte sind in den Sachanlagen enthalten,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Integrale at Equity bilanzierte Beteiligungen,1746,operativ,mittel,At-Equity-Ergebnis integraler Unternehmen ist Teil des EBIT (GuV-Zeile vor EBIT),BASF_Bericht_2025 S. 304-305
+2025,aktiv,Nicht-integrale at Equity bilanzierte Beteiligungen,3247,nicht_operativ,hoch,Ergebnis im Beteiligungsergebnis (Finanzergebnis) nach EBIT; v. a. Wintershall Dea bzw. Harbour Energy,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Sonstige Finanzanlagen,1055,nicht_operativ,hoch,Ertraege im Beteiligungsergebnis (Finanzergebnis),BASF_Bericht_2025 S. 304-305
+2025,aktiv,Latente Steueransprueche,544,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Ertragsteuerforderungen (langfristig),97,nicht_operativ,hoch,Ertragsteuerposition (seit Bericht 2025 separat ausgewiesen),BASF_Bericht_2025 S. 304-305
+2025,aktiv,Uebrige Forderungen langfristig - finanziell/Pension/Steuern,2260,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, ueberdeckte Pensionsplaene",BASF_Bericht_2025 S. 367
+2025,aktiv,Uebrige Forderungen langfristig - operativ,442,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Mitarbeitende, sonstige Steuerforderungen",BASF_Bericht_2025 S. 367
+2025,aktiv,Vorraete,12168,operativ,hoch,Working Capital; Aufwand im EBIT,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Forderungen aus Lieferungen und Leistungen,8325,operativ,hoch,Working Capital,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Ertragsteuerforderungen (kurzfristig),696,nicht_operativ,hoch,Ertragsteuerposition (seit Bericht 2025 separat ausgewiesen),BASF_Bericht_2025 S. 304-305
+2025,aktiv,Uebrige Forderungen kurzfristig - finanziell/Steuern,687,nicht_operativ,mittel,"Anhang-Aufteilung: Darlehen/Zinsen, Derivate, Finanzierungsleasing, Kapitalausstattung nicht kons. Toechter, Bank Acceptance Drafts (Zahlungsersatzmittel)",BASF_Bericht_2025 S. 367
+2025,aktiv,Uebrige Forderungen kurzfristig - operativ,3075,operativ,mittel,"Anhang-Aufteilung: Sonstige, Rechnungsabgrenzungen, Edelmetallhandelspositionen, Mitarbeitende, sonstige Steuerforderungen, Emissionsrechte",BASF_Bericht_2025 S. 367
+2025,aktiv,Kurzfristige Wertpapiere,89,nicht_operativ,hoch,Ertraege im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Zahlungsmittel und Zahlungsmitteläquivalente,2670,nicht_operativ,hoch,Zinsertraege im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2025,aktiv,Vermoegen von Veraeusserungsgruppen,3973,nicht_operativ,mittel,"Zur Veraeusserung gehalten (v. a. Coatings, nicht fortgefuehrtes Geschaeft, Ergebnis nicht im EBIT)",BASF_Bericht_2025 S. 304-305
+2025,passiv,Eigenkapital (inkl. nicht beherrschende Anteile),34338,eigenkapital,hoch,Eigenkapital,BASF_Bericht_2025 S. 304-305
+2025,passiv,Rueckstellungen fuer Pensionen und aehnliche Verpflichtungen,1832,nicht_operativ,mittel,Finanzierungscharakter; Nettozinsaufwand im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2025,passiv,Latente Steuerschulden,953,nicht_operativ,hoch,Steuerposition,BASF_Bericht_2025 S. 304-305
+2025,passiv,Ertragsteuerrueckstellungen,401,nicht_operativ,hoch,Ertragsteuerposition,BASF_Bericht_2025 S. 304-305
+2025,passiv,Sonstige Rueckstellungen (langfristig),1854,operativ,mittel,"Umwelt, Personal, Rueckbau, Restrukturierung, Verkaufsgeschaefte; Aufwand im EBIT (nur Aufzinsung im Finanzergebnis)",BASF_Bericht_2025 S. 304-305
+2025,passiv,Finanzschulden (langfristig),18481,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2025,passiv,Uebrige Verbindlichkeiten langfristig - finanziell,1605,nicht_operativ,mittel,"Anhang-Aufteilung: Derivate, Leasingverbindlichkeiten, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten",BASF_Bericht_2025 S. 376
+2025,passiv,Uebrige Verbindlichkeiten langfristig - operativ,298,operativ,mittel,"Anhang-Aufteilung: soziale Sicherheit, Personal, vertragliche Verbindlichkeiten, passive RAP, Sonstige",BASF_Bericht_2025 S. 376
+2025,passiv,Verbindlichkeiten aus Lieferungen und Leistungen,5484,operativ,hoch,Working Capital,BASF_Bericht_2025 S. 304-305
+2025,passiv,Rueckstellungen (kurzfristig),3693,operativ,hoch,"Personal, Verkaufsgeschaefte, Umwelt, Restrukturierung; Aufwand im EBIT",BASF_Bericht_2025 S. 304-305
+2025,passiv,Ertragsteuerschulden,213,nicht_operativ,hoch,Ertragsteuerposition (sonstige Steuern seit Bericht 2025 in Uebrigen Verbindlichkeiten),BASF_Bericht_2025 S. 304-305
+2025,passiv,Finanzschulden (kurzfristig),2608,nicht_operativ,hoch,Finanzierung; Zinsen im Finanzergebnis,BASF_Bericht_2025 S. 304-305
+2025,passiv,Uebrige Verbindlichkeiten kurzfristig - finanziell,1870,nicht_operativ,niedrig,"Anhang-Aufteilung: Derivate, Leasing, Darlehen/Zinsen, sonstige finanzielle Verbindlichkeiten (Dividenden, Cash-Pooling, teils operativ)",BASF_Bericht_2025 S. 376
+2025,passiv,Uebrige Verbindlichkeiten kurzfristig - operativ,1535,operativ,mittel,"Anhang-Aufteilung: erhaltene Anzahlungen, soziale Sicherheit, Personal, Edelmetallhandel, vertragliche Verb., passive RAP, Sonstige",BASF_Bericht_2025 S. 376
+2025,passiv,Schulden von Veraeusserungsgruppen,1008,nicht_operativ,mittel,Zur Veraeusserung gehalten,BASF_Bericht_2025 S. 304-305

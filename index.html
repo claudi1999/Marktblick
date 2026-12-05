@@ -251,6 +251,65 @@ table.perf td:first-child{font-family:Inter,sans-serif;font-size:15px;font-weigh
   .col-h{font-size:34px} .col-dek{font-size:19px}
   table.perf .hide-m{display:none}
 }
+/* Stocks */
+.st-tabs{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:22px}
+.st-tabs button{background:none;border:0;padding:10px 18px;border-radius:9px;cursor:pointer;font-weight:600;font-size:16px;color:var(--soft)}
+.st-tabs button.on{background:var(--cream);color:#16140f}
+.chips{display:flex;gap:4px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px;margin:14px 0}
+.chips button{background:none;border:0;padding:9px 14px;border-radius:8px;cursor:pointer;font-size:15px;font-weight:600;color:var(--soft)}
+.chips button.on{background:#2b2822;color:var(--text);box-shadow:inset 0 0 0 1px #4a453b}
+.st-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 10px}
+.st-bar input,.st-bar select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 13px;font-size:15px}
+.st-bar input{flex:1;min-width:220px}
+.st-bar .btn-small{padding:10px 14px}
+.st-hint{display:flex;gap:12px;align-items:flex-start;color:var(--soft);font-size:16px;margin:12px 0 6px}
+.st-hint .logo{width:30px;height:30px;flex:none}
+.st-hint .logo svg{width:17px;height:17px}
+.st-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin-top:10px}
+table.st{width:100%;border-collapse:collapse;min-width:980px}
+table.st th{position:sticky;top:0;background:#1d1b16;text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+table.st th.num{text-align:right}
+table.st th .q{display:inline-grid;place-items:center;width:16px;height:16px;border:1px solid var(--muted);border-radius:50%;font-size:10px;margin-left:5px;color:var(--muted);cursor:help}
+table.st th.sorted{color:var(--gold)}
+table.st td{padding:13px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.st tr:hover td{background:#1c1a15}
+table.st td.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:15px;white-space:nowrap}
+.st .star{background:none;border:0;cursor:pointer;color:var(--muted);font-size:19px;padding:2px 4px}
+.st .star.on{color:var(--gold)}
+.st .tkc a{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:18px;color:#4cc5a0;text-decoration:none}
+.st .tkc a:hover{text-decoration:underline}
+.st .badges{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.st .bdg{font-size:11px;font-weight:700;letter-spacing:.04em;padding:2px 7px;border-radius:5px;background:#2b2822;color:var(--soft)}
+.st .bdg.ins{background:#3a2f15;color:#f0c360}
+.st .bdg.deep{background:#1f3324;color:#7fd6a0}
+.st .co{font-size:15px;max-width:200px}
+.st .co .sub{color:var(--muted);font-size:12px;white-space:nowrap}
+.spill{display:inline-flex;align-items:baseline;gap:2px;border-radius:999px;padding:7px 14px;font-weight:800;font-size:20px;color:#fff;min-width:78px;justify-content:center}
+.spill small{font-size:12px;font-weight:600;opacity:.85}
+.spill.g{background:#24935f}.spill.m{background:#9a7322}.spill.b{background:#8e3b34}.spill.n{background:#2b2822;color:var(--muted);font-size:13px;font-weight:600;padding:8px 12px}
+.spark{display:flex;align-items:flex-end;gap:3px;height:34px}
+.spark i{display:block;width:7px;border-radius:2px 2px 0 0}
+.spark i.neg{border-radius:0 0 2px 2px;align-self:flex-start}
+.spark .wrap{display:flex;flex-direction:column;justify-content:center;height:34px}
+.pb{min-width:48px;text-align:center}
+.pb b{display:block;font-family:"IBM Plex Mono",monospace;font-size:16px;margin-bottom:5px}
+.pb .bar{height:6px;border-radius:3px;background:#2b2822;overflow:hidden}
+.pb .bar i{display:block;height:100%;border-radius:3px}
+.pb.na b{color:var(--muted)}
+.howto{margin-top:30px;border:1px solid var(--line);border-radius:12px;padding:20px 24px;background:#1a1814}
+.howto h3{font-family:Fraunces,Georgia,serif;font-size:24px;margin:0 0 10px}
+.howto dl{display:grid;grid-template-columns:200px 1fr;gap:8px 18px;margin:0;font-size:15px}
+.howto dt{font-weight:700}
+.howto dd{margin:0;color:var(--soft)}
+.vcard{border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:22px 0 8px;background:#1a1814}
+.vcard .top{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.vcard .pills{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:16px}
+.vgrid div{background:var(--panel);border-radius:8px;padding:10px 12px;font-size:14px;color:var(--soft)}
+.vgrid b{display:block;color:var(--text);font-size:18px;font-family:"IBM Plex Mono",monospace;margin-top:2px}
+.warnl{margin:14px 0 0;padding:0;list-style:none}
+.warnl li{color:#f0a097;font-size:15px;padding:3px 0}
+@media (max-width:900px){.howto dl{grid-template-columns:1fr}}
 .disclaimer{position:fixed;left:0;right:0;bottom:0;z-index:25;background:#1d1b17;border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:9px 20px;text-align:center}
 .scrim{display:none}
 
@@ -548,7 +607,7 @@ const PAGES = {
       ["Metals Minute", gold ? `Gold $${Math.round(gold.last).toLocaleString("de-CH")} ${arrow(gold)}` : "Gold & Silber", silver ? `Silber $${silver.last.toFixed(2)} ${silver.chg >= 0 ? "▲" : "▼"}${Math.abs(silver.chg * 100).toFixed(2)}%` : "Kurse, Charts und Verhältnisse", "#metals"],
       ["Insider Radar", `${fmtCount(D.counts.buys)} Käufe, 30 Tage`, `${fmtCount(D.counts.flips)} Insider haben die Seite gewechselt`, "#insiders"],
       ["Following", `${follows().length} ${follows().length === 1 ? "Firma" : "Firmen"} im Blick`, "Insider-Bewegungen deiner Namen", "#following"],
-      ["Stock Radar", "Watchlist & Ausbrüche", "Kommt als Nächstes", "#stocks"],
+      ["Value-Radar", "Aktien nach Value-Kriterien", "Punktzahl, Filter und dein Dashboard für jede Firma", "#stocks"],
       ["Funds", "Was die grossen Fonds tun", "Kommt später", "#funds"]
     ];
     const deskHTML = `
@@ -639,7 +698,8 @@ const PAGES = {
   async ticker(t) {
     let doc = null;
     try { const r = await fetch(`t/${encodeURIComponent(t)}.json`, { cache: "no-cache" }); if (r.ok) doc = await r.json(); } catch (e) {}
-    await loadAll();
+    await Promise.all([loadAll(), loadStocks().catch(() => null)]);
+    const vrow = STOCKS && STOCKS.rows.find(x => x.t === t), vcard = valueCardHTML(t);
     const isFollowed = follows().includes(t), fromFile = (DATA.following || []).includes(t);
     const followBtn = fromFile
       ? `<span class="hint">Steht in following.txt</span>`
@@ -647,8 +707,9 @@ const PAGES = {
     setTimeout(() => { const b = document.getElementById("followBtn"); if (b) b.onclick = () => { toggleFollow(t); render(); }; }, 0);
     if (!doc) {
       return `<div class="page"><a class="back" href="javascript:history.back()">${icon("back")} Zurück</a>
-        <p class="eyebrow">Ticker</p><h1>${esc(t)}</h1><div style="margin:4px 0 20px">${followBtn}</div>
-        <div class="empty">Für ${esc(t)} gibt es in unseren Daten keine Insider-Käufe oder -Verkäufe.</div></div>`;
+        <p class="eyebrow">Ticker</p><h1>${esc(t)}</h1>${vrow ? `<p class="lede" style="margin-bottom:14px">${esc(vrow.n)}${vrow.px ? ` · letzter Kurs ${fUsd(vrow.px)}` : ""}</p>` : ""}<div style="margin:4px 0 20px">${followBtn}</div>
+        ${vcard}
+        <h2 class="plain">Insider</h2><div class="empty">Für ${esc(t)} gibt es in unseren Daten keine Insider-Käufe oder -Verkäufe.</div></div>`;
     }
     const rows = doc.rows.map(r => Object.fromEntries(doc.keys.map((k, i) => [k, r[i]])));
     const win = ALL.rows.filter(r => r.ticker === t);
@@ -662,13 +723,15 @@ const PAGES = {
       <h1>${esc(t)}</h1>
       <p class="lede" style="margin-bottom:14px">${esc(doc.issuer)}${q ? ` · letzter Schlusskurs $${q.last.toFixed(2)} (${dShort(q.date)})` : ""}</p>
       ${followBtn}
+      ${vcard}
+      <h2 class="plain">Insider</h2>
       <div class="stats">
         <div class="stat"><div class="k">Käufe, 30 Tage</div><div class="v pos">${bSum ? "+" + money(bSum) : "–"}</div></div>
         <div class="stat"><div class="k">Verkäufe, 30 Tage</div><div class="v neg">${sSum ? "−" + money(sSum) : "–"}</div></div>
         <div class="stat"><div class="k">Meldungen in unseren Daten</div><div class="v">${fmtCount(rows.length)}</div></div>
         <div class="stat"><div class="k">Verschiedene Insider</div><div class="v">${people}</div></div>
       </div>
-      <h2 class="plain">Die ganze Historie</h2>
+      <h2 class="plain">Die ganze Insider-Historie</h2>
       <table class="rec">
         <thead><tr><th>Gemeldet</th><th>Insider</th><th>Art</th><th class="num">Betrag</th><th class="num hide-m">Stück</th><th class="num hide-m">Preis</th></tr></thead>
         <tbody>${rows.map(r => `<tr>
@@ -1007,6 +1070,148 @@ PAGES.news = async function () {
     : `<div class="placeholder">Noch keine gespeicherten Schlagzeilen. Ab dem nächsten Lauf sammelt Marktblick sie hier, jeweils bis zu 14 Tage zurück.</div>`}
   </div>`;
 };
+/* ---------- Stocks: Value-Radar ---------- */
+let STOCKS = null;
+const loadStocks = async () => { if (!STOCKS) { const r = await fetch("stocks.json", { cache: "no-cache" }); STOCKS = r.ok ? await r.json() : { rows: [] }; } return STOCKS; };
+const PILLARS = [
+  ["W", "Wachstum", "Wachstum & Beständigkeit: Umsatz- und Gewinn-je-Aktie-Wachstum (CAGR) über bis zu 10 Jahre und wie oft der Umsatz zurückging."],
+  ["Q", "Qualität", "Gewinnqualität: Free Cashflow im Verhältnis zum Nettogewinn (ideal 0,8–1,3), Jahre mit positivem FCF und ob das EBIT mindestens so schnell wächst wie der Umsatz."],
+  ["R", "Rendite", "Kapitalrendite: Eigenkapitalrendite (≥ 15 % gut), vereinfachter ROIC und wie stabil die operative Marge ist."],
+  ["B", "Bilanz", "Bilanz & Schulden: Zinsdeckung EBIT/Zinsen (≥ 8 sehr gut), Nettoschulden/EBITDA (< 1 sehr stark) und Jahre, um die Schulden mit dem FCF zurückzuzahlen."],
+  ["P", "Preis", "Bewertung: Free-Cashflow-Rendite (≥ 8 % günstig), Kurs-Gewinn-Verhältnis und Kurs-Buchwert-Verhältnis."]
+];
+const PRESETS = [
+  ["top", "Höchste Punktzahl", "Die stärksten Firmen zuerst – hohe Punkte bei Wachstum, Gewinnqualität, Rendite, Bilanz und Preis."],
+  ["growth", "Wachstum", "Firmen mit starkem, beständigem Wachstum (Wachstums-Punkte ≥ 14), sortiert nach Umsatzwachstum."],
+  ["quality", "Qualität", "Echte Gewinne und hohe Kapitalrendite: Qualität ≥ 14 und Rendite ≥ 14."],
+  ["div", "Dividenden", "Dividendenrendite ab 2 % bei gesunder Bilanz (Bilanz-Punkte ≥ 12), sortiert nach Rendite."],
+  ["value", "Deep Value", "Günstig bewertet (Preis ≥ 14) und trotzdem solide (Qualität + Bilanz ≥ 24)."],
+  ["insider", "Insider kaufen", "Firmen, bei denen Insider in den letzten 30 Tagen mit eigenem Geld gekauft haben – nach Punktzahl sortiert."],
+  ["deep", "Tiefenanalysen", "Firmen, die du mit deinen Agenten im Detail ausgewertet hast."],
+  ["danger", "Warnzeichen", "Firmen mit Warnzeichen: schwache Zinsdeckung, hohe Schulden, negativer Free Cashflow oder wiederholte Verluste."]
+];
+const ST = { view: "discover", uni: "all", preset: "top", q: "", mc: "0", sort: null, dir: -1, shown: 100 };
+const fmtMc = v => v == null ? "–" : v >= 1e6 ? "$" + (v / 1e6).toFixed(1) + "T" : v >= 1e3 ? "$" + (v / 1e3).toFixed(1) + "B" : "$" + Math.round(v) + "M";
+const pillHTML = (sc, why) => sc == null ? `<span class="spill n" title="${esc(why || "")}">ohne</span>` : `<span class="spill ${sc >= 70 ? "g" : sc >= 50 ? "m" : "b"}">${sc}<small>/100</small></span>`;
+const pbHTML = v => v == null ? `<div class="pb na"><b>–</b><div class="bar"></div></div>` : `<div class="pb"><b>${v}</b><div class="bar"><i style="width:${v / 20 * 100}%;background:${v >= 14 ? "#3fb57a" : v >= 8 ? "#c9a03a" : "#d0675d"}"></i></div></div>`;
+function sparkHTML(eps) {
+  const v = (eps || []).filter(x => x != null); if (!v.length) return `<span class="hint">–</span>`;
+  const m = Math.max(...v.map(Math.abs)) || 1;
+  return `<div class="spark" title="Gewinn je Aktie, letzte ${eps.length} Jahre: ${eps.map(x => x == null ? "–" : x.toFixed(2)).join(" · ")}">${eps.map(x => x == null ? `<i style="height:2px;background:#3a3731"></i>` : `<i class="${x < 0 ? "neg" : ""}" style="height:${Math.max(2, Math.abs(x) / m * 30)}px;background:${x < 0 ? "#d0675d" : "#3fb57a"}"></i>`).join("")}</div>`;
+}
+function insiderBuys() {
+  const m = {};
+  (ALL ? ALL.rows : []).forEach(r => { if (r.code === "P") m[r.ticker] = (m[r.ticker] || 0) + 1; });
+  return m;
+}
+function stocksFilter(rows) {
+  const ins = insiderBuys(), f = follows(), k = r => r.k || {};
+  let out = rows;
+  if (ST.view === "watch") out = out.filter(r => f.includes(r.t));
+  if (ST.uni === "sp") out = out.filter(r => r.sp);
+  if (+ST.mc > 0) out = out.filter(r => r.mc != null && r.mc >= +ST.mc);
+  const p = i => r => r.p && r.p[i] != null ? r.p[i] : -1;
+  const sorters = { sc: r => r.sc ?? -1, px: r => r.px ?? -1, mc: r => r.mc ?? -1, W: p(0), Q: p(1), R: p(2), B: p(3), P: p(4), t: r => r.t };
+  let def = "sc";
+  if (ST.view === "discover") {
+    switch (ST.preset) {
+      case "growth": out = out.filter(r => r.p[0] >= 14); def = "ucagr"; sorters.ucagr = r => k(r).u_cagr ?? -9; break;
+      case "quality": out = out.filter(r => r.p[1] >= 14 && r.p[2] >= 14); break;
+      case "div": out = out.filter(r => (k(r).div_yield || 0) >= 0.02 && (r.p[3] ?? 0) >= 12); def = "dy"; sorters.dy = r => k(r).div_yield ?? 0; break;
+      case "value": out = out.filter(r => (r.p[4] ?? 0) >= 14 && (r.p[1] ?? 0) + (r.p[3] ?? 0) >= 24); break;
+      case "insider": out = out.filter(r => ins[r.t]); break;
+      case "deep": out = out.filter(r => r.deep); break;
+      case "danger": out = out.filter(r => (r.w || []).length); def = "warn"; sorters.warn = r => (r.w || []).length * 1000 + (r.mc || 0) / 1e6; break;
+    }
+  }
+  const q = ST.q.trim().toLowerCase();
+  if (q) out = out.filter(r => (r.t + " " + r.n).toLowerCase().includes(q));
+  const key = ST.sort || def, fn = sorters[key] || sorters.sc, dir = ST.sort ? ST.dir : -1;
+  return [...out].sort((a, b) => { const x = fn(a), y = fn(b); return (x < y ? -1 : x > y ? 1 : 0) * dir || (b.mc || 0) - (a.mc || 0); });
+}
+function stocksTable() {
+  const rows = stocksFilter(STOCKS.rows), ins = insiderBuys(), f = follows();
+  document.getElementById("stCount").textContent = `${fmtCount(rows.length)} Ergebnisse`;
+  const th = (key, label, tip, num) => `<th data-s="${key}" class="${num ? "num " : ""}${(ST.sort || "") === key ? "sorted" : ""}">${label}${tip ? `<span class="q" title="${esc(tip)}">?</span>` : ""}</th>`;
+  document.getElementById("stTable").innerHTML = `<table class="st"><thead><tr><th style="width:40px">★</th>${th("t", "Ticker")}<th>Firma</th>
+    ${th("sc", "Punkte", "Gesamtpunktzahl 0–100 aus fünf Säulen à 20 Punkten. Fehlt der Preis (z. B. Zahlen nicht in USD), zählen die übrigen vier.")}
+    <th>Gewinn je Aktie<span class="q" title="Gewinn je Aktie (verwässert), letzte 6 Geschäftsjahre. Grün = Gewinn, rot = Verlust.">?</span></th>
+    ${th("px", "Kurs", "", 1)}${th("mc", "Börsenwert", "", 1)}${PILLARS.map((p, i) => th(p[0], p[0], p[1] + ": " + p[2])).join("")}</tr></thead>
+    <tbody>${rows.slice(0, ST.shown).map(r => `<tr>
+      <td><button class="star ${f.includes(r.t) ? "on" : ""}" data-star="${esc(r.t)}" aria-label="Folgen">${f.includes(r.t) ? "★" : "☆"}</button></td>
+      <td class="tkc"><a href="#t/${encodeURIComponent(r.t)}">${esc(r.t)}</a><div class="badges">${r.sp ? `<span class="bdg">S&amp;P</span>` : ""}${ins[r.t] ? `<span class="bdg ins" title="Insider-Käufe, 30 Tage">⚡ Insider</span>` : ""}${r.deep ? `<span class="bdg deep" title="Mit deinen Agenten analysiert">Tiefe</span>` : ""}</div></td>
+      <td class="co">${esc(r.n)}${r.y ? `<div class="sub">Zahlen ${esc(r.y)}</div>` : ""}</td>
+      <td>${pillHTML(r.sc, r.why)}</td>
+      <td>${sparkHTML(r.eps)}</td>
+      <td class="num">${r.px == null ? "–" : fUsd(r.px)}</td>
+      <td class="num">${fmtMc(r.mc)}</td>
+      ${(r.p || []).map(v => `<td>${pbHTML(v)}</td>`).join("")}</tr>`).join("") || `<tr><td colspan="12" class="empty">Keine Firmen für diese Auswahl.</td></tr>`}</tbody></table>`;
+  document.getElementById("stMore").style.display = rows.length > ST.shown ? "" : "none";
+  document.querySelectorAll("table.st th[data-s]").forEach(h => h.onclick = () => { const k = h.dataset.s; ST.dir = ST.sort === k ? -ST.dir : (k === "t" ? 1 : -1); ST.sort = k; stocksTable(); });
+  document.querySelectorAll("[data-star]").forEach(b => b.onclick = () => { toggleFollow(b.dataset.star); stocksTable(); });
+}
+function stocksCSV() {
+  const rows = stocksFilter(STOCKS.rows), k = r => r.k || {};
+  const head = ["Ticker", "Firma", "S&P 500", "Punkte", "Wachstum", "Qualität", "Rendite", "Bilanz", "Preis", "Kurs", "Börsenwert (Mio. USD)", "Umsatz-CAGR", "EPS-CAGR", "FCF/Gewinn", "ROE", "ROIC", "Zinsdeckung", "Nettoschulden/EBITDA", "FCF-Rendite", "KGV", "KBV", "Dividendenrendite", "Warnzeichen"];
+  const cell = v => v == null ? "" : typeof v === "number" ? String(Math.round(v * 10000) / 10000) : `"${String(v).replace(/"/g, '""')}"`;
+  const lines = [head.join(";")].concat(rows.map(r => [r.t, r.n, r.sp ? "ja" : "nein", r.sc, ...(r.p || []), r.px, r.mc, k(r).u_cagr, k(r).eps_cagr, k(r).fcf_ni, k(r).roe, k(r).roic, k(r).int_cov, k(r).nd_ebitda, k(r).fcf_yield, k(r).pe, k(r).pb, k(r).div_yield, (r.w || []).join(", ")].map(cell).join(";")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" }));
+  a.download = `marktblick_stocks_${new Date().toISOString().slice(0, 10)}.csv`; a.click();
+}
+PAGES.stocks = async function () {
+  await Promise.all([loadStocks(), loadAll()]);
+  if (!STOCKS.rows.length) return `<div class="page"><p class="eyebrow">Stocks</p><h1>Value-Radar</h1><div class="placeholder">Noch keine Daten. Der Stocks-Tab wird beim nächsten Lauf des Workflows aufgebaut (einmal täglich, der erste Aufbau dauert etwa 30 Minuten).</div></div>`;
+  const nAll = STOCKS.rows.length, nSp = STOCKS.rows.filter(r => r.sp).length;
+  setTimeout(() => {
+    document.querySelectorAll("#stView button").forEach(b => b.onclick = () => { ST.view = b.dataset.v; ST.shown = 100; render(); });
+    document.querySelectorAll("#stUni button").forEach(b => b.onclick = () => { ST.uni = b.dataset.u; ST.shown = 100; document.querySelectorAll("#stUni button").forEach(x => x.classList.toggle("on", x === b)); stocksTable(); });
+    document.querySelectorAll("#stPre button").forEach(b => b.onclick = () => { ST.preset = b.dataset.p; ST.sort = null; ST.shown = 100; document.querySelectorAll("#stPre button").forEach(x => x.classList.toggle("on", x === b)); document.getElementById("stHint").textContent = PRESETS.find(p => p[0] === ST.preset)[2]; stocksTable(); });
+    const q = document.getElementById("stQ"); q.value = ST.q; q.oninput = () => { ST.q = q.value; ST.shown = 100; stocksTable(); };
+    const mc = document.getElementById("stMc"); mc.value = ST.mc; mc.onchange = () => { ST.mc = mc.value; stocksTable(); };
+    document.getElementById("stMore").onclick = () => { ST.shown += 200; stocksTable(); };
+    document.getElementById("stCsv").onclick = stocksCSV;
+    stocksTable();
+  }, 0);
+  const gen = STOCKS.generated ? new Date(STOCKS.generated).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
+  return `<div class="page" style="max-width:1240px">
+    <p class="eyebrow">Stocks</p>
+    <h1>Value-Radar</h1>
+    <p class="lede">Alle US-Firmen mit Jahresberichten bei der SEC, bewertet nach deinen Value-Kriterien. Tippe auf einen Ticker für Details und dein ganzes Dashboard.</p>
+    <div class="st-tabs" id="stView"><button data-v="discover" class="${ST.view === "discover" ? "on" : ""}">◎ Entdecken</button><button data-v="watch" class="${ST.view === "watch" ? "on" : ""}">☆ Watchlist (${follows().length})</button></div>
+    <div class="st-bar">
+      <div class="toggle" id="stUni" style="margin:0"><button data-u="all" class="${ST.uni === "all" ? "on" : ""}">Alle Firmen · ${fmtCount(nAll)}</button><button data-u="sp" class="${ST.uni === "sp" ? "on" : ""}">S&amp;P 500 · ${fmtCount(nSp)}</button></div>
+      <select id="stMc" aria-label="Mindest-Börsenwert"><option value="0">Jede Grösse</option><option value="300">ab $300 Mio.</option><option value="2000">ab $2 Mrd.</option><option value="10000">ab $10 Mrd.</option><option value="100000">ab $100 Mrd.</option></select>
+      <span class="hint" style="margin-left:auto">Daten vom ${gen}</span>
+    </div>
+    ${ST.view === "discover" ? `<div class="chips" id="stPre">${PRESETS.map(p => `<button data-p="${p[0]}" class="${ST.preset === p[0] ? "on" : ""}">${p[1]}</button>`).join("")}</div>
+    <div class="st-hint"><span class="logo">${icon("logo")}</span><span id="stHint">${PRESETS.find(p => p[0] === ST.preset)[2]}</span></div>` : `<div class="st-hint"><span class="logo">${icon("logo")}</span><span>Deine Firmen – dieselbe Liste wie unter Following. Mit dem Stern ☆ fügst du Firmen hinzu.</span></div>`}
+    <div class="st-bar"><input id="stQ" type="search" placeholder="Ticker oder Firma suchen …" autocomplete="off"><span class="count" id="stCount" style="margin:0"></span><button class="btn-small" id="stCsv">⬇ CSV exportieren</button></div>
+    <div class="st-wrap" id="stTable"></div>
+    <div class="more"><button class="btn-small" id="stMore">Mehr anzeigen</button></div>
+    <div class="howto"><h3>So entsteht die Punktzahl</h3>
+      <p class="hint" style="margin-top:0">Fünf Säulen à 20 Punkte, mit den Schwellen aus deinem value-analyst. Grundlage sind die letzten bis zu 10 Geschäftsjahre aus den SEC-Jahresberichten – oder deine eigenen Zahlen, wenn es eine Tiefenanalyse gibt.</p>
+      <dl>${PILLARS.map(p => `<dt>${p[0]} · ${p[1]}</dt><dd>${p[2]}</dd>`).join("")}
+      <dt>Ohne Punktzahl</dt><dd>Banken und Versicherungen (Kennzahlen nicht vergleichbar, wie in deinem Dashboard) und Firmen mit weniger als 5 Jahren Daten.</dd></dl>
+      <p class="hint" style="margin-bottom:0">Eine Punktzahl ist ein Filter, kein Urteil: Sie zeigt, welche Firmen sich einen genaueren Blick lohnen. Keine Anlageberatung.</p></div>
+  </div>`;
+};
+function valueCardHTML(t) {
+  const r = STOCKS && STOCKS.rows.find(x => x.t === t);
+  if (!r) return "";
+  const k = r.k || {}, P = v => v == null ? "–" : (v * 100).toFixed(1) + "%", X = (v, s = "×") => v == null ? "–" : v >= 99 ? "keine Schulden" : v.toFixed(1) + s;
+  const m = [["Umsatzwachstum (CAGR)", P(k.u_cagr)], ["Gewinn je Aktie (CAGR)", P(k.eps_cagr)], ["Free Cashflow / Gewinn", k.fcf_ni == null ? "–" : k.fcf_ni.toFixed(2)],
+    ["Eigenkapitalrendite (Ø 5 J.)", P(k.roe)], ["ROIC vereinfacht (Ø 5 J.)", P(k.roic)], ["EBIT-Marge", P(k.ebit_margin)],
+    ["Zinsdeckung (Tiefstwert 3 J.)", X(k.int_cov)], ["Nettoschulden / EBITDA", k.nd_ebitda == null ? "–" : k.nd_ebitda <= 0 ? "Nettocash" : k.nd_ebitda.toFixed(1) + "×"],
+    ["Schulden in Jahren FCF", X(k.debt_fcf, " J.")], ["Free-Cashflow-Rendite", P(k.fcf_yield)], ["KGV", X(k.pe)], ["Kurs/Buchwert", X(k.pb)],
+    ["Dividendenrendite", P(k.div_yield)], ["Capex / Umsatz (Ø 5 J.)", P(k.capex_u)]];
+  return `<div class="vcard"><div class="top">${pillHTML(r.sc, r.why)}<div><div class="kicker">Value-Punktzahl${r.deep ? " · Tiefenanalyse" : ""}</div>
+      <div class="hint">${r.sc == null ? esc(r.why) : `Zahlen ${esc(r.y)}${r.why ? " · " + esc(r.why) : ""}`}${r.sp ? " · S&amp;P 500" : ""}</div></div>
+      <div class="pills">${PILLARS.map((p, i) => `<div title="${esc(p[2])}"><div class="hint" style="font-size:12px;text-align:center">${p[1]}</div>${pbHTML(r.p[i])}</div>`).join("")}</div></div>
+    <div class="vgrid">${m.map(([a, b]) => `<div>${a}<b>${b}</b></div>`).join("")}</div>
+    ${(r.w || []).length ? `<ul class="warnl">${r.w.map(w => `<li>⚠ ${esc(w)}</li>`).join("")}</ul>` : ""}
+    <div style="margin-top:18px">${bigBtn(`value/dashboard.html?t=${encodeURIComponent(t)}`, "Ganzes Dashboard öffnen", "btn-cream")}</div></div>`;
+}
 function goldChart(pts, r, fmt) {
   return lineChart({ title: "Preis", series: [{ name: "Preis", pts: cut(pts, { "3M": 92, "1J": 365, "5J": 1830 }[r]) }], fmt, peak: true, refLast: true });
 }
@@ -1015,7 +1220,7 @@ function goldChart(pts, r, fmt) {
 async function render() {
   const hash = decodeURIComponent(location.hash.replace(/^#/, "")) || "home";
   const [sec, arg] = hash.split("/");
-  const active = sec === "t" ? "insiders" : sec === "news" ? "home" : sec;
+  const active = sec === "t" ? (location.hash.includes("from=stocks") ? "stocks" : "insiders") : sec === "news" ? "home" : sec;
   document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.dataset.id === active));
   document.body.classList.remove("nav-open");
   const main = document.getElementById("main");
@@ -1029,7 +1234,8 @@ async function render() {
     else if (sec === "account") html = PAGES.account();
     else if (sec === "metals") html = await PAGES.metals(arg);
     else if (sec === "news") html = await PAGES.news();
-    else if (["stocks", "funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
+    else if (sec === "stocks") html = await PAGES.stocks();
+    else if (["funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
     else html = PAGES.notfound();
   } catch (e) {
     console.error(e);

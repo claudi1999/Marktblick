@@ -1,0 +1,34 @@
+jahr,umsatzart,umsatz,bruttogewinn,bruttomarge_prozent,quelle
+2016,Product,670.8,495.4,73.9,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52); ASC 605
+2016,Subscription and support,707.7,513.1,72.5,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52); ASC 605
+2016,Gesamt,1378.5,1008.5,,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52)
+2017,Product,709.1,507.7,71.6,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52); ASC 605
+2017,Subscription and support,1052.5,777.3,73.9,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52); ASC 605
+2017,Gesamt,1761.6,1285,,PANW 2018 Annual Report & Proxy S. 132 (gedr. 52)
+2018,Product,879.8,607.4,69,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55); ASC 606 angepasst
+2018,Subscription and support,1393.8,1021.1,73.3,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55); ASC 606 angepasst
+2018,Gesamt,2273.6,1628.5,,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55)
+2019,Product,1096.2,780.3,71.2,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55)
+2019,Subscription and support,1803.4,1310.9,72.7,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55)
+2019,Gesamt,2899.6,2091.2,,PANW 2020 Annual Report & Proxy S. 146 (gedr. 55)
+2020,Product,1064.2,769.8,72.3,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2020,Subscription and support,2344.2,1639.1,69.9,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2020,Gesamt,3408.4,2408.9,,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2021,Product,1120.3,811.8,72.5,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2021,Subscription and support,3135.8,2169.4,69.2,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2021,Gesamt,4256.1,2981.2,,Palo Alto Networks 2022 Proxy and Annual Report_Combo_FINAL S. 186 (gedr. 52)
+2022,Product,1363.1,907.6,66.6,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2022,Subscription and support,4138.4,2875.2,69.5,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2022,Gesamt,5501.5,3782.8,,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2023,Product,1578.4,1160.1,73.5,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2023,Subscription and support,5314.3,3822.9,71.9,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2023,Gesamt,6892.7,4983,,PANW -- 2024 Annual Report and Proxy.pdf S. 219 (gedr. 50)
+2024,Product,1603,1255,78.3,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2024,Subscription and support,6424,4713,73.4,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2024,Gesamt,8027,5968,,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2025,Product,1802,1389,77.1,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2025,Subscription and support,7419,5381,72.5,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2025,Gesamt,9221,6770,,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)
+2026,Product,2280,1712,75.1,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51); inkl. CyberArk ab 11.02.2026 und Chronosphere
+2026,Subscription and support,9200,6365,69.2,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51); inkl. CyberArk ab 11.02.2026 und Chronosphere
+2026,Gesamt,11480,8077,,PANW_PXY_2026 Combo_WO55_WR (Final) (1) S. 229 (gedr. 51)

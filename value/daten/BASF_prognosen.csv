@@ -1,0 +1,82 @@
+prognose_jahr,quelle_typ,fuer_jahr,kennzahl,prognose_text,von,bis,besser,ist,ergebnis_manuell,aenderung,quelle,ist_quelle
+2017,jahresbericht,2017,Umsatz,deutlicher Anstieg (ab 6 %); Ist lt. BASF: deutlicher Anstieg,,,hoch,64475,erreicht,,BASF_Bericht_2017 S.65 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2016),"BASF_Bericht_2017 S.65, S.133 (64.475)"
+2017,jahresbericht,2017,EBIT vor Sondereinflüssen,leichter Anstieg (1-10 %); Ist lt. BASF: deutlicher Anstieg (Isocyanat-Margen),,,hoch,8328,uebertroffen,,BASF_Bericht_2017 S.65 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2016),"BASF_Bericht_2017 S.65, S.133 (8.328)"
+2017,jahresbericht,2017,EBIT,leichter Anstieg; Ist lt. BASF: deutlicher Anstieg,,,hoch,8522,uebertroffen,,BASF_Bericht_2017 S.65 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2016),"BASF_Bericht_2017 S.65, S.178 (8.522 wie berichtet)"
+2017,jahresbericht,2017,EBIT nach Kapitalkosten,deutlicher Rückgang; Ist lt. BASF: deutliche Zunahme,,,hoch,2727,uebertroffen,,BASF_Bericht_2017 S.65 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2016),"BASF_Bericht_2017 S.63 (2.727 nach 1.136), S.65"
+2017,jahresbericht,2017,Sachinvestitionen,"rund 3,9 Mrd. € (Unterschreitung = weniger investiert als geplant)",3900,3900,tief,3700,,,BASF_Bericht_2017 S.65 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2016),"BASF_Bericht_2017 S.65 (3,7 Mrd. €)"
+2017,Q3,2017,EBIT vor Sondereinflüssen,Okt. 2017: deutlicher Anstieg (zuvor leichter Anstieg),,,hoch,8328,erreicht,angehoben,BASF_Bericht_2017 S.65 Fn. 2 (Q3-Mitteilung 2017 liegt nicht vor),BASF_Bericht_2017 S.65
+2017,Q3,2017,EBIT,Okt. 2017: deutlicher Anstieg (zuvor leichter Anstieg),,,hoch,8522,erreicht,angehoben,BASF_Bericht_2017 S.65 Fn. 3,BASF_Bericht_2017 S.65
+2017,Q3,2017,EBIT nach Kapitalkosten,Okt. 2017: deutlicher Anstieg (zuvor deutlicher Rückgang),,,hoch,2727,erreicht,angehoben,BASF_Bericht_2017 S.65 Fn. 3,"BASF_Bericht_2017 S.63, S.65"
+2018,jahresbericht,2018,Umsatz,"leichter Anstieg (1-5 %; Prognose noch inkl. Öl und Gas). Ist +2,4 % ggü. 61.223 (2017 ohne Öl und Gas) - kein offizieller Prognose-Ist-Vergleich vorliegend (BASF-Bericht 2018 fehlt); Näherung",,,hoch,62675,erreicht,,BASF_Bericht_2017 S.132-133,BASF_Bericht_2019 S.194 (2018 wie berichtet 62.675); BASF_Bericht_2023 S.317 (2017 angepasst 61.223)
+2018,jahresbericht,2018,EBIT vor Sondereinflüssen,"leichter Anstieg (1-10 %). Ist -17,8 % ggü. 7.645 (2017 ohne Öl und Gas; 2018 ohne Bauchemie); Näherung",,,hoch,6281,verfehlt,,BASF_Bericht_2017 S.132-133,BASF_Bericht_2019 S.2 (6.281 angepasst); BASF_Bericht_2023 S.317 (2017: 7.645)
+2018,jahresbericht,2018,EBIT,"leichter Rückgang. Ist -20,5 % ggü. 7.587 (2017 ohne Öl und Gas) = deutlicher statt leichter Rückgang; Näherung",,,hoch,6033,verfehlt,,BASF_Bericht_2017 S.132,BASF_Bericht_2019 S.194 (6.033 wie berichtet); BASF_Bericht_2023 S.317 (2017: 7.587)
+2018,jahresbericht,2018,Sachinvestitionen,"rund 4,0 Mrd. € (inkl. Öl und Gas). Ist nur ohne Öl und Gas verfügbar (3.498) - nicht vergleichbar, nicht bewertet",4000,4000,tief,,,,BASF_Bericht_2017 S.134,BASF_Bericht_2019 S.42 (2018: 3.498 ohne Öl und Gas)
+2019,jahresbericht,2019,Umsatz,leichter Anstieg; Ist lt. BASF: leichter Rückgang,,,hoch,59316,verfehlt,,BASF_Bericht_2019 S.58-59 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2018),"BASF_Bericht_2019 S.58, S.137 (59.316)"
+2019,jahresbericht,2019,EBIT vor Sondereinflüssen,"leichter Anstieg; Ist lt. BASF: deutlicher Rückgang (-27,8 %)",,,hoch,4536,verfehlt,,BASF_Bericht_2019 S.58-59 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2018),"BASF_Bericht_2019 S.2, S.58 (4.536)"
+2019,jahresbericht,2019,ROCE,"leichter Rückgang, leicht über Kapitalkostensatz 10 %; Ist: deutlicher Rückgang, unter Kapitalkostensatz",,,hoch,7.7,verfehlt,,BASF_Bericht_2019 S.58-59 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2018),"BASF_Bericht_2019 S.2, S.58 (7,7 %)"
+2019,jahresbericht,2019,Sachinvestitionen,"rund 3,8 Mrd. €",3800,3800,tief,3349,,,BASF_Bericht_2019 S.58-59 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2018),"BASF_Bericht_2019 S.42 (3.349), S.59"
+2019,Q2,2019,Umsatz,Juli 2019: leichter Rückgang (zuvor leichter Anstieg),,,hoch,59316,erreicht,gesenkt,BASF_Bericht_2019 S.58 Fn. c (Halbjahresbericht 2019 liegt nicht vor),BASF_Bericht_2019 S.58
+2019,Q2,2019,EBIT vor Sondereinflüssen,Juli 2019: deutlicher Rückgang (zuvor leichter Anstieg),,,hoch,4536,erreicht,gesenkt,BASF_Bericht_2019 S.58 Fn. c,BASF_Bericht_2019 S.58
+2019,Q2,2019,ROCE,Juli 2019: deutlicher Rückgang (zuvor leichter Rückgang),,,hoch,7.7,erreicht,gesenkt,BASF_Bericht_2019 S.58 Fn. c,BASF_Bericht_2019 S.58
+2020,jahresbericht,2020,Umsatz,60-63 Mrd. €,60000,63000,hoch,59149,,,BASF_Bericht_2019 S.136-137,BASF_Bericht_2021 S.59 (59.149)
+2020,jahresbericht,2020,EBIT vor Sondereinflüssen,"4,2-4,8 Mrd. €",4200,4800,hoch,3560,,,BASF_Bericht_2019 S.136-137,BASF_Bericht_2021 S.58 (3.560)
+2020,jahresbericht,2020,ROCE,"6,7-7,7 % (unter Kapitalkostensatz 9 %)",6.7,7.7,hoch,1.7,,,BASF_Bericht_2019 S.136-137,"BASF_Bericht_2021 S.57 (1,7 %)"
+2020,jahresbericht,2020,Sachinvestitionen,"rund 3,4 Mrd. €",3400,3400,tief,2878,,,BASF_Bericht_2019 S.138,BASF_Bericht_2021 S.38 (2020: 2.878)
+2020,Q1,2020,"Gesamtprognose (Umsatz, EBIT vor SE, ROCE)","30.04.2020: Prognose vom 28.02.2020 zurückgezogen (Corona), kein neuer Ausblick",,,hoch,,,gesenkt,https://www.basf.com/global/de/media/news-releases/2020/04/p-20-191,
+2021,jahresbericht,2021,Umsatz,61-64 Mrd. €,61000,64000,hoch,78598,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),BASF_Bericht_2021 S.59 (78.598)
+2021,jahresbericht,2021,EBIT vor Sondereinflüssen,"4,1-5,0 Mrd. €",4100,5000,hoch,7768,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),BASF_Bericht_2021 S.58 (7.768)
+2021,jahresbericht,2021,ROCE,"8,0-9,2 %",8.0,9.2,hoch,13.5,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),"BASF_Bericht_2021 S.57, S.67 (13,5 %)"
+2021,jahresbericht,2021,Umsatz mit Accelerator-Produkten,18-19 Mrd. €,18000,19000,hoch,24100,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),"BASF_Bericht_2021 S.67 (24,1 Mrd. €)"
+2021,jahresbericht,2021,CO2-Emissionen (Mio. t),"20,5-21,5 Mio. t",20.5,21.5,tief,20.2,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),"BASF_Bericht_2021 S.67 (20,2 Mio. t)"
+2021,jahresbericht,2021,Sachinvestitionen,"3,6 Mrd. €",3600,3600,tief,3363,,,BASF_Bericht_2021 S.67-68 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2020),"BASF_Bericht_2021 S.38 (3.363), S.68"
+2021,Q3,2021,Umsatz,Okt. 2021: 76-78 Mrd. € (zuvor bereits im April und Juli angepasst),76000,78000,hoch,78598,,angehoben,BASF_Bericht_2021 S.67 Fn. a (Q3-Mitteilung 2021 liegt nicht vor),BASF_Bericht_2021 S.59
+2021,Q3,2021,EBIT vor Sondereinflüssen,"Okt. 2021: 7,5-8,0 Mrd. €",7500,8000,hoch,7768,,angehoben,BASF_Bericht_2021 S.67 Fn. a,BASF_Bericht_2021 S.58
+2021,Q3,2021,ROCE,"Okt. 2021: 13,2-14,1 %",13.2,14.1,hoch,13.5,,angehoben,BASF_Bericht_2021 S.67 Fn. a,BASF_Bericht_2021 S.57
+2021,Q3,2021,Umsatz mit Accelerator-Produkten,"Okt. 2021: 21,5-22,5 Mrd. €",21500,22500,hoch,24100,,angehoben,BASF_Bericht_2021 S.67,BASF_Bericht_2021 S.67
+2022,jahresbericht,2022,Umsatz,74-77 Mrd. € (Prognose-Ist-Vergleich 2022 nicht vorliegend; Ist aus Folgebericht),74000,77000,hoch,87327,,,BASF_Bericht_2021 S.148-149,BASF_Bericht_2023 S.63 (87.327)
+2022,jahresbericht,2022,EBIT vor Sondereinflüssen,"6,6-7,2 Mrd. €",6600,7200,hoch,6878,,,BASF_Bericht_2021 S.148-149,BASF_Bericht_2023 S.63 (6.878)
+2022,jahresbericht,2022,ROCE,"11,4-12,6 %",11.4,12.6,hoch,10.0,,,BASF_Bericht_2021 S.148-149,"BASF_Bericht_2023 S.62 (10,0 %)"
+2022,jahresbericht,2022,CO2-Emissionen (Mio. t),"19,6-20,6 Mio. t",19.6,20.6,tief,18.4,,,BASF_Bericht_2021 S.148,"BASF_Bericht_2023 S.103 (2022: 18,4; ggf. angepasst)"
+2022,jahresbericht,2022,Sachinvestitionen,"rund 4,6 Mrd. €",4600,4600,tief,4148,,,BASF_Bericht_2021 S.148,BASF_Bericht_2023 S.42 (2022: 4.148)
+2023,jahresbericht,2023,Umsatz,84-87 Mrd. €,84000,87000,hoch,68902,,,BASF_Bericht_2023 S.72-73 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2022),"BASF_Bericht_2023 S.63, S.72"
+2023,jahresbericht,2023,EBIT vor Sondereinflüssen,"4,8-5,4 Mrd. €",4800,5400,hoch,3806,,,BASF_Bericht_2023 S.72-73 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2022),"BASF_Bericht_2023 S.63, S.72 (3.806)"
+2023,jahresbericht,2023,ROCE,"7,2-8,0 %",7.2,8.0,hoch,4.5,,,BASF_Bericht_2023 S.72-73 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2022),"BASF_Bericht_2023 S.72 (4,5 %)"
+2023,jahresbericht,2023,CO2-Emissionen (Mio. t),"18,1-19,1 Mio. t",18.1,19.1,tief,16.9,,,BASF_Bericht_2023 S.72-73 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2022),"BASF_Bericht_2023 S.72 (16,9; v. a. geringere Produktion)"
+2023,jahresbericht,2023,Sachinvestitionen,"rund 6,3 Mrd. €",6300,6300,tief,5198,,,BASF_Bericht_2023 S.72-73 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2022),"BASF_Bericht_2023 S.42 (5.198), S.73"
+2023,Q2,2023,Umsatz,Juli 2023: 73-76 Mrd. €,73000,76000,hoch,68902,,gesenkt,BASF_Bericht_2023 S.72 Fn. a (Halbjahresbericht 2023 liegt nicht vor),BASF_Bericht_2023 S.72
+2023,Q2,2023,EBIT vor Sondereinflüssen,"Juli 2023: 4,0-4,4 Mrd. €",4000,4400,hoch,3806,,gesenkt,BASF_Bericht_2023 S.72 Fn. a,BASF_Bericht_2023 S.72
+2023,Q2,2023,ROCE,"Juli 2023: 6,5-7,1 %",6.5,7.1,hoch,4.5,,gesenkt,BASF_Bericht_2023 S.72 Fn. a,BASF_Bericht_2023 S.72
+2023,Q2,2023,CO2-Emissionen (Mio. t),"Juli 2023: 17,0-17,6 Mio. t (Senkung = günstiger; Folge geringerer Produktion)",17.0,17.6,tief,16.9,,gesenkt,BASF_Bericht_2023 S.72,BASF_Bericht_2023 S.72
+2024,jahresbericht,2024,EBITDA vor Sondereinflüssen,"8,0-8,6 Mrd. € (inkl. Coatings); Ist = ursprünglich berichteter Wert inkl. Coatings (gerundet 7,9 Mrd. €)",8000,8600,hoch,7900,,,BASF_Bericht_2023 S.170-171,"BASF_Bericht_2025 S.33 Fn. 7 (vormals 7,9 Mrd. €; ohne Coatings 7.240, S.51)"
+2024,jahresbericht,2024,Free Cashflow,"0,1-0,6 Mrd. €",100,600,hoch,748,,,BASF_Bericht_2023 S.170-171,BASF_Bericht_2025 S.61 (748)
+2024,jahresbericht,2024,Cashflow aus betrieblicher Tätigkeit,"6,6-7,1 Mrd. €",6600,7100,hoch,6946,,,BASF_Bericht_2023 S.170-171,BASF_Bericht_2025 S.61 (6.946)
+2024,jahresbericht,2024,CO2-Emissionen (Mio. t),"16,7-17,7 Mio. t",16.7,17.7,tief,17.0,,,BASF_Bericht_2023 S.171,"BASF_Bericht_2025 S.33, S.190 (17,0)"
+2024,jahresbericht,2024,Sachinvestitionen,"rund 6,2 Mrd. €",6200,6200,tief,5996,,,BASF_Bericht_2023 S.170,BASF_Bericht_2025 S.37 (5.996)
+2024,Q2,2024,EBITDA vor Sondereinflüssen,"unverändert 8,0-8,6 Mrd. €",8000,8600,hoch,7900,,bestaetigt,BASF_Halbjahresfinanzbericht_2024 S.11,BASF_Bericht_2025 S.33 Fn. 7
+2024,Q2,2024,Free Cashflow,"unverändert 0,1-0,6 Mrd. €",100,600,hoch,748,,bestaetigt,BASF_Halbjahresfinanzbericht_2024 S.11,BASF_Bericht_2025 S.61
+2024,Q2,2024,CO2-Emissionen (Mio. t),"unverändert 16,7-17,7 Mio. t",16.7,17.7,tief,17.0,,bestaetigt,BASF_Halbjahresfinanzbericht_2024 S.11,BASF_Bericht_2025 S.33
+2024,Q3,2024,EBITDA vor Sondereinflüssen,"unverändert 8,0-8,6 Mrd. €",8000,8600,hoch,7900,,bestaetigt,BASF_Quartalsmitteilung_03-2024 S.12,BASF_Bericht_2025 S.33 Fn. 7
+2024,Q3,2024,Free Cashflow,"unverändert 0,1-0,6 Mrd. €",100,600,hoch,748,,bestaetigt,BASF_Quartalsmitteilung_03-2024 S.12,BASF_Bericht_2025 S.61
+2024,Q3,2024,CO2-Emissionen (Mio. t),"unverändert 16,7-17,7 Mio. t",16.7,17.7,tief,17.0,,bestaetigt,BASF_Quartalsmitteilung_03-2024 S.12,BASF_Bericht_2025 S.33
+2025,jahresbericht,2025,EBITDA vor Sondereinflüssen,"8,0-8,4 Mrd. € (inkl. Coatings); Ist inkl. Coatings 7.098 (ohne Coatings 6.554)",8000,8400,hoch,7098,,,BASF_Bericht_2025 S.62 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2024),"BASF_Bericht_2025 S.29 (7.098 inkl. Coatings), S.51 (6.554)"
+2025,jahresbericht,2025,Free Cashflow,"0,4-0,8 Mrd. €",400,800,hoch,1342,,,BASF_Bericht_2025 S.62 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2024),BASF_Bericht_2025 S.61 (1.342)
+2025,jahresbericht,2025,Cashflow aus betrieblicher Tätigkeit,"5,6-6,0 Mrd. €",5600,6000,hoch,5610,,,BASF_Bericht_2025 S.62 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2024),BASF_Bericht_2025 S.61 (5.610)
+2025,jahresbericht,2025,CO2-Emissionen (Mio. t),"16,7-17,7 Mio. t",16.7,17.7,tief,16.1,,,BASF_Bericht_2025 S.62 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2024),"BASF_Bericht_2025 S.62 (16,1)"
+2025,jahresbericht,2025,Sachinvestitionen,"rund 5,0 Mrd. €",5000,5000,tief,4027,,,BASF_Bericht_2025 S.62 (Prognose-Ist-Vergleich; Prognose aus BASF-Bericht 2024),"BASF_Bericht_2025 S.37 (4.027), S.62"
+2025,Q2,2025,EBITDA vor Sondereinflüssen,"Juli 2025: 7,3-7,7 Mrd. € (zuvor 8,0-8,4; inkl. Coatings)",7300,7700,hoch,7098,,gesenkt,BASF_Halbjahresfinanzbericht_2025 S.13,BASF_Bericht_2025 S.29
+2025,Q2,2025,Free Cashflow,"unverändert 0,4-0,8 Mrd. €",400,800,hoch,1342,,bestaetigt,BASF_Halbjahresfinanzbericht_2025 S.13,BASF_Bericht_2025 S.61
+2025,Q2,2025,CO2-Emissionen (Mio. t),"unverändert 16,7-17,7 Mio. t",16.7,17.7,tief,16.1,,bestaetigt,BASF_Halbjahresfinanzbericht_2025 S.13,BASF_Bericht_2025 S.62
+2025,Q3,2025,EBITDA vor Sondereinflüssen,"Okt. 2025: 6,7-7,1 Mrd. € - nur technisch angepasst (Coatings nicht fortgeführt), operativ unverändert",6700,7100,hoch,6554,,bestaetigt,BASF_Quartalsmitteilung_03-2025 S.15,"BASF_Bericht_2025 S.51, S.62"
+2025,Q3,2025,Free Cashflow,"unverändert 0,4-0,8 Mrd. €",400,800,hoch,1342,,bestaetigt,BASF_Quartalsmitteilung_03-2025 S.15,BASF_Bericht_2025 S.61
+2025,Q3,2025,CO2-Emissionen (Mio. t),"unverändert 16,7-17,7 Mio. t",16.7,17.7,tief,16.1,,bestaetigt,BASF_Quartalsmitteilung_03-2025 S.15,BASF_Bericht_2025 S.62
+2026,jahresbericht,2026,EBITDA vor Sondereinflüssen,"6,2-7,0 Mrd. € (ohne Coatings)",6200,7000,hoch,,,,BASF_Bericht_2025 S.85,
+2026,jahresbericht,2026,Free Cashflow,"1,5-2,3 Mrd. €",1500,2300,hoch,,,,BASF_Bericht_2025 S.85,
+2026,jahresbericht,2026,Cashflow aus betrieblicher Tätigkeit,"4,9-5,7 Mrd. €",4900,5700,hoch,,,,BASF_Bericht_2025 S.85,
+2026,jahresbericht,2026,CO2-Emissionen (Mio. t),"17,2-18,2 Mio. t (Anstieg durch Zhanjiang)",17.2,18.2,tief,,,,BASF_Bericht_2025 S.86,
+2026,jahresbericht,2026,Sachinvestitionen,"rund 3,3 Mrd. € (unter Abschreibungsniveau)",3300,3300,tief,,,,BASF_Bericht_2025 S.88,
+2026,Q2,2026,EBITDA vor Sondereinflüssen,"6,9-7,7 Mrd. € (zuvor 6,2-7,0; besser als erwartete Geschäftsentwicklung)",6900,7700,hoch,,,angehoben,BASF_Halbjahresfinanzbericht_2026 S.15,
+2026,Q2,2026,Free Cashflow,"unverändert 1,5-2,3 Mrd. €",1500,2300,hoch,,,bestaetigt,BASF_Halbjahresfinanzbericht_2026 S.15,
+2026,Q2,2026,CO2-Emissionen (Mio. t),"unverändert 17,2-18,2 Mio. t",17.2,18.2,tief,,,bestaetigt,BASF_Halbjahresfinanzbericht_2026 S.15,
+2026,Q3,2026,EBITDA vor Sondereinflüssen,"7,4-7,8 Mrd. € (zuvor 6,9-7,7; präzisiert)",7400,7800,hoch,,,angehoben,BASF_Quartalsmitteilung_03-2026 (2) S.12,
+2026,Q3,2026,Free Cashflow,"unverändert 1,5-2,3 Mrd. €",1500,2300,hoch,,,bestaetigt,BASF_Quartalsmitteilung_03-2026 (2) S.12,
+2026,Q3,2026,CO2-Emissionen (Mio. t),"unverändert 17,2-18,2 Mio. t",17.2,18.2,tief,,,bestaetigt,BASF_Quartalsmitteilung_03-2026 (2) S.12,

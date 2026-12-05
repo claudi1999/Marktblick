@@ -1,0 +1,19 @@
+## Schwache Segmente
+- Consumer Brands (ab 2023, 2022 angepasst): 2022 EBIT nur 458 Mio. EUR (Marge 4,2 %), bereinigt 910 (8,3 %); 2023 EBIT 753, bereinigt 1.115 (2023-annual-report S. 220 PDF). Der Abstand zum bereinigten EBIT kommt von Restrukturierung (CB 2023: 154, 2022: 335 Mio. EUR; S. 344 PDF) und Wertminderungen (CB 2022: 257, 2023: 198; S. 221 PDF). Laut Management belasteten 2023 hohe Materialpreise, Kosten der Zusammenlegung und der Wegfall des Russlandgeschaefts (verkauft April 2023, Einmalaufwand 210 Mio. EUR auf Konzernebene) (S. 116, S. 139 PDF).
+- Consumer Brands 2025: Umsatz -7,5 % auf 9.677 Mio. EUR bei nur +0,3 % organisch; laut Segmenttabelle Waehrungseffekte und Verkaeufe, u. a. Handelsmarkengeschaeft Nordamerika zum 01.04.2025 (2025-annual-report S. 350, S. 102 PDF). Laundry & Home Care -0,9 % organisch, schwaecher in Europa, Nordamerika, Asien (S. 101-102 PDF). Bereinigtes EBIT 1.400 nach 1.419, Marge aber 14,5 % nach 13,6 % (S. 102 PDF).
+- Beauty Care (bis 2022): EBIT fiel von 589 (2018) ueber 418 (2019) und 246 (2020) auf 77 Mio. EUR (2021) (2019-annual-report S. 144; 2021-annual-report S. 184 PDF). 2019: geringere Mengen, sinkende Bruttomarge, hoher Promotionsdruck, hoehere Materialpreise, mehr Markeninvestitionen (2019-annual-report S. 94 PDF). 2021: nicht zahlungswirksame Wertminderung von 201 Mio. EUR auf eine zugekaufte Technologie; bereinigt sank das Ergebnis wegen deutlich hoeherer Materialpreise und mehr Werbung (2021-annual-report S. 93, S. 106 PDF).
+- Laundry & Home Care 2020/2021: EBIT 2020 688 (bereinigt 1.004) wegen Wertminderungen von 251 Mio. EUR (2021-annual-report S. 184-185 PDF); 2021 bereinigt -10 % auf 904 Mio. EUR wegen deutlich hoeherer Rohstoff- und Logistikpreise (S. 110 PDF).
+- Corporate: jedes Jahr negativ, EBIT -112 bis -185 Mio. EUR (Konzernverwaltung, nicht zuordenbare Aufwendungen; 2023-annual-report S. 345 PDF).
+
+## Starke Segmente
+- Adhesive Technologies ist der Ergebnistraeger: in allen Jahren das hoechste EBIT (1.248 bis 1.715 Mio. EUR), 2025 bereinigt 1.779 Mio. EUR, Marge 16,7 % (2025-annual-report S. 350 PDF). 2025 trotz schwacher Nachfrage bei Packaging und Auto stabil, Bruttomarge auf hohem Niveau, Wachstum v. a. Asien/China (S. 96 PDF).
+- 2021 erholte sich Adhesive Technologies deutlich (bereinigt 1.561 nach 1.320, +18 %) durch die Erholung der Nachfrage im Industriegeschaeft (2021-annual-report S. 94, S. 184 PDF). 2023 Marge 14,7 % durch Preiserhoehungen und Effizienz (2023-annual-report S. 130 PDF).
+- 2016-2018 lag Laundry & Home Care mit bereinigten Margen von 17-18 % gleichauf; 2017 stieg der Umsatz um 14,8 %, v. a. durch die 2016 gekaufte Sun Products (2017-annual-report S. 72, S. 117 PDF).
+
+## Hinweise
+- Neuzuschnitt 2023: Beauty Care und Laundry & Home Care wurden zu Consumer Brands zusammengelegt, 2022 wurde angepasst (2023-annual-report S. 343 PDF). 2016-2021 gibt es nur den alten Zuschnitt, deshalb ist eine Summe BC+LHC nicht 1:1 mit Consumer Brands vergleichbar.
+- 2016-2019 berichtete Henkel Adhesive Technologies in zwei Geschaeftsfeldern; die CSV enthaelt die Summe (2017-annual-report S. 117; 2019-annual-report S. 144 PDF).
+- Steuerungsgroesse ist das bereinigte EBIT (ohne einmalige Aufwendungen/Ertraege und Restrukturierung) (2025-annual-report S. 445 PDF). Restrukturierung 2025: AT 50, CB 55 Mio. EUR (S. 446 PDF).
+- Seitenangaben = PDF-Seiten; gedruckt = PDF minus 4 (2017), minus 1 (2019, 2021), minus 2 (2023, 2025).
+- Kontrolle: Es gibt noch keine daten/HENKEL.csv. Die Summe der Segmente inkl. Corporate stimmt mit der Spalte Henkel-Konzern der Segmenttabellen ueberein (Abweichung max. 2 Mio. EUR, Rundung).
+- 2026 (nicht testiert, nicht in der CSV): H1 bereinigte Marge AT 17,7 %, CB 15,3 %; EBIT Konzern -7,6 % (2026-henkel-halbjahresfinanzbericht S. 3). 9M-Umsatz AT 8.561 (+5,4 %), CB 7.376 (+0,9 %); laut Management steigende Rohstoffkosten v. a. bei AT (henkel-quartalsmitteilung-q3-2026 S. 2).

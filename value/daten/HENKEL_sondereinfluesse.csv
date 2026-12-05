@@ -1,0 +1,65 @@
+jahr,beschreibung,kategorie,wirkung_vor_steuern,wirkung_nach_steuern,bereinigen,sicherheit,begruendung,quelle
+2016,Restrukturierungsaufwand,restrukturierung,-277,,nein,hoch,"Restrukturierung in jedem Jahr 2016-2025 (112-405 p. a.) - wiederkehrend, Teil des normalen Geschaefts",2017-annual-report S. 171
+2016,Integrationskosten The Sun Products Corporation,sonstiges,-42,,nein,hoch,"Integrations-/Fusionskosten 2016, 2017, 2023, 2025 - wiederkehrend (laufende Akquisitionsstrategie)",2017-annual-report S. 171
+2016,Optimierung IT-Systemarchitektur,sonstiges,-26,,nein,hoch,IT-Optimierung in jedem Jahr 2016-2021 - wiederkehrend,2017-annual-report S. 171
+2016,Akquisitionsnebenkosten,sonstiges,-20,,nein,hoch,Akquisitions-/Veraeusserungsnebenkosten fast jedes Jahr - wiederkehrend,2017-annual-report S. 171
+2016,Einmalige Aufwendungen ohne Aufgliederung (Restgroesse 121 - 42 - 26 - 20),sonstiges,-33,,nein,niedrig,Nicht erlaeutert; Restgroessen werden nicht bereinigt,2017-annual-report S. 171
+2016,Einmalige Ertraege (erfolgsabhaengige Kaufpreisbestandteile),bewertung,1,,nein,mittel,Kaufpreisanpassungen 2016 und 2017 - geringfuegig und wiederkehrend,2017-annual-report S. 171
+2017,Restrukturierungsaufwand,restrukturierung,-245,,nein,hoch,Jedes Jahr 2016-2025 - wiederkehrend,2017-annual-report S. 171
+2017,Integrationskosten The Sun Products Corporation,sonstiges,-131,,nein,hoch,Integrations-/Fusionskosten in mehreren Jahren - wiederkehrend,2017-annual-report S. 171
+2017,Optimierung IT-Systemarchitektur,sonstiges,-23,,nein,hoch,IT-Optimierung jedes Jahr 2016-2021 - wiederkehrend,2017-annual-report S. 171
+2017,Akquisitionsnebenkosten,sonstiges,-11,,nein,hoch,Wiederkehrend,2017-annual-report S. 171
+2017,Aufgabe von Produktlinien General Industry,restrukturierung,-17,,nein,mittel,Portfolio-Bereinigungen (Produktlinien/Marken) mehrfach - wie Restrukturierung behandelt,2017-annual-report S. 171
+2017,Verkauf Bauprodukte-Geschaeft Westeuropa (Professional),veraeusserung,19,,ja,hoch,"Veraeusserungsergebnis - Erloes im Investitions-CF, nicht Teil der laufenden Ertragskraft (Vorgehen wie BASF)",2017-annual-report S. 171
+2017,Einmalige Ertraege (Kaufpreisbestandteile 1 und Aufloesung Rueckstellung Rechtsstreit 1),sonstiges,2,,nein,mittel,Geringfuegig und wiederkehrend,2017-annual-report S. 171
+2017,Einmaleffekt US-Steuerreform (Neubewertung latenter Steuern),sonstiges,,270,ja,hoch,"Einmaliger Steuereffekt (Ergebniseffekt 270, in Henkels bereinigtem Ergebnis eliminiert); Steuerposten, daher Wirkung direkt nach Steuern",2017-annual-report S. 171
+2018,Restrukturierungsaufwand,restrukturierung,-262,,nein,hoch,Jedes Jahr - wiederkehrend,2019-annual-report S. 229 und S. 87
+2018,Optimierung IT-Systemarchitektur,sonstiges,-21,,nein,hoch,Wiederkehrend 2016-2021,2019-annual-report S. 229
+2018,Rueckstellungen fuer Rechtsstreitigkeiten,rechtsfall,-11,,nein,hoch,"Rechtsstreit-Aufwand 2018, 2019, 2021, 2025 - wiederkehrend",2019-annual-report S. 229
+2018,Akquisitionsnebenkosten,sonstiges,-4,,nein,hoch,Wiederkehrend,2019-annual-report S. 229
+2018,Einmalige Aufwendungen ohne Aufgliederung (Restgroesse 129 - 21 - 11 - 4),sonstiges,-93,,nein,niedrig,"Im Bericht 2019 nicht erlaeutert (Bericht 2018 liegt nicht vor); Restgroessen werden nicht bereinigt",2019-annual-report S. 229
+2018,Einmalige Ertraege (nicht erlaeutert),sonstiges,11,,nein,niedrig,Art nicht genannt (Veraeusserungserloese 2018 laut S. 229: 0),2019-annual-report S. 229
+2019,Restrukturierungsaufwand,restrukturierung,-294,,nein,hoch,Jedes Jahr - wiederkehrend,2019-annual-report S. 229
+2019,Wertminderung Veraeusserungsgruppe (Aktivitaet Adhesive Technologies),wertminderung,-19,,ja,hoch,"Wertminderung: D&A ist ohne Impairments erfasst und Capex wird separat abgezogen - sonst Doppelbelastung (bewusste Ausnahme von der 3-Jahres-Regel, wie BASF)",2019-annual-report S. 229
+2019,Optimierung IT-Systemarchitektur,sonstiges,-11,,nein,hoch,Wiederkehrend,2019-annual-report S. 229
+2019,Rueckstellungen Rechtsstreitigkeiten,rechtsfall,-2,,nein,hoch,Wiederkehrend,2019-annual-report S. 229
+2019,Akquisitionsnebenkosten,sonstiges,-2,,nein,hoch,Wiederkehrend,2019-annual-report S. 229
+2019,Ertrag aus Verkauf von Geschaeftsaktivitaeten,veraeusserung,7,,ja,hoch,Veraeusserungsergebnis - Erloes im Investitions-CF,2019-annual-report S. 229
+2020,Restrukturierungsaufwand,restrukturierung,-237,,nein,hoch,Jedes Jahr - wiederkehrend,2021-annual-report S. 280 und S. 93
+2020,Optimierung IT-Systemarchitektur,sonstiges,-11,,nein,hoch,Wiederkehrend,2021-annual-report S. 280
+2020,Akquisitionsnebenkosten,sonstiges,-2,,nein,hoch,Wiederkehrend,2021-annual-report S. 280
+2020,Einmalige Aufwendungen ohne Aufgliederung (Restgroesse 328 - 11 - 2),sonstiges,-315,,nein,niedrig,"Im Bericht 2021 nicht aufgegliedert. Enthaelt vermutlich einen grossen Teil der Wertminderungen 2020 (378, die laut S. 290 vollstaendig in den Bereinigungen stecken) - Aufteilung auf einmalige Aufwendungen/Restrukturierung nicht belegt, daher nicht bereinigt",2021-annual-report S. 280 und S. 290
+2020,Einmalige Ertraege (nicht erlaeutert),sonstiges,5,,nein,niedrig,Art nicht genannt,2021-annual-report S. 280
+2021,Restrukturierungsaufwand,restrukturierung,-227,,nein,hoch,Jedes Jahr - wiederkehrend,2021-annual-report S. 280-281
+2021,Wertminderung erworbene Technologie Beauty Care (ungewisse kuenftige Nutzung),wertminderung,-201,,ja,hoch,"Zahlungsunwirksame Wertminderung (S. 93); D&A ohne Impairments, Capex separat abgezogen - sonst Doppelbelastung",2021-annual-report S. 280 und S. 207
+2021,Wertminderung Veraeusserungsgruppen und Veraeusserungsverluste,veraeusserung,-33,,ja,mittel,"Portfolio-Massnahmen; Veraeusserungsergebnisse und Impairments werden bereinigt (Mischposten, keine weitere Aufteilung)",2021-annual-report S. 280
+2021,Rueckstellungen Rechtsstreitigkeiten,rechtsfall,-15,,nein,hoch,Wiederkehrend,2021-annual-report S. 280
+2021,Optimierung IT-Systemarchitektur,sonstiges,-9,,nein,hoch,Wiederkehrend,2021-annual-report S. 280
+2021,Akquisitionsnebenkosten,sonstiges,-2,,nein,hoch,Wiederkehrend,2021-annual-report S. 280
+2021,Verkauf Closure-Sealants-Geschaeft (Adhesive Technologies),veraeusserung,13,,ja,hoch,Veraeusserungsergebnis - Erloes im Investitions-CF,2021-annual-report S. 280
+2022,Restrukturierungsaufwand (v. a. Zusammenlegung zu Consumer Brands),restrukturierung,-405,,nein,hoch,Jedes Jahr - wiederkehrend,2023-annual-report S. 334-335
+2022,Akquisitions- und Veraeusserungsnebenkosten,sonstiges,-15,,nein,hoch,Wiederkehrend,2023-annual-report S. 334
+2022,Einmalige Aufwendungen ohne Aufgliederung (Restgroesse 137 - 15),sonstiges,-122,,nein,niedrig,"Nicht aufgegliedert. Moegliche Bestandteile (Goodwill-Wertminderung 88 lt. S. 325/251; Russland: Wertminderung 82 und volle Wertaufholung 184 lt. S. 254/264) sind nicht eindeutig zugeordnet - daher nicht bereinigt",2023-annual-report S. 334
+2022,Einmalige Ertraege (nicht erlaeutert),sonstiges,32,,nein,niedrig,Art fuer 2022 nicht genannt,2023-annual-report S. 334
+2022,Hyperinflation Tuerkei (Nettoverlust IAS 29 im Finanzergebnis),bewertung,-38,,nein,mittel,"Jedes Jahr 2022-2025 - wiederkehrend; Kaufkraftverlust ist ein echter wirtschaftlicher Verlust",2023-annual-report S. 335
+2023,Restrukturierungsaufwand,restrukturierung,-267,,nein,hoch,Jedes Jahr - wiederkehrend,2023-annual-report S. 334-335
+2023,Verlust aus Veraeusserung Russland-Geschaeft (davon 156 Umgliederung Waehrungs-/Hedge-Ruecklagen),veraeusserung,-210,,ja,hoch,"Kriegsbedingter Ausstieg, einmalig; Veraeusserungsergebnis (Zufluss 615 im Investitions-CF); 156 davon sind reine Umgliederung aus dem Eigenkapital",2023-annual-report S. 334 und S. 227-228
+2023,Fusionskosten Consumer Brands (Beratung/Projektmanagement),sonstiges,-36,,nein,hoch,"Fusionskosten 2023-2025 und frueher Integrationskosten - wiederkehrend",2023-annual-report S. 334
+2023,Wertminderung im Zusammenhang mit Aufgabe einer Marke (Nordamerika),wertminderung,-31,,ja,hoch,"Wertminderung: D&A ohne Impairments, Capex separat abgezogen - sonst Doppelbelastung",2023-annual-report S. 334
+2023,Akquisitions- und Veraeusserungsnebenkosten,sonstiges,-4,,nein,hoch,Wiederkehrend,2023-annual-report S. 334
+2023,Ertraege aus kleineren Veraeusserungen,veraeusserung,4,,ja,hoch,Veraeusserungsergebnis,2023-annual-report S. 334 und S. 116
+2023,Hyperinflation Tuerkei (Nettoverlust IAS 29 im Finanzergebnis),bewertung,-38,,nein,mittel,Jedes Jahr 2022-2025 - wiederkehrend,2023-annual-report S. 335
+2024,Restrukturierungsaufwand (inkl. 38 in sonstigen betrieblichen Aufwendungen),restrukturierung,-202,,nein,hoch,Jedes Jahr - wiederkehrend,2025-annual-report S. 439 und S. 86
+2024,Einmalige Aufwendungen ohne Aufgliederung,sonstiges,-60,,nein,niedrig,Im Bericht 2025 nicht aufgegliedert,2025-annual-report S. 439
+2024,Einmalige Ertraege (nicht erlaeutert),sonstiges,3,,nein,niedrig,Art nicht genannt,2025-annual-report S. 439 und S. 86
+2024,Hyperinflation Tuerkei (Nettoverlust IAS 29 im Finanzergebnis),bewertung,-46,,nein,mittel,Jedes Jahr 2022-2025 - wiederkehrend,2025-annual-report S. 439
+2025,Restrukturierungsaufwand,restrukturierung,-112,,nein,hoch,Jedes Jahr - wiederkehrend,2025-annual-report S. 439 und S. 86
+2025,Akquisitions- und Veraeusserungsnebenkosten,sonstiges,-48,,nein,hoch,Wiederkehrend,2025-annual-report S. 439
+2025,Anpassung Pensionsrueckstellungen,sonstiges,-28,,ja,mittel,"Nur 2025 als Sonderposten - einmalig; Hinweis: fuehrt spaeter zu Pensionszahlungen",2025-annual-report S. 439 und S. 86
+2025,Rueckstellungen Rechtsstreitigkeiten,rechtsfall,-19,,nein,hoch,Wiederkehrend,2025-annual-report S. 439
+2025,Aufwand aus frueherer Veraeusserung,veraeusserung,-11,,ja,mittel,Nachlaufendes Veraeusserungsergebnis,2025-annual-report S. 439
+2025,Wertminderung Markenrecht,wertminderung,-10,,ja,hoch,"Wertminderung: D&A ohne Impairments, Capex separat abgezogen",2025-annual-report S. 439
+2025,Fusionskosten Consumer Brands,sonstiges,-6,,nein,hoch,Wiederkehrend 2023-2025,2025-annual-report S. 439
+2025,Einmalige Aufwendungen Restgroesse (137 - 48 - 28 - 19 - 11 - 10 - 6),sonstiges,-15,,nein,niedrig,Nicht erlaeutert,2025-annual-report S. 439
+2025,Gewinne aus frueherer Veraeusserung,veraeusserung,39,,ja,hoch,Veraeusserungsergebnis,2025-annual-report S. 439 und S. 86
+2025,Hyperinflation Tuerkei (Nettoverlust IAS 29 im Finanzergebnis),bewertung,-31,,nein,mittel,Jedes Jahr 2022-2025 - wiederkehrend,2025-annual-report S. 439

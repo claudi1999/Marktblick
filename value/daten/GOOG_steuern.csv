@@ -1,0 +1,6 @@
+jahr,ergebnis_vor_steuern,ertragsteuern,erwartete_steuerquote,quelle
+2021,90734,14701,21,"GOOG-10-k-2023-final S. 53 (GuV, gedr. 52); GOOG-10-k-q4-2022 S. 81 (Ueberleitung, US federal statutory 21 %)"
+2022,71328,11356,21,"GOOG-10-k-2023-final S. 53 (GuV, gedr. 52); GOOG-10-k-q4-2022 S. 81 (Ueberleitung 21 %)"
+2023,85717,11922,21,"GOOG-10-K-2025 S. 50 (GuV, gedr. 49); S. 85 (Ueberleitung 21 %)"
+2024,119815,19697,21,"GOOG-10-K-2025 S. 50 (GuV, gedr. 49); S. 85 (Ueberleitung 21 %)"
+2025,158826,26656,21,"GOOG-10-K-2025 S. 50 (GuV, gedr. 49); S. 85 (Ueberleitung 21 %)"

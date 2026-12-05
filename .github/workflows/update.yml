@@ -36,11 +36,25 @@ jobs:
       - name: Pakete installieren
         run: pip install -r requirements.txt
 
+      - name: Zwischenspeicher Stocks laden
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/stocks
+          key: stocks-${{ github.run_id }}
+          restore-keys: stocks-
+
       - name: Daten holen und Website bauen
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           SITE_NAME: ${{ vars.SITE_NAME || 'Marktblick' }}
         run: python build.py --time-budget 300
+
+      - name: Zwischenspeicher Stocks sichern
+        if: hashFiles('.cache/stocks/rebuilt') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/stocks
+          key: stocks-${{ github.run_id }}
 
       - name: Gesammelte Daten speichern
         run: |

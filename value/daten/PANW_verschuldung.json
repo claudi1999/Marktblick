@@ -1,0 +1,156 @@
+{
+ "stichtag": 2026,
+ "zinsen_im_operativen_cf": true,
+ "quelle_zinsen": "US GAAP: bezahlte Zinsen sind im operativen Cashflow enthalten. PANW weist 'Cash paid for contractual interest' als Zusatzangabe aus: FY2018 0,8, FY2019/2020 je 13,5 (AR20 S. 166, gedr. 75), FY2021 20,0, FY2022 20,2 (AR22 S. 203), FY2023 20,2, FY2024 5,6 (AR24 S. 235, gedr. 66). Im 10-K FY2026 (AR26 S. 245, gedr. 67) keine Zeile mehr – die einzigen Schulden (2030 Notes) haben 0,0 % Kupon, Interest expense FY2026 '—' (AR26 S. 281, gedr. 103). Zusaetzlich lief bei den alten Wandelanleihen der Disagio-Anteil der Tilgung durch den operativen CF (FY2019 97,6; AR20 S. 166).",
+ "branche_typ": "normal",
+ "branche_begruendung": "Einschaetzung: Cybersecurity-Plattform (Software/Abos, Firewalls) mit wiederkehrenden Umsaetzen (Subscription and support 9.200 von 11.480 Umsatz FY2026, AR26 S. 242) und stark positivem operativem Cashflow (4.553 FY2026, AR26 S. 245); keine Finanzsparte (Financing receivables 1.536 sind Kundenfinanzierungen ohne Refinanzierung ueber Schulden), kein Rohstoff-/Versorgergeschaeft. GAAP-Gewinn schwankt stark (FY2026 nur 307 wegen Akquisitionsaufwand und Fair-Value-Verlust der 2030 Notes) – Zinsdeckung daher besser am operativen CF beurteilen.",
+ "faelligkeiten": [
+  {
+   "jahr": "2027",
+   "betrag": 0,
+   "quelle": "AR26 S. 266-269 (gedr. 88-91): einzige Finanzschulden sind die 2030 Notes; Kreditlinie ungenutzt"
+  },
+  {
+   "jahr": "2028",
+   "betrag": 0,
+   "quelle": "AR26 S. 269 (gedr. 91)"
+  },
+  {
+   "jahr": "2029",
+   "betrag": 0,
+   "quelle": "AR26 S. 269 (gedr. 91)"
+  },
+  {
+   "jahr": "2030",
+   "betrag": 1097,
+   "quelle": "AR26 S. 267-268 (gedr. 89-90): 0,0 % Convertible Senior Notes faellig 15.06.2030 (GJ 2030), Nennwert 1.250 minus 153 gewandelt = 1.097 (berechnet; Bericht nennt 'remaining outstanding principal balance ... $1.1 billion'). Achtung: bei Erfuellung der Kursbedingung (Aktie >= 280,75 USD) jederzeit vorzeitig wandelbar, Nennwert dann in bar faellig."
+  },
+  {
+   "jahr": "2031+",
+   "betrag": 0,
+   "quelle": "AR26 S. 266-269"
+  }
+ ],
+ "zinsstruktur": {
+  "fix_anteil": 100,
+  "variabel_anteil": 0,
+  "nach_absicherung": false,
+  "absicherung": "Einziges Instrument: 2030 Notes mit festem Kupon 0,0 %. Keine Zinsswaps. Kreditlinie (variabel: Term SOFR + 1,000-1,375 % bzw. Base Rate + 0-0,375 %) ungenutzt. Zinsrisiko liegt v. a. auf der Aktivseite: +100 Bp -> Wertverlust Portfolio 128, -100 Bp -> +131 (AR26 S. 236, gedr. 58); Zinsertrag FY2026 374 (S. 281). Fair Value der Notes haengt v. a. am Aktienkurs (Verlust FY2026 620, S. 268).",
+  "quelle": "AR26 S. 267-269 (gedr. 89-91), S. 236 (gedr. 58)"
+ },
+ "durchschnittszins": null,
+ "instrumente": [
+  {
+   "name": "0,0 % Convertible Senior Notes 2030 (urspr. CyberArk, von PANW garantiert, Bar-Nennwert + Rest in Aktien/Cash)",
+   "betrag": 1097,
+   "zins": 0.0,
+   "faellig": "2030",
+   "art": "fix",
+   "quelle": "AR26 S. 267-268 (gedr. 89-90): Nennwert 1.250 - 153 gewandelt (berechnet; 'approximately $1.1 billion'); Bilanzwert Fair Value 1.774 (S. 241, S. 255); Wandlungspreis ca. 211,24 USD + 88,263 USD Cash je 1.000; Kuendigungsrecht PANW ab 20.06.2028 bei Kurs >= 280,75 USD; Capped Calls (Fair Value 153, Cap 287,21-291,44 USD) mindern Barabfluss/Verwaesserung"
+  },
+  {
+   "name": "HISTORISCH: 0,375 % Convertible Senior Notes 2025",
+   "betrag": 2000,
+   "zins": 0.375,
+   "faellig": "2025",
+   "art": "fix",
+   "quelle": "AR26 S. 266 (gedr. 88): ausgegeben Juni 2020, bis 01.06.2025 vollstaendig gewandelt/getilgt (Tilgung bar 1.033,7 FY2024, 966 FY2025)"
+  },
+  {
+   "name": "HISTORISCH: 0,75 % Convertible Senior Notes 2023",
+   "betrag": 1693,
+   "zins": 0.75,
+   "faellig": "2023",
+   "art": "fix",
+   "quelle": "AR24 S. 251 (gedr. 82); AR20 S. 188 (gedr. 97): ausgegeben Juli 2018, FY2023 bar getilgt 1.692,0"
+  },
+  {
+   "name": "HISTORISCH: 0,0 % Convertible Senior Notes 2019",
+   "betrag": 575,
+   "zins": 0.0,
+   "faellig": "2019",
+   "art": "fix",
+   "quelle": "AR18 S. 167-168 (gedr. 87-88); AR20 S. 188 (gedr. 97): FY2019 vollstaendig getilgt (575,0)"
+  }
+ ],
+ "refinanzierungszins": {
+  "wert": 5.4,
+  "begruendung": "Einschaetzung: PANW hat keine eigene Anleihe mit Marktrendite begeben (2030 Notes sind eine uebernommene Wandelanleihe mit 0 % Kupon, deren Konditionen von der Aktienoption leben). Als Proxy dient der von PANW verwendete gewichtete Diskontsatz der Leasingverbindlichkeiten (= inkrementeller Fremdkapitalzins) von 5,4 % per 31.07.2026 und 31.07.2025. Vergleich: Kreditlinie kostet Term SOFR + 1,000-1,375 % (SOFR-Hoehe im Bericht nicht genannt). Eine klassische (nicht wandelbare) Anleihe wuerde Einschaetzung nach in dieser Groessenordnung liegen.",
+  "quelle": "AR26 S. 269 (gedr. 91) Weighted-average discount rate 5,4 %; S. 269 Kreditlinie; Einschaetzung"
+ },
+ "covenants": [
+  {
+   "beschreibung": "Revolving Credit Facility 400 (2023 Credit Agreement): Zinsmarge und Bereitstellungsgebuehr haengen von der Leverage Ratio ab; Financial Covenants bestehen, Grenzwerte im Bericht nicht beziffert. 'no default or event of default has occurred' (FY2026), 'in compliance with all covenants' (FY2024).",
+   "grenze": "nicht genannt",
+   "aktuell": "Linie ungenutzt",
+   "spielraum": "unklar",
+   "quelle": "AR26 S. 269 (gedr. 91), S. 232 (gedr. 54); AR24 S. 253 (gedr. 84)"
+  },
+  {
+   "beschreibung": "2030 Notes: Indenture enthaelt KEINE Financial Covenants und keine Beschraenkungen fuer Dividenden, Verschuldung oder Aktienrueckkaeufe.",
+   "grenze": "keine",
+   "aktuell": "-",
+   "spielraum": "gross",
+   "quelle": "AR26 S. 267 (gedr. 89)"
+  }
+ ],
+ "rating": [],
+ "kreditlinien": {
+  "betrag": 400,
+  "genutzt": 0,
+  "laufzeit": "13.04.2028",
+  "quelle": "AR26 S. 269 (gedr. 91): unbesicherte Revolving Credit Facility 400, Aufstockungsoption um weitere 350 (bedingt), Zins Base Rate + 0-0,375 % oder Term SOFR + 1,000-1,375 % je nach Leverage Ratio, Commitment Fee 0,090-0,150 %, Nachhaltigkeits-Anpassung; per 31.07.2026 nichts gezogen. Vorgaengerlinie 2018 Credit Agreement (400) lief April 2023 aus (AR24 S. 252, gedr. 83). Zusaetzlich multi-currency notional cash pool mit Ueberziehungskredit der Bank, besichert durch Garantie der teilnehmenden Konzerngesellschaften (AR26 S. 270, gedr. 92)."
+ },
+ "gebundenes_cash": [
+  {
+   "beschreibung": "Restricted cash (in Prepaid expenses 5 und Other assets 4)",
+   "betrag": 9,
+   "quelle": "AR26 S. 245 (gedr. 67)"
+  }
+ ],
+ "klumpen": [
+  {
+   "beschreibung": "Abnahmeverpflichtungen (v. a. Cloud-Hosting 7.686, Fertigung 370, Sonstiges 186) per 31.07.2026 insgesamt 8.242, davon 642 in FY2027, 1.252 FY2028, 1.342 FY2029, 1.408 FY2030, 1.725 FY2031, 1.873 danach; zusaetzlich 81 Mindestabnahme bis Sept. 2027. Vielfaches der Finanzschulden (FY2024: 4.677).",
+   "stufe": "mittel",
+   "quelle": "AR26 S. 270 (gedr. 92); AR24 S. 254 (gedr. 85)"
+  },
+  {
+   "beschreibung": "Einzige Finanzschuld ist eine einzelne Wandelanleihe (2030 Notes, ca. 1,1 Mrd.), emittiert von der Tochter CyberArk Software Ltd. (Israel) und von PANW garantiert; bei Kurs >= 280,75 USD vorzeitig wandelbar -> Barabfluss Nennwert plus ggf. Mehrwert (sofern nicht in Aktien bedient) kurzfristig moeglich. Kursbedingung im Quartal bis 30.06.2026 nicht erfuellt.",
+   "stufe": "gering",
+   "quelle": "AR26 S. 232 (gedr. 54), S. 267-268 (gedr. 89-90), S. 215 (gedr. 37)"
+  },
+  {
+   "beschreibung": "Vertriebskonzentration: zwei Distributoren mit je 15 % des Umsatzes FY2026 (zusammen 30 %), ein Distributor 19 % der Bruttoforderungen per 31.07.2026; Montage ueber einen EMS-Anbieter und Single-Source-Komponenten.",
+   "stufe": "mittel",
+   "quelle": "AR26 S. 247 (gedr. 69); S. 192 (gedr. 14, Item 1: 30 % ueber zwei Distributoren)"
+  }
+ ],
+ "weitere_risiken": [
+  {
+   "beschreibung": "Change of Control / Fundamental Change: Inhaber der 2030 Notes koennen bei 'fundamental change' Rueckkauf zu 100 % des Nennwerts verlangen bzw. mit erhoehter Wandlungsquote wandeln. Die CyberArk-Uebernahme loeste dies aus: 153 Nennwert gewandelt, bar 160 bezahlt (7.5.2026), Rueckkaufrecht von niemandem ausgeuebt (Frist bis 20.3.2026).",
+   "stufe": "gering",
+   "quelle": "AR26 S. 268 (gedr. 90)"
+  },
+  {
+   "beschreibung": "Bedingte Kaufpreisverbindlichkeit IBM (QRadar-Kauf) 206 per 31.07.2026 (116 kurz, 90 lang), Zahlungen bis Q1 FY2029; FY2026 bereits 191 bezahlt (Finanzierungs-CF). Schuldaehnlich, nicht in finanzschulden enthalten.",
+   "stufe": "gering",
+   "quelle": "AR26 S. 233 (gedr. 55), S. 255 (gedr. 77), S. 245 (gedr. 67)"
+  },
+  {
+   "beschreibung": "Negatives Working Capital (-1.280 per 31.07.2026, -465 per 31.07.2025) wegen hoher Deferred revenue (kurzfristig 7.747) – strukturell, keine Liquiditaetsluecke, da Vorauszahlungen der Kunden; Current Ratio < 1 daher wenig aussagekraeftig (Einschaetzung).",
+   "stufe": "gering",
+   "quelle": "AR26 S. 232 (gedr. 54), S. 241 (gedr. 63)"
+  },
+  {
+   "beschreibung": "Akquisitionsfinanzierung FY2026 ohne neue Schulden: CyberArk (21.061, davon 2.308 bar + 18.488 in 112 Mio. Aktien + 265 Ersatz-Awards) und Chronosphere (2.951, davon 2.842 bar) aus vorhandenem Cash/Investments bezahlt (Business acquisitions netto 4.663; Verkaeufe von Investments 3.489, 'gains on sales of our investments to fund acquisitions'); Repatriierung von 3,5 Mrd. auslaendischer Gewinne. Cash+Investments sanken von 8.459 auf 7.906. Weitere Grossakquisitionen koennten Fremdfinanzierung erfordern (Risikobericht).",
+   "stufe": "mittel",
+   "quelle": "AR26 S. 258-259 (gedr. 80-81), S. 245 (gedr. 67), S. 231-233 (gedr. 53-55)"
+  },
+  {
+   "beschreibung": "Geschaeftsbetrieb in Israel durch CyberArk deutlich ausgeweitet (geopolitisches Risiko); Rechtsstreit Centripetal (Rueckstellung 184,4 per 31.07.2024).",
+   "stufe": "gering",
+   "quelle": "AR26 S. 210 (gedr. 32, Risikofaktor Israel); AR24 S. 254 (gedr. 85)"
+  }
+ ],
+ "notizen": "- Nettofinanzposition 31.07.2026 (berechnet): Finanzschulden 1.774 (Fair Value; Nennwert ca. 1.097) + Operating Leases 793 - Cash 2.514 = 53; inkl. kurzfristiger Investments 557 = -504; inkl. langfristiger Investments 4.835 (investment-grade Anleihen, S. 236) = Nettoliquiditaet ca. 5.339. Cash+Investments lt. MD&A 7.906 (AR26 S. 232). Eine Nettoverschuldung weist PANW nicht aus.\n- Faelligkeiten (Nennwert ca. 1.097) vs. Bilanzwert 1.774: Differenz = Fair-Value-Bewertung (Option zum Ansatz in Aktien/Cash ueber Nennwert, AR26 S. 268). Bar-Pflicht ist nur der Nennwert; der Mehrwert kann nach Wahl von PANW in Aktien geleistet werden. Capped Calls (Fair Value 153) kompensieren teilweise.\n- zinsaufwand: Bis FY2021 enthielt der Zinsaufwand die nicht zahlungswirksame Amortisation des Eigenkapital-Disagios der Wandelanleihen (FY2021: 137,8 von 163,3; AR22 S. 221); bezahlte Kupons nur 13,5-20,2 p. a. Ab FY2022 (ASU 2020-06) nur Kupon + Emissionskosten. FY2026: Interest expense '—'; Fair-Value-Verlust 2030 Notes 620 und Gewinn Capped Calls 58 in Other income (expense), nicht im Zinsaufwand (AR26 S. 281). Operating-Lease-Kosten (104 FY2026) im operativen Aufwand, kein Zinsanteil separat. Keine aktivierten Zinsen, keine Pensionszinsen.\n- FY2018-Bilanz aus 10-K FY2018 (vor ASC-606-Umstellung, die FY2018 spaeter restated wurde, z. B. operativer CF 1.037,0 vs. 1.038,1 in AR20 S. 166); Schuldenwerte davon unberuehrt.\n- Leasing: Operating Leases erst ab FY2020 bilanziert (ASC 842). Fuer FY2021 (lang 313,4), FY2023 (lang 279,2) und FY2025 (lang 338) fehlt der kurzfristige Anteil in den vorliegenden Berichten (steckt in Accrued and other liabilities) -> Spalte leer. Leasing-Faelligkeiten 31.07.2026: 105/85/84/121/117 (FY2027-2031), 557 danach, total 1.069 undiskontiert (S. 270); HQ-Mietvertraege Santa Clara bis Juli 2040 verlaengert (ca. 469).\n- Keine Rating-Angaben im Bericht -> leere Liste. Covenants der Kreditlinie nicht beziffert.\n- gezahlte_zinsen FY2016/2017/2026 = 0 abgeleitet aus Kupon 0 % bzw. vertraglichem Zinsaufwand '—' (keine KFR-Zeile); FY2025 leer.\n- rueckzahlung FY2019 = 575,0 (477,4 Finanzierungs-CF + 97,6 operativer CF), FY2021 = 1,0 (0,9 + 0,1). FY2026: 160 bar fuer 153 Nennwert (Make-Whole), dazu 10 Erloes aus Capped Calls.\n- Verwaesserung statt Barabfluss: Warrants 2025 im FY2026 netto mit 27 Mio. Aktien (Fair Value 5,6 Mrd.) bedient (AR26 S. 267); Wandlungen 2023/2025 Notes Mehrwert in Aktien, durch Note Hedges ausgeglichen.\n- Saisonalitaet: keine unterjaehrigen Bilanzdaten in den Supplemental-Quartalsdateien; nicht pruefbar.\n- Ausblick nach Stichtag: Wenn die Kursbedingung im Quartal bis 30.09.2026 erfuellt war, koennten Inhaber im Quartal bis 31.12.2026 wandeln (Nennwert 1,1 Mrd. bar) – PANW haelt Cash/OCF fuer ausreichend (AR26 S. 232). Aktienrueckkaufprogramm: 1,0 Mrd. verfuegbar bis 31.12.2026.\n- Abgleich mit nettofinanzschulden in PANW.csv (Notes - Cash - Short-term investments, ohne Leasing): 2026 1.774 - 2.514 - 557 = -1.297, 2021 3.226,0 - 1.874,2 - 1.026,9 = 324,9, 2017 524,7 - 744,3 - 630,7 = -850,3 - stimmt exakt."
+}

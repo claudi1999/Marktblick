@@ -1,0 +1,22 @@
+jahr,rolle,gesamt,fix,variabel_kurz,variabel_lang,aktienbesitz,quelle
+2016,CEO (Dr. Kurt Bock),8.352,1.368,2.061,4.386,Pflicht-Eigeninvestment 10 % der variablen Vergütung (4 Jahre Haltefrist),"BASF_Bericht_2017 S.156 (Zufluss DCGK inkl. Versorgungsaufwand 0,537), S.153"
+2017,CEO (Dr. Kurt Bock),10.959,1.684,3.629,4.504,Pflicht-Eigeninvestment 10 % der variablen Vergütung,"BASF_Bericht_2017 S.156 (Zufluss DCGK inkl. Versorgungsaufwand 1,142)"
+2018,"CEO (Dr. Martin Brudermüller, ab 04.05.2018)",3.914,1.552,1.251,0,,"BASF_Bericht_2019 S.171 (Zufluss DCGK inkl. Versorgungsaufwand 1,111)"
+2019,CEO (Dr. Martin Brudermüller),3.202,1.66,0.969,0,,"BASF_Bericht_2019 S.171 (Zufluss DCGK inkl. Versorgungsaufwand 0,573)"
+2020,CEO (Dr. Martin Brudermüller),3.146,1.576,0.57,0,,"Verguetungsbericht 2021 https://www.basf.com/dam/jcr:7a265061-10ff-31f1-b3b4-cc1cc3f9cc05/basf/www/global/documents/de/investor-relations/calendar-and-publications/reports/2022/BASF_Verguetungsbericht_2021.pdf S.11 (gewährt/geschuldet zzgl. Altersversorgung 1,0; 20 % Verzicht Festvergütung Apr.-Jun. 2020)"
+2021,CEO (Dr. Martin Brudermüller),7.841,1.652,3.938,1.251,,Verguetungsbericht 2021 https://www.basf.com/dam/jcr:7a265061-10ff-31f1-b3b4-cc1cc3f9cc05/basf/www/global/documents/de/investor-relations/calendar-and-publications/reports/2022/BASF_Verguetungsbericht_2021.pdf S.11
+2022,CEO (Dr. Martin Brudermüller),5.837,1.651,2.12,1.066,,Verguetungsbericht 2022 https://www.basf.com/dam/jcr:cb722ce0-5dc7-301c-ba94-15181e05a9e2/basf/www/global/documents/de/investor-relations/calendar-and-publications/reports/2023/BASF_Verguetungsbericht_2022.pdf S.12
+2023,CEO (Dr. Martin Brudermüller),6.105,1.652,0.725,2.728,,Verguetungsbericht 2024 https://www.basf.com/dam/jcr:f255177b-ae9e-4775-b987-5c5a83fe8bb6/BASF_Verguetungsbericht-2024.2025-07-07-10-23-55.pdf S.17
+2024,"CEO (Dr. Martin Brudermüller, bis 25.04.2024)",4.577,0.66,0.507,3.218,Zielinvestment vollständig erfüllt,"Verguetungsbericht 2024 https://www.basf.com/dam/jcr:f255177b-ae9e-4775-b987-5c5a83fe8bb6/BASF_Verguetungsbericht-2024.2025-07-07-10-23-55.pdf S.17, S.8"
+2024,"CEO (Dr. Markus Kamieth, ab 25.04.2024)",5.307,1.844,1.349,1.609,"59 % des Zielinvestments (150 % der Brutto-Festvergütung), Aufbau bis 2028","Verguetungsbericht 2024 https://www.basf.com/dam/jcr:f255177b-ae9e-4775-b987-5c5a83fe8bb6/BASF_Verguetungsbericht-2024.2025-07-07-10-23-55.pdf S.17, S.8"
+2025,CEO (Dr. Markus Kamieth),6.601,3.569,1.42,1.012,95 % des Zielinvestments,"Verguetungsbericht 2025 https://www.basf.com/dam/jcr:a0ab1c49-c675-470a-81b0-d72fb50bd1b9/basf/www/global/documents/de/investor-relations/calendar-and-publications/reports/2026/BASF_Verguetungsbericht-2025.pdf S.24, S.11 (fix inkl. 1,528 delegationsbedingte Nebenleistungen/Steuern)"
+2016,Vorstand gesamt,21.4,,,,,"BASF_Bericht_2017 S.242 (ohne Pensionsaufwand 3,3)"
+2017,Vorstand gesamt,27.5,,,,,"BASF_Bericht_2017 S.242 (ohne Pensionsaufwand 7,0)"
+2018,Vorstand gesamt,18.8,,,,,BASF_Bericht_2019 S.286
+2019,Vorstand gesamt,16.5,,,,,BASF_Bericht_2019 S.286
+2020,Vorstand gesamt,21.8,,,,,BASF_Bericht_2021 S.283
+2021,Vorstand gesamt,43.4,,,,,"BASF_Bericht_2021 S.283 (Barvergütung 31,1 + PSU 12,3)"
+2022,Vorstand gesamt,28.5,,,,,BASF_Bericht_2023 S.313
+2023,Vorstand gesamt,37.3,,,,,"BASF_Bericht_2023 S.313 (inkl. Abfindung 7,5)"
+2024,Vorstand gesamt,20.6,,,,,BASF_Bericht_2025 S.416 (IFRS-Definition inkl. Pension - Bruch zur Vorperiode)
+2025,Vorstand gesamt,13.4,,,,,"BASF_Bericht_2025 S.416 (aktienbasierte Vergütung -3,0)"

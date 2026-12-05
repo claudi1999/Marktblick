@@ -1,0 +1,13 @@
+jahr,beschreibung,kategorie,betrag,hinzurechnen,testfrage_antwort,sicherheit,quelle
+2020,KFR-Zeile Other (sonstige zahlungsunwirksame Posten; urspruenglicher Ausweis),sonstiges,1267,nein,"Ja – Inhalt im Bericht nicht aufgegliedert, daher kein Nachweis, dass kein Cash-Abfluss oder Verlust folgt",niedrig,GOOG-10-k-q4-2022 S. 52
+2020,Latente Steuern (Aufwand),steuern,1390,nein,"Ja – latente Steuerschulden werden bei Umkehr der temporaeren Differenzen zahlungswirksam",mittel,GOOG-10-k-q4-2022 S. 52
+2021,KFR-Zeile Other (angepasst; enthaelt u. a. Amortisation immaterieller Werte und umgegliederte Wertminderungen),sonstiges,1955,nein,"Ja – nicht aufgegliedert; enthaltene Amortisation immaterieller Werte (875) steckt bereits in d_und_a – keine Doppelzaehlung",niedrig,GOOG-10-k-2023-final S. 56
+2021,Latente Steuern (Aufwand),steuern,1808,nein,"Ja – latente Steuerschulden werden bei Umkehr zahlungswirksam",mittel,GOOG-10-k-2023-final S. 56
+2022,KFR-Zeile Other (angepasst; enthaelt u. a. Amortisation immaterieller Werte und umgegliederte Wertminderungen),sonstiges,3483,nein,"Ja – nicht aufgegliedert; enthaltene Amortisation immaterieller Werte (642) steckt bereits in d_und_a – keine Doppelzaehlung",niedrig,GOOG-10-k-2023-final S. 56
+2022,Latente Steuern (Ertrag; v. a. Kapitalisierung F&E-Aufwand fuer Steuerzwecke ab 2022),steuern,-8081,nein,"Ja – negativer Betrag = latenter Steuerertrag (Cash-Steuern hoeher als Buchsteuern); kehrt sich bei Umkehr der Differenzen um, nicht hinzurechnen",mittel,GOOG-10-k-2023-final S. 56 und S. 85
+2023,"KFR-Zeile Other (nicht aufgegliedert; enthaelt vermutlich Exit-Kosten Bueroflaechen, Amortisation immaterieller Werte)",sonstiges,4330,nein,"Ja – nicht aufgegliedert; Exit-Kosten Bueroflaechen bereits in _sondereinfluesse.csv bereinigt – keine Doppelzaehlung",niedrig,GOOG-10-K-2025 S. 53
+2023,Latente Steuern (Ertrag),steuern,-7763,nein,"Ja – negativer Betrag = latenter Steuerertrag; kehrt sich spaeter um, nicht hinzurechnen",mittel,GOOG-10-K-2025 S. 53
+2024,KFR-Zeile Other (nicht aufgegliedert),sonstiges,3419,nein,"Ja – Inhalt im Bericht nicht aufgegliedert, daher kein Nachweis fuer Nein",niedrig,GOOG-10-K-2025 S. 53
+2024,Latente Steuern (Ertrag),steuern,-5257,nein,"Ja – negativer Betrag = latenter Steuerertrag; nicht hinzurechnen",mittel,GOOG-10-K-2025 S. 53
+2025,KFR-Zeile Other (nicht aufgegliedert),sonstiges,2108,nein,"Ja – Inhalt im Bericht nicht aufgegliedert, daher kein Nachweis fuer Nein",niedrig,GOOG-10-K-2025 S. 53
+2025,Latente Steuern (Aufwand; Umkehr nach US-Steuergesetz Juli 2025 – Sofortabzug F&E und beschleunigte Abschreibung),steuern,8348,nein,"Ja – latente Steuerschulden aus beschleunigter steuerlicher Abschreibung werden spaeter zahlungswirksam",mittel,GOOG-10-K-2025 S. 53 und S. 85

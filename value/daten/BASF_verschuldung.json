@@ -1,0 +1,268 @@
+{
+ "stichtag": 2025,
+ "zinsen_im_operativen_cf": true,
+ "quelle_zinsen": "BASF_Bericht_2025 S. 408 ('BASF weist gezahlte Zinsen und erhaltene Dividenden im Cashflow aus betrieblicher Taetigkeit aus') und S. 409 (gezahlte Zinsen 815, Vorjahr 746); Leasingzinsen 62 ebenfalls im operativen CF (S. 410). Achtung: mit IFRS 18 sollen gezahlte Zinsen kuenftig nicht mehr im operativen CF stehen (S. 310).",
+ "branche_typ": "zyklisch",
+ "branche_begruendung": "Einschaetzung: Chemiekonzern mit stark konjunktur- und rohstoffpreisabhaengigen Ergebnissen; BASF nennt selbst Warenpreisrisiken bei Naphtha, Benzol, Erdgas, Edel- und Batteriemetallen (BASF_Bericht_2025 S. 394, S. 100). Keine Finanzsparte.",
+ "faelligkeiten": [
+  {
+   "jahr": "2026",
+   "betrag": 2608,
+   "quelle": "BASF_Bericht_2025 S. 375 (Laufzeiten der Finanzschulden, Buchwerte, ohne Leasing)"
+  },
+  {
+   "jahr": "2027",
+   "betrag": 2645,
+   "quelle": "BASF_Bericht_2025 S. 375"
+  },
+  {
+   "jahr": "2028",
+   "betrag": 2102,
+   "quelle": "BASF_Bericht_2025 S. 375"
+  },
+  {
+   "jahr": "2029",
+   "betrag": 895,
+   "quelle": "BASF_Bericht_2025 S. 375"
+  },
+  {
+   "jahr": "2030",
+   "betrag": 1885,
+   "quelle": "BASF_Bericht_2025 S. 375"
+  },
+  {
+   "jahr": "2031+",
+   "betrag": 10954,
+   "quelle": "BASF_Bericht_2025 S. 375 und S. 58"
+  }
+ ],
+ "zinsstruktur": {
+  "fix_anteil": 68.8,
+  "variabel_anteil": 31.2,
+  "nach_absicherung": false,
+  "absicherung": "Buchwerte originaere Finanzschulden 31.12.2025: fest 14.507, variabel 6.581 (variabel inkl. im Folgejahr faelliger Festzins-Anleihen). Derivate: kombinierte Zins-/Waehrungsswaps Nominal 2.849 (davon feste Verzinsung 2.849) und Zinsswaps Nominal 467 (davon feste Verzinsung 467, in Cashflow-Hedge designiert). Variable Zinsrisikoposition -5.497; +1 Prozentpunkt = -34 Mio. EUR Ergebnis vor Steuern.",
+  "quelle": "BASF_Bericht_2025 S. 394 (Prozentwerte berechnet aus 14.507 bzw. 6.581 von 21.088)"
+ },
+ "durchschnittszins": null,
+ "instrumente": [
+  {
+   "name": "0,750 % Anleihe 2022/2026 (BASF SE)",
+   "betrag": 1000,
+   "zins": 0.75,
+   "faellig": "2026",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374; planmaessig getilgt lt. BASF_Halbjahresfinanzbericht_2026 S. 53"
+  },
+  {
+   "name": "0,750 % Anleihe 2016/2026 (BASF Finance Europe N.V.)",
+   "betrag": 499,
+   "zins": 0.75,
+   "faellig": "2026",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374 (Nominal 500)"
+  },
+  {
+   "name": "0,250 % Anleihe 2020/2027",
+   "betrag": 999,
+   "zins": 0.25,
+   "faellig": "2027",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "0,875 % Anleihe 2017/2027",
+   "betrag": 997,
+   "zins": 0.875,
+   "faellig": "2027",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "2,390 % Panda Bond 2024/2027 (CNY 2.000 Mio.)",
+   "betrag": 243,
+   "zins": 2.39,
+   "faellig": "2027",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "3,125 % Anleihe 2022/2028 (am 14.08.2026 vorzeitig zurueckbezahlt)",
+   "betrag": 747,
+   "zins": 3.125,
+   "faellig": "2028",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374; Rueckzahlung: BASF_Quartalsmitteilung_03-2026 (2) S. 5"
+  },
+  {
+   "name": "4,090 % US Private Placement Serie B 2013/2028 (USD 700 Mio.)",
+   "betrag": 595,
+   "zins": 4.09,
+   "faellig": "2028",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "2,030 % Panda Bond 2025/2028 (CNY 2.000 Mio.)",
+   "betrag": 243,
+   "zins": 2.03,
+   "faellig": "2028",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "6,950 % Anleihe 1998/2028 BASF Corporation (USD 120 Mio.)",
+   "betrag": 104,
+   "zins": 6.95,
+   "faellig": "2028",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374"
+  },
+  {
+   "name": "4,000 % Anleihe 2023/2029 (am 14.08.2026 vorzeitig zurueckbezahlt)",
+   "betrag": 499,
+   "zins": 4.0,
+   "faellig": "2029",
+   "art": "fix",
+   "quelle": "BASF_Bericht_2025 S. 374; Rueckzahlung: BASF_Quartalsmitteilung_03-2026 (2) S. 5"
+  },
+  {
+   "name": "Konsortialkredit Zhanjiang CNY 40 Mrd. (gezogen CNY 34 Mrd.), BASF Integrated Site (Guangdong)",
+   "betrag": 4190,
+   "zins": null,
+   "faellig": "Laufzeit 15 Jahre ab Abschluss 2023 (Tilgungsplan nicht genannt)",
+   "art": "variabel",
+   "quelle": "BASF_Bericht_2025 S. 375 und S. 58"
+  },
+  {
+   "name": "Verbindlichkeiten gegenueber Kreditinstituten gesamt (gewichteter Zins 2025: 3,4 %)",
+   "betrag": 6975,
+   "zins": 3.4,
+   "faellig": "gestaffelt (nicht einzeln ausgewiesen)",
+   "art": "gemischt",
+   "quelle": "BASF_Bericht_2025 S. 374-375"
+  },
+  {
+   "name": "Neu 2026 (unterjaehrig): 1,880 % Panda Bond 2026/2029 CNY 2.500 Mio.",
+   "betrag": 323,
+   "zins": 1.88,
+   "faellig": "2029",
+   "art": "fix",
+   "quelle": "BASF_Halbjahresfinanzbericht_2026 S. 53 (Stand 30.06.2026)"
+  },
+  {
+   "name": "Neu 2026 (unterjaehrig): 2,200 % Panda Bond 2026/2031 CNY 1.500 Mio.",
+   "betrag": 193,
+   "zins": 2.2,
+   "faellig": "2031",
+   "art": "fix",
+   "quelle": "BASF_Halbjahresfinanzbericht_2026 S. 53 (Stand 30.06.2026)"
+  },
+  {
+   "name": "Commercial Paper EUR+USD (unterjaehrig 30.06.2026; 31.12.2025: keine)",
+   "betrag": 1373,
+   "zins": null,
+   "faellig": "2026",
+   "art": "kurzfristig",
+   "quelle": "BASF_Halbjahresfinanzbericht_2026 S. 53-54"
+  }
+ ],
+ "refinanzierungszins": {
+  "wert": 4.0,
+  "begruendung": "Juengste EUR-Anleihen (2023) mit Effektivzinsen 4,08 % (2029), 4,30 % (2032), 4,54 % (2035); USD-Privatplatzierungen 2024 5,64-6,01 %; gewichteter Bankkreditzins 2025 3,4 %; CNY-Panda-Bonds 2025/2026 nur 1,88-2,28 % (BASF_Bericht_2025 S. 374-375, BASF_Halbjahresfinanzbericht_2026 S. 53). Fuer EUR-Refinanzierung rund 4 % angenommen.",
+  "quelle": "Einschaetzung"
+ },
+ "covenants": [],
+ "rating": [
+  {
+   "agentur": "S&P",
+   "note": "A- / A-2",
+   "ausblick": "stabil",
+   "quelle": "BASF_Bericht_2025 S. 58/408 (bestaetigt 12.12.2025); erneut bestaetigt 13.07.2026 lt. BASF_Quartalsmitteilung_03-2026 (2) S. 10"
+  },
+  {
+   "agentur": "Moody's",
+   "note": "A3 / P-2",
+   "ausblick": "stabil",
+   "quelle": "BASF_Bericht_2025 S. 58/408 (28.01.2026); bestaetigt 29.05.2026 lt. BASF_Quartalsmitteilung_03-2026 (2) S. 10"
+  },
+  {
+   "agentur": "Fitch",
+   "note": "A / F1",
+   "ausblick": "stabil",
+   "quelle": "BASF_Bericht_2025 S. 58/408 (13.02.2026); bestaetigt 26.10.2026 lt. BASF_Quartalsmitteilung_03-2026 (2) S. 10"
+  }
+ ],
+ "kreditlinien": {
+  "betrag": 6000,
+  "genutzt": 0,
+  "laufzeit": "2030",
+  "quelle": "BASF_Bericht_2025 S. 58 (syndizierte Linie 6 Mrd. EUR bis 2030, 2025 zu keinem Zeitpunkt gezogen, Backup fuer CP-Programm bis 12,5 Mrd. USD) und S. 375 (variable Verzinsung bei Ziehung)"
+ },
+ "gebundenes_cash": [
+  {
+   "beschreibung": "Finanzmittel in Russland, Rueckfuehrung nur eingeschraenkt moeglich",
+   "betrag": 20,
+   "quelle": "BASF_Bericht_2025 S. 410"
+  }
+ ],
+ "klumpen": [
+  {
+   "beschreibung": "Konsortialkredit Zhanjiang: 4.190 Mio. EUR (rund 20 % der Finanzschulden von 21.088) bei einer einzigen Tochter (BASF Integrated Site (Guangdong) Co. Ltd.), variabel verzinst, in CNY; Rahmen CNY 40 Mrd. noch nicht voll gezogen",
+   "stufe": "mittel",
+   "quelle": "BASF_Bericht_2025 S. 375 und S. 58; Stufe = Einschaetzung"
+  },
+  {
+   "beschreibung": "Waehrung: Finanzschulden in CNY 4.815 Mio. EUR (Vorjahr 2.515), EUR 12.869, USD 2.247",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 375; Stufe = Einschaetzung (Gegenposten: Standort Zhanjiang in China)"
+  },
+  {
+   "beschreibung": "Faelligkeiten 2026-2028 zusammen 7.355 Mio. EUR (2.608 + 2.645 + 2.102) gegen Cash und Wertpapiere 2.759 per 31.12.2025; sonst breit gestreut, 10.954 erst ab 2031",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 375, S. 57; Stufe = Einschaetzung (Kreditlinie 6 Mrd. ungenutzt, CP-Zugang, Rating im A-Bereich)"
+  },
+  {
+   "beschreibung": "Pensionen: Anwartschaftsbarwert 18.973 vs. Pensionsvermoegen 20.290, Nettobilanzansatz -8 (Rueckstellungen 1.832, Vermoegenswerte ueberdeckter Plaene 1.824); erwartete Beitraege 2026 rund 144 Mio. EUR",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 381-382, S. 305"
+  }
+ ],
+ "weitere_risiken": [
+  {
+   "beschreibung": "PFAS/AFFF-Klagen (v. a. BASF Corporation als Rechtsnachfolgerin von Ciba): ueber 8.700 Klagen (Stand Februar 2026), Ausgang laut BASF nicht abschaetzbar, kein Betrag beziffert; ein negativer Ausgang koennte wesentliche Auswirkungen auf das Ergebnis haben. Vergleich mit US-Wasserversorgern 2024: 305 Mio. EUR, im Maerz 2025 bezahlt",
+   "stufe": "mittel",
+   "quelle": "BASF_Bericht_2025 S. 388, S. 57; Stufe = Einschaetzung"
+  },
+  {
+   "beschreibung": "Change of Control: Anleiheglaeubiger koennen Rueckzahlung zum Nennwert verlangen, wenn >50 % der Stimmrechte erworben werden UND binnen 120 Tagen ein Rating zurueckgezogen oder auf Non-Investment-Grade gesenkt wird",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 138"
+  },
+  {
+   "beschreibung": "Keine Financial Covenants und keine Rating-Trigger in den wesentlichen Finanzierungsvertraegen",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 58"
+  },
+  {
+   "beschreibung": "Ausserbilanzielle Verpflichtungen: Abnahmeverpflichtungen 20.854 (davon 7.391 im Folgejahr), physische PPAs 3.987 + 1.038, begonnene Investitionsvorhaben 4.243 (Bestellobligo 952); laut Lagebericht rund 26 Mrd. EUR plus 4 Mrd. Investitionen",
+   "stufe": "mittel",
+   "quelle": "BASF_Bericht_2025 S. 389, S. 395, S. 57; Stufe = Einschaetzung"
+  },
+  {
+   "beschreibung": "Zinsaenderung: variable Zinsrisikoposition -5.497 Mio. EUR; +0,5 Pp = -17 Mio., +1 Pp = -34 Mio. EUR Ergebnis vor Steuern",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 394"
+  },
+  {
+   "beschreibung": "Sicherheiten/Garantien: als Sicherheit eingesetzte Vermoegenswerte 275 Mio. EUR (meist Barsicherheiten fuer Derivate, 9 fuer Bankkredite); Finanzgarantien max. 142 Mio. EUR, fruehestens 2026 faellig; Buergschaften 20, Gewaehrleistungsvertraege 29",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 376, S. 396, S. 389"
+  },
+  {
+   "beschreibung": "Working-Capital-Finanzierung: Factoring wirkte 2025 mit +353 Mio. EUR auf den operativen CF (2024: -359); Lieferantenfinanzierung 117 Mio. EUR; Edelmetall-Verkauf/Rueckkauf +340 Mio. EUR im operativen CF",
+   "stufe": "gering",
+   "quelle": "BASF_Bericht_2025 S. 409"
+  }
+ ],
+ "notizen": "- Finanzschulden (21.088 per 31.12.2025) enthalten KEIN Leasing; Leasing (1.553) steht unter Uebrige Verbindlichkeiten (BASF_Bericht_2025 S. 376/398). Nettoverschuldung lt. BASF 18.329 = Finanzschulden - kurzfr. Wertpapiere 89 - Cash 2.670 (BASF_Bericht_2025 S. 57); Rechnung aus CSV 18.330 (Rundung). 2016-2025 stimmt mit nettofinanzschulden in BASF.csv auf +-1 ueberein; finanzschulden_lang = langfristige_schulden in BASF.csv.\n- Zinsaufwand = Zinsaufwendungen brutto (2025: 893) inkl. Leasingzinsen (61). Nicht enthalten: Nettozinsaufwand Pensionen (-31), Zinsen auf Ertragsteuern (-31), Aufzinsung sonstiger Schulden (-27), Sicherungs-/Umrechnungseffekte (BASF_Bericht_2025 S. 347). Aktivierte Fremdkapitalkosten (152) separat als Ertrag gezeigt, Zinsaufwendungen also vor Aktivierung.\n- Durchschnittszins: BASF nennt nur den gewichteten Zins fuer Bankkredite (2025: 3,4 %, 2024: 3,9 %; BASF_Bericht_2025 S. 375), keinen Gesamtdurchschnitt -> null.\n- Covenants: keine Financial Covenants und keine Rating-Trigger (BASF_Bericht_2025 S. 58) -> leere Liste.\n- 2016/2017 aus BASF_Bericht_2017 (unangepasst inkl. Oel und Gas; Seitenangaben = PDF-Seiten, gedruckt = PDF minus 10). 2018: Zinsaufwand angepasst (537, bisher 540), Bilanz/KFR 2018 unangepasst; Umlaufvermoegen 2018 (43.221) und kurzfr. Schulden (23.329) enthalten Veraeusserungsgruppe Oel und Gas (BASF_Bericht_2019 S. 197-198).\n- Leasing vor 2019 (IAS 17) nur Finanzierungsleasing (106/124/134), nicht vergleichbar mit IFRS 16 ab 2019 (1.420 per 31.12.2019). Leasing-Abschreibungen vor 2019 nicht ausgewiesen; 2019 ohne Abzug von Wertberichtigungen (nicht getrennt), 2020-2025 planmaessig (Zugaenge minus Wertberichtigungen auf Nutzungsrechte).\n- rueckzahlung_finanzschulden = KFR-Tilgung von Finanz- und aehnlichen Verbindlichkeiten minus Leasing-Tilgung (2021 minus 551 inkl. 150 Anzahlung Nutzungsrechte Zhanjiang); 2016-2018 ungeschmaelert. KFR-Positionen enthalten auch Darlehens-/Cash-Pooling-Verbindlichkeiten und Sicherungsgeschaefte (IAS-7-Ueberleitung BASF_Bericht_2025 S. 411).\n- Commercial Paper: Programm bis 12,5 Mrd. USD, per 31.12.2025 nichts ausstehend (BASF_Bericht_2025 S. 58); 30.06.2026: 1.373 Mio. EUR (BASF_Halbjahresfinanzbericht_2026 S. 53-54).\n- Saisonalitaet: Nettoverschuldung unter dem Jahr deutlich hoeher als am Jahresende - 30.06.2025: 21.281, 30.09.2025: 20.891 vs. 31.12.2025: 18.329 (BASF_Halbjahresfinanzbericht_2026 S. 4/12, BASF_Quartalsmitteilung_03-2026 (2) S. 4). Operativer CF H1 2026 -273 (H1 2025: 603) wegen Forderungs-/Vorratsaufbau (BASF_Halbjahresfinanzbericht_2026 S. 12-13). Cash 30.09.2025 nur 1.859 (BASF_Quartalsmitteilung_03-2025 S. 33).\n- UNTERJAEHRIG 30.06.2026 (BASF_Halbjahresfinanzbericht_2026 S. 12, S. 38, S. 53): Finanzschulden 25.004 (lang 18.827, kurz 6.177), Cash 7.796 (Zufluss Coatings-Verkauf an Carlyle), Nettoverschuldung 17.117; Bankverbindlichkeiten 9.873; Umlaufvermoegen 38.785, Vorraete 13.814, kurzfr. Schulden 20.912.\n- UNTERJAEHRIG 30.09.2026 (BASF_Quartalsmitteilung_03-2026 (2) S. 9, S. 26-27): Finanzschulden 20.772 (lang 17.313, kurz 3.459), Wertpapiere 70, Cash 4.051, Nettoverschuldung 16.652; Umlaufvermoegen 35.209, Vorraete 14.382, kurzfr. Schulden 18.291; Zinsaufwendungen 9M 2026: 686 (9M 2025: 657). Am 14.08.2026 vorzeitig getilgt: 3,125 % 2028 (750) und 4 % 2029 (500), zusaetzlich zu planmaessigen Tilgungen von rund 2,2 Mrd. 2026 (S. 5). Neues Aktienrueckkaufprogramm bis 1,0 Mrd. EUR (Aug. 2026-Apr. 2027, S. 5).\n- Cash in der KFR per 31.12.2025 2.818 inkl. 148 in Veraeusserungsgruppe Coatings; Bilanzwert 2.670 verwendet (BASF_Bericht_2025 S. 410). Ausser Russland (20) keine Verfuegungsbeschraenkungen.\n- Pensionszinsen separat: Nettozinsaufwand unterdeckte Plaene 96 vs. Nettozinsertrag ueberdeckte Plaene 68 (BASF_Bericht_2025 S. 381) - nicht im zinsaufwand.\n- Hybridkapital: im Bericht 2025 keines gefunden."
+}

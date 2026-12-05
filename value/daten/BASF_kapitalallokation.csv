@@ -1,0 +1,11 @@
+jahr,capex,akquisitionen,desinvestitionen,dividenden,aktienrueckkaeufe,rueckkauf_kurs,schuldenabbau,quelle
+2016,4145,2828,664,2664,0,,-579,BASF_Bericht_2017 S.181 (KFR); Dividende an Aktionäre der BASF SE; Schuldenabbau = Tilgung 6.954 - Aufnahme 7.533
+2017,3996,150,177,2755,0,,-3248,BASF_Bericht_2017 S.181 (KFR); Tilgung 5.324 - Aufnahme 8.572
+2018,3894,7362,107,2847,0,,-2966,BASF_Bericht_2019 S.199 (KFR; 2018 nicht angepasst); Tilgung 3.389 - Aufnahme 6.355; Akquisition v. a. Bayer-Geschäfte
+2019,3824,239,2600,2939,0,,3342,BASF_Bericht_2019 S.199 (KFR; 2018 nicht angepasst); Tilgung 13.699 - Aufnahme 10.357
+2020,3129,1240,2520,3031,0,,-1580,BASF_Bericht_2021 S.198 (KFR); Tilgung 13.555 - Aufnahme 15.135; Devestition v. a. Bauchemie
+2021,3532,600,1030,3031,0,,3145,BASF_Bericht_2021 S.198 (KFR); Tilgung 10.772 - Aufnahme 7.627
+2022,4375,13,691,3072,1331,,-566,"BASF_Bericht_2023 S.231 (KFR), S.233 (Dividende an BASF-Aktionäre 3.072), S.70 (eigene Aktien 1.331); Tilgung 10.330 - Aufnahme 10.896; Rückkauf 2022/23 gesamt 25.956.530 Aktien für knapp 1,4 Mrd. € (S.15), Durchschnittskurs nicht genannt"
+2023,5395,5,32,3035,70,,-259,"BASF_Bericht_2023 S.231 (KFR), S.232 (Dividende 3.035), S.70 (eigene Aktien 70); Tilgung 9.244 - Aufnahme 9.503"
+2024,6198,202,75,3034,0,,-1783,"BASF_Bericht_2025 S.306 (KFR), S.60 (Dividende BASF-Aktionäre 2025 2.008, 2024 um 1.026 höher = 3.034); Tilgung 4.579 - Aufnahme 6.362; zusätzlich 1.725 Zufluss Harbour-Transaktion als Abgang Eigenkapitalinstrumente (S.59), nicht in Desinvestitionen"
+2025,4267,1,871,2008,355,,-25,"BASF_Bericht_2025 S.306 (KFR), S.60 (Dividende 2.008, Rückkauf 355); Tilgung 6.369 - Aufnahme 6.394"

@@ -1,0 +1,3 @@
+# aktien: gewinnbezugsberechtigte Aktien per 31.12.2025 (884.325.217), BASF_Bericht_2025 S. 370; Rueckkaufprogramm laeuft, aktuelle Zahl kann abweichen
+datum,kurs,aktien,boersenwert,waehrung,quelle
+2026-10-30,53.21,884.3,,EUR,https://www.finanznachrichten.de/aktienkurse-boersen/basf-se.htm (Xetra-Schluss 30.10.2026)

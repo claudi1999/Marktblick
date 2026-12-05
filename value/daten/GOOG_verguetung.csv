@@ -1,0 +1,13 @@
+jahr,rolle,gesamt,fix,variabel_kurz,variabel_lang,aktienbesitz,quelle
+2020,CEO (Sundar Pichai),7.41,2.0,0,0,,"Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm; Rest = Sonstiges 5,41 (v. a. Sicherheit)"
+2021,CEO (Sundar Pichai),6.323,2.0,0,0,,Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm
+2022,CEO (Sundar Pichai),225.985,2.0,0,218.038,,"Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm; Triennial Award 12/2022: GSU 79,6 + PSU 138,5 (rel. TSR vs. S&P 100)"
+2023,CEO (Sundar Pichai),8.803,2.0,0,0,,"Proxy 2024 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817924000612/lgoog2024_def14a.htm; Sonstiges 6,80 (davon Personenschutz 6,78)"
+2024,CEO (Sundar Pichai),10.801,2.015,0,0.406,,Proxy 2026 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm
+2025,CEO (Sundar Pichai),10.906,2.008,0,0,Vorgabe mind. 35 Mio. USD in Aktien (erfüllt per 31.12.2025),"Proxy 2026 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm; Sonstiges 8,90; neuer CEO-Award erst März 2026 (on-target GSU 84 + PSU 2x63 + Waymo/Wing-BPU ca. 130+45)"
+2020,Vorstand gesamt,230.798,4.6,0,220.523,,"Summe 5 NEOs, Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm (gerechnet)"
+2021,Vorstand gesamt,92.953,4.6,0,83.959,,"Summe 5 NEOs, Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm (gerechnet)"
+2022,Vorstand gesamt,349.052,6.0,3.1,333.956,,"Summe 5 NEOs, Proxy 2023 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817923000736/lgoog2023_def14a.htm (gerechnet); kurz = ESG-Bonus 4x0,775"
+2023,Vorstand gesamt,147.397,6.0,6.0,128.541,,"Summe 5 NEOs, Proxy 2024 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817924000612/lgoog2024_def14a.htm (gerechnet); kurz = ESG-Bonus 4x1,5"
+2024,Vorstand gesamt,168.132,5.462,16.75,137.187,,"Summe 5 NEOs, Proxy 2026 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm (gerechnet); kurz inkl. 9,9 Bonus + 0,85 Ashkenazi (Eintritt 2024)"
+2025,Vorstand gesamt,142.645,6.023,0,126.996,"SVP-Vorgabe mind. 7,5 Mio. USD (alle NEOs erfüllt)","Summe 5 NEOs, Proxy 2026 SCT https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm (gerechnet); Cash-Bonus seit 28.02.2025 abgeschafft"

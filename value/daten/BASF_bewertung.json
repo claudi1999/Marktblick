@@ -1,0 +1,46 @@
+{
+  "stand": "2026-11-01",
+  "anleihenrendite": {
+    "wert": 4.94,
+    "laufzeit": "10 Jahre",
+    "land": "USA (Treasury)",
+    "datum": "2026-10-30",
+    "quelle": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610 (Daily Treasury Par Yield Curve, 10 Yr, 30.10.2026)",
+    "lokal": {
+      "wert": 3.35,
+      "land": "Deutschland (10-jaehrige Bundesanleihen)",
+      "datum": "2026-10-27",
+      "quelle": "https://www.bundesbank.de/resource/blob/964958/0f3377b05fc5962142ce2cc92be1a40a/472B63F073F071307366337C94F8C870/2026-10-27-rendite-download.pdf (Bundesbank, Taegliche Rendite der boersennotierten Bundeswertpapiere, Spalte 10-jaehrige Bundesanleihen; juengster veroeffentlichter Tageswert, Wert fuer 30.10.2026 noch nicht publiziert)"
+    }
+  },
+  "normalisierung": {
+    "jahre": 8,
+    "begruendung": "Einschaetzung: BASF ist zyklisch (branche_typ 'zyklisch' in BASF_geschaeftsmodell.json; Preiseffekt 2021 +24,8 %, 2023 -10,0 %, BASF_preis_notizen.md). 8 Jahre (2018-2025) umfassen einen ganzen Zyklus: Abschwung 2019/2020, Boom 2021/2022, Tal 2023-2025. Owner Earnings lt. charts/BASF_owner_earnings.csv 2018-2025: 3.719 / 3.778 / 3.623 / 1.473 / 4.085 / 3.269 / 2.123 / 993 Mio. EUR, Mittel 2.883 Mio. EUR (rund 3,26 EUR je Aktie bei 884,3 Mio. Aktien). Die bekannten Verzerrungen durch die Bilanz-NWC (2025: 993 statt ca. -98 mit Cashflow-NWC; 2020: 3.623 statt ca. 1.108; dafuer 2021 zu tief: 1.473 statt ca. 3.750) gleichen sich ueber 8 Jahre weitgehend aus: mit Cashflow-NWC waere das Mittel ca. 2.794 Mio. EUR (rund 3 % tiefer; eigene Rechnung aus den Spalten delta_nwc und delta_nwc_cashflow, KFR-Abgrenzung 2020/21 breiter). Nicht 10 Jahre, weil 2016/2017 noch Oel und Gas (Wintershall) enthalten und mit 4.455/5.951 Mio. EUR ein nicht mehr vergleichbares Portfolio und Zyklushoch zeigen. Nicht 5 Jahre, weil dann der Boom 2021/22 und das Tal 2023-25 ungleich gewichtet waeren und 2025 (993, ueberzeichnet) stark wirkt. Vorsicht: Auch 2018/2019 enthalten noch Oel und Gas (2018: 768, 2019 Jan-Apr: 219 Mio. EUR), 2024/2025 Coatings (144/164 Mio. EUR, 2026 verkauft) - das spricht eher fuer einen etwas tieferen Ausgangswert. Das Mittel der letzten 3 Jahre (2.128 bzw. mit Cashflow-NWC ca. 1.650 Mio. EUR) liegt deutlich darunter; ob das Tal strukturell ist, ist die Kernfrage (siehe pessimistisch)."
+  },
+  "jahre_phase1": 10,
+  "szenarien": {
+    "pessimistisch": {
+      "g1": -2.5,
+      "g2": 0.5,
+      "begruendung": "Einschaetzung: Der schmale Moat (BASF_geschaeftsmodell.json) bricht in Europa weiter weg. Strukturell hoehere Gaspreise, Ueberkapazitaeten und chinesische Wettbewerber halten die Preise unter Druck (Preise 2023-2025 -10,0 % / -5,7 % / -1,7 % bei teils steigenden Mengen; Chemicals-EBIT 2025 -374 Mio. EUR, BASF_segmente_notizen.md). Der ROIC bleibt wie 2023-2025 bei 2,4-3,3 % (charts/BASF_roic.csv), also unter den Kapitalkosten. Die Owner Earnings naehern sich dann dem Niveau 2023-2025 (Mittel 2.128 bzw. ca. 1.650 Mio. EUR mit Cashflow-NWC). -2,5 % ueber 10 Jahre fuehren vom Zyklusmittel 2.883 auf rund 2.240 Mio. EUR, also etwa auf dieses Talniveau. Danach 0,5 %, weil Europa-Stilllegungen und Dekarbonisierungskosten weiter belasten."
+    },
+    "basis": {
+      "g1": 0.0,
+      "g2": 1.5,
+      "begruendung": "Einschaetzung, an die Datenregeln gebunden: Das moegliche Wachstum ist rund 0 %. Das investierte Kapital sank 2016-2025 von 57.573 auf 47.989 Mio. EUR, die Reinvestitionsrate ist also ueber den Zeitraum negativ, bei einem ROIC von im Schnitt 6,7 % (2016-2025, charts/BASF_roic.csv). Fuer 2026-2029 plant BASF Sachinvestitionen von 13,0 Mrd. EUR, also rund 3,25 Mrd. EUR p. a. Das liegt etwa auf Hoehe der Abschreibungen von 3.329 Mio. EUR (2025; BASF_ziele.csv, BASF_Bericht_2025 S. 88-89). Daraus ergibt sich kaum Nettoreinvestition. Auch das bisherige Wachstum liefert keine hoehere Basis: Umsatz-CAGR 2016-2025 0,4 %, EBIT-CAGR -13,9 % (charts/BASF_wachstum.csv); die Owner Earnings fielen vom Mittel 2016-2018 (4.708) auf das Mittel 2023-2025 (2.128 Mio. EUR). Die Erholung 2026 (Prognose EBITDA vor SE 7,4-7,8 Mrd. EUR nach 6,55 Mrd. EUR 2025 ohne Coatings) beruht laut BASF_preis_notizen.md vor allem auf der Knappheit durch den Nahost-Konflikt und wird nicht fortgeschrieben. 0 % auf das Zyklusmittel von 2.883 Mio. EUR heisst: Der durchschnittliche Zyklus wiederholt sich nominal, real ist das ein leichter Rueckgang. Die Rueckkaeufe (mind. 4 Mrd. EUR bis 2028) bezahlt BASF vor allem aus dem Coatings-Verkauf, der zugleich Ertrag wegnimmt; sie werden daher nicht als Wachstum gezaehlt. g2 1,5 %: unter dem nominalen Wirtschaftswachstum und unter der Treasury-Rendite von 4,94 %."
+    },
+    "optimistisch": {
+      "g1": 3.0,
+      "g2": 2.0,
+      "begruendung": "Einschaetzung mit konkretem Grund: Ein Teil der Ziele fuer 2028 wird erreicht, das EBITDA vor SE ohne Coatings aber bei weitem nicht voll. Ziel sind 9-11 Mrd. EUR, 2025 waren es 6,55 Mrd. EUR, Prognose 2026 7,4-7,8 Mrd. EUR (BASF_ziele.csv, BASF_Bericht_2025 S. 33). Treiber sind Einsparungen von mehr als 2,3 Mrd. EUR p. a. ab Ende 2026 gegenueber 2022, die Mengen aus dem Verbundstandort Zhanjiang (Anfahren Dez. 2025), Rueckkaeufe von mindestens 4 Mrd. EUR bis 2028 (rund 8,5 % des Boersenwerts von ca. 47 Mrd. EUR bei 53,21 EUR x 884,3 Mio. Aktien) und die Preissetzungsmacht bei Agricultural Solutions. 3 % liegen bewusst unter dem rechnerischen Pfad zum Ziel. Die Strategie-Ziele 2018 (EBITDA +3-5 % p. a., ROCE ueber Kapitalkosten) wurden verfehlt, und in Abschwuengen wurde jede Ergebnisprognose verfehlt (BASF_management_notizen.md). g2 2,0 %: hoechstens nominales Wachstum der Chemieproduktion, unter der Treasury-Rendite."
+    }
+  },
+  "begruendung_allgemein": "Einschaetzung: Das Geschaeft ist im Bestand robust, die Ertraege sind aber schlecht vorhersehbar. Die Owner Earnings schwankten 2018-2025 zwischen 993 und 4.085 Mio. EUR, der ROIC zwischen -0,3 % und 12,6 %, und der Preiseffekt wechselt mit dem Chemiezyklus das Vorzeichen. Die groesste Unsicherheit ist, ob das Tal 2023-2025 (ROIC 2,4-3,3 %, ROCE 5,1-5,8 %) zyklisch oder strukturell ist (Energiekostennachteil Europa, Ueberkapazitaeten China). Hinweise zu den Daten: Die Owner Earnings 2025 (993) und 2020 (3.623) sind ueber die Bilanz-NWC ueberzeichnet. Das Dashboard mittelt die Werte ungekorrigiert, ueber 8 Jahre gleicht sich das weitgehend aus. Kurs (EUR, Xetra) und Berichte (EUR) haben dieselbe Waehrung. Die Abzinsung mit der US-Treasury-Rendite (4,94 %) ist vorsichtiger als mit der Bundrendite (3,35 %). Die Aktienzahl 884,3 Mio. gilt per 31.12.2025 und ist durch die laufenden Rueckkaeufe inzwischen tiefer. Analysehilfe, keine Anlageberatung.",
+  "risiken": [
+    "Strukturelle Erosion in Europa: dauerhaft hoehere Gas- und CO2-Kosten fuehren zu weiteren Stilllegungen und Wertminderungen in Ludwigshafen (Q3 2026: Wertminderung Monomers 318 Mio. EUR, BASF_segmente_notizen.md); dann ist das Zyklusmittel 2018-2025 zu hoch.",
+    "Ueberkapazitaeten und chinesische Wettbewerber halten die Preise bei Chemicals/Materials gedrueckt (Preise Chemicals 2025 -8,8 %); der Preisanstieg 2026 (9M +7,0 %) ist knappheitsgetrieben (Nahost-Konflikt) und kann sich wie 2021/2023 wieder umkehren.",
+    "Kapitalallokation: Dividende (ca. 2 Mrd. EUR) lag 2023-2025 ueber dem Free Cashflow; Nettoverschuldung 16,7 Mrd. EUR (30.09.2026, BASF_verschuldung.json). Fehlinvestitionen wie Wintershall Dea (6,5 Mrd. EUR Russland-Abschreibung 2022) oder Batteriematerialien koennen sich wiederholen.",
+    "Datenqualitaet der Owner Earnings: Bilanz-NWC weicht in einzelnen Jahren um mehr als 1 Mrd. EUR von der Cashflow-NWC ab (2020, 2021, 2025); Portfolio-Brueche (Oel und Gas bis 2019, Coatings bis 2025, geplanter Teil-Boersengang Agricultural Solutions 2027) machen die Reihe nur bedingt vergleichbar.",
+    "Zyklus-Timing: Ein neuer Abschwung oder Zoelle (2026 hoehere zollbezogene Risiken lt. BASF_Bericht_2025 S. 97) verhindern, dass die Ziele 2028 (EBITDA 9-11 Mrd. EUR, ROCE ca. 10 %) auch nur teilweise erreicht werden."
+  ]
+}
