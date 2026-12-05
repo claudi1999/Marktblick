@@ -1452,6 +1452,14 @@ def main(argv=None):
         stocks.build(Path(OUT_DIR), Path(DATA_DIR), now, ua or None, force=args.stocks_neu)
     except Exception as e:
         log(f"Stocks übersprungen: {e}")
+
+    # Funds-Tab: ETFs (Kurse einmal täglich, Details im Wechsel)
+    try:
+        from pathlib import Path
+        import funds
+        funds.build(Path(OUT_DIR), Path(DATA_DIR), now, online=not args.no_fetch)
+    except Exception as e:
+        log(f"Funds übersprungen: {e}")
     log(f"Fertig in {(time.monotonic() - start) / 60:.1f} Minuten. Stand: {asof}")
 
 

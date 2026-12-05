@@ -310,6 +310,37 @@ table.st td.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size
 .warnl{margin:14px 0 0;padding:0;list-style:none}
 .warnl li{color:#f0a097;font-size:15px;padding:3px 0}
 @media (max-width:900px){.howto dl{grid-template-columns:1fr}}
+/* Funds */
+.ff-tabs{display:flex;gap:30px;border-bottom:1px solid var(--line);margin:6px 0 26px}
+.ff-tabs button{background:none;border:0;padding:10px 0 12px;font-size:19px;font-weight:700;color:var(--soft);cursor:pointer;border-bottom:2px solid transparent}
+.ff-tabs button.on{color:var(--text);border-bottom-color:var(--cream)}
+.ff-search{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:0 16px}
+.ff-search input{flex:1;background:none;border:0;padding:16px 0;font-size:18px;outline:none}
+.ff-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin:28px 0 10px}
+.ff-grid h4{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.ff-grid button{display:block;background:none;border:0;padding:5px 0;font-size:17px;color:var(--text);cursor:pointer;text-align:left}
+.ff-grid button:hover,.ff-grid button.on{color:var(--gold)}
+.ff-grid button small{color:var(--muted);font-size:12px;margin-left:6px}
+.ff-bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:10px 0;font-size:16px;color:var(--soft)}
+.ff-bar button.lnk{background:none;border:0;color:var(--soft);font-size:16px;cursor:pointer;padding:4px 0;border-bottom:2px solid transparent}
+.ff-bar button.lnk.on{color:var(--text);font-weight:700;border-bottom-color:var(--cream)}
+.fbadge{display:inline-block;padding:5px 11px;border-radius:3px;font-weight:700;font-size:15px;white-space:nowrap;color:#0f2a1c}
+.fbadge.g{background:#3fbf83}.fbadge.m{background:#d9a441}.fbadge.b{background:#d27064}.fbadge.n{background:#2b2822;color:var(--muted)}
+table.st td.fn{max-width:330px}
+table.st td.fn .tk2{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:16px;margin-right:8px;text-decoration:none}
+table.st td.fn .nm{color:var(--soft);font-size:15px}
+.pager{display:flex;justify-content:space-between;align-items:center;margin:16px 0;color:var(--soft)}
+.pager .pg{display:flex;gap:6px}
+.pager button{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 14px;cursor:pointer;font-weight:600}
+.pager button.on{border-color:var(--gold);color:var(--gold)}
+.pager button:disabled{opacity:.4;cursor:default}
+.cmp-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:52px;z-index:30;background:var(--cream);color:#16140f;border-radius:10px;padding:10px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 24px #0008;font-weight:600}
+.cmp-bar button{background:#16140f;color:var(--cream);border:0;border-radius:7px;padding:8px 14px;font-weight:700;cursor:pointer}
+table.cmp{width:100%;border-collapse:collapse;font-size:15px}
+table.cmp th,table.cmp td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+table.cmp th:first-child,table.cmp td:first-child{text-align:left;color:var(--soft);font-weight:500}
+table.cmp thead th{color:var(--text);font-size:15px}
+@media (max-width:900px){.ff-grid{grid-template-columns:1fr 1fr}.ff-tabs{gap:18px}.ff-tabs button{font-size:16px;white-space:nowrap}}
 /* Following */
 .fsearch{display:flex;align-items:center;gap:12px;border:2px solid var(--cream);border-radius:10px;padding:0 18px;margin-top:10px}
 .fsearch svg{color:var(--soft)}
@@ -399,7 +430,7 @@ const icon = (n, cls = "i") => `<svg class="${cls}" viewBox="0 0 24 24">${ICONS[
 
 const NAV = [
   ["home", "Home"], ["metals", "Metals"], ["stocks", "Stocks"], ["insiders", "Insiders"],
-  ["following", "Following"], ["funds", "Funds", true], ["research", "Research"]
+  ["following", "Following"], ["funds", "Funds"], ["research", "Research"]
 ];
 const NAV_FOOT = [["support", "Support"], ["account", "Account"]];
 function navHTML(items) {
@@ -652,7 +683,7 @@ const PAGES = {
       ["Insider Radar", `${fmtCount(D.counts.buys)} Käufe, 30 Tage`, `${fmtCount(D.counts.flips)} Insider haben die Seite gewechselt`, "#insiders"],
       ["Following", `${follows().length} ${follows().length === 1 ? "Firma" : "Firmen"} im Blick`, "Insider-Bewegungen deiner Namen", "#following"],
       ["Value-Radar", "Aktien nach Value-Kriterien", "Punktzahl, Filter und dein Dashboard für jede Firma", "#stocks"],
-      ["Funds", "Was die grossen Fonds tun", "Kommt später", "#funds"]
+      ["Funds", "ETFs finden und vergleichen", "Fonds-Punktzahl mit Kosten, Rendite, Dividende und mehr", "#funds"]
     ];
     const deskHTML = `
       <div class="strip-h"><span class="kicker">Dein Schreibtisch<span class="live"><span class="dot"></span>Stand ${timeStr}</span></span><span class="line"></span></div>
@@ -931,7 +962,7 @@ const CHARTS = {};
 const C_LINE = "#efe6d4", C_GOLD = "#c9922e", C_BLUE = "#2e93d6", C_ROSE = "#d9637c";
 let chartSeq = 0;
 function lineChart(o) {
-  const id = "c" + (++chartSeq), W = 420, H = o.h || 170, pl = 4, pr = 10, pt = o.peak ? 24 : 12, pb = 22;
+  const id = "c" + (++chartSeq), W = o.w || 420, H = o.h || 170, pl = 4, pr = 10, pt = o.peak ? 24 : 12, pb = 22;
   const base = o.series[0].pts;
   if (!base || base.length < 2) return `<div class="hint">Keine Daten.</div>`;
   const dates = base.map(p => p[0]);
@@ -963,7 +994,7 @@ function lineChart(o) {
   const nT = 6;
   for (let t = 0; t < nT; t++) {
     const i = Math.round(t * (dates.length - 1) / (nT - 1)), d = new Date(dates[i]);
-    const lab = span > 800 ? d.getFullYear() : span > 120 ? MS[d.getMonth()] : `${d.getDate()}. ${MS[d.getMonth()]}`;
+    const lab = span > 1500 ? d.getFullYear() : span > 400 ? `${MS[d.getMonth()]} ${String(d.getFullYear()).slice(2)}` : span > 120 ? MS[d.getMonth()] : `${d.getDate()}. ${MS[d.getMonth()]}`;
     svg += `<text x="${X(i)}" y="${H - 4}" text-anchor="${t === 0 ? "start" : t === nT - 1 ? "end" : "middle"}" class="ax">${lab}</text>`;
   }
   svg += `<line class="hx" x1="0" x2="0" y1="${pt}" y2="${H - pb}" stroke="#8a8476" stroke-width="1" style="display:none"/>`;
@@ -1334,6 +1365,199 @@ function valueCardHTML(t) {
     ${(r.w || []).length ? `<ul class="warnl">${r.w.map(w => `<li>⚠ ${esc(w)}</li>`).join("")}</ul>` : ""}
     <div style="margin-top:18px">${bigBtn(`value/dashboard.html?t=${encodeURIComponent(t)}`, "Ganzes Dashboard öffnen", "btn-cream")}</div></div>`;
 }
+/* ---------- Funds: ETFs ---------- */
+let FUNDS = null;
+const loadFunds = async () => { if (!FUNDS) { const r = await fetch("funds.json", { cache: "no-cache" }); FUNDS = r.ok ? await r.json() : { rows: [], themes: [] }; } return FUNDS; };
+const FPIL = [
+  ["K", "Kosten", 25, "Jährliche Gebühr (TER): bis 0,10 % volle Punkte, über 0,75 % keine."],
+  ["R", "Rendite/Risiko", 20, "3-Jahres-Rendite pro Schwankung, verglichen mit ETFs desselben Themas."],
+  ["D", "Dividende", 20, "Nur ausschüttende ETFs: Höhe (3–6 % ideal, über 8 % Warnung), Wachstum über 5 Jahre, Kürzungen in 10 Jahren, Substanzerhalt."],
+  ["G", "Grösse", 15, "Fondsvolumen: ab 10 Mrd. volle Punkte, unter 50 Mio. keine."],
+  ["E", "Erfahrung", 10, "Alter des Fonds: ab 10 Jahren volle Punkte."],
+  ["S", "Streuung", 10, "Gewicht der 10 grössten Positionen: bis 20 % volle Punkte."]
+];
+const FS = { view: "discover", q: "", theme: null, mk: "all", lev: false, sort: "sc", page: 0 };
+const MKS = [["all", "Alle Börsen"], ["US", "USA"], ["CH", "Schweiz"], ["EU", "Europa"], ["UK", "Grossbritannien"]];
+const FSORTS = [["sc", "Punktzahl"], ["ter", "Tiefste Gebühr"], ["r1", "Letztes Jahr"], ["aum", "Grösse"], ["dy", "Dividendenrendite"], ["D", "Dividenden-Punkte"], ["vt", "Value Top-10"]];
+const fbadge = r => r.sc == null ? `<span class="fbadge n" title="Details werden im Lauf der Woche ergänzt">${esc(r.lab || "–")}</span>` : `<span class="fbadge ${r.sc >= 70 ? "g" : r.sc >= 50 ? "m" : "b"}">${r.sc} · ${esc(r.lab)}</span>`;
+const fpct = (x, d = 1, sign = false) => x == null ? "–" : `${sign && x > 0 ? "+" : x < 0 ? "−" : ""}${Math.abs(x * 100).toFixed(d)}%`;
+const fsize = v => v == null ? "–" : v >= 1e12 ? "$" + (v / 1e12).toFixed(2) + "T" : v >= 1e9 ? "$" + (v / 1e9).toFixed(2) + "B" : v >= 1e6 ? "$" + Math.round(v / 1e6) + "M" : "$" + Math.round(v / 1e3) + "K";
+const fcmp = () => store.get("fcmp", []), fwatch = () => store.get("fwatch", []);
+function toggleList(key, t, max) { const l = store.get(key, []), i = l.indexOf(t); if (i >= 0) l.splice(i, 1); else { if (max && l.length >= max) l.shift(); l.push(t); } store.set(key, l); }
+function fundsFilter(rows) {
+  let out = rows;
+  if (FS.view === "watch") out = out.filter(r => fwatch().includes(r.t));
+  if (!FS.lev) out = out.filter(r => !r.lev);
+  if (FS.mk !== "all") out = out.filter(r => r.mk === FS.mk);
+  if (FS.theme) out = out.filter(r => (r.th || []).includes(FS.theme));
+  const q = FS.q.trim().toLowerCase();
+  if (q) out = out.filter(r => (r.t + " " + r.n + " " + (r.th || []).join(" ") + " " + (r.cat || "") + " " + (r.fam || "")).toLowerCase().includes(q));
+  const key = {
+    sc: r => r.sc ?? -1, ter: r => r.ter == null ? -99 : -r.ter, r1: r => r.r1 ?? -9, aum: r => r.aum ?? -1,
+    dy: r => r.dy ?? -1, D: r => r.p && r.p.D != null ? r.p.D : -1, vt: r => r.vt ?? -1
+  }[FS.sort];
+  return [...out].sort((a, b) => key(b) - key(a) || (b.aum || 0) - (a.aum || 0));
+}
+function fundsTable() {
+  const rows = fundsFilter(FUNDS.rows), per = 50, pages = Math.max(1, Math.ceil(rows.length / per));
+  FS.page = Math.min(FS.page, pages - 1);
+  const cm = fcmp(), w = fwatch();
+  document.getElementById("ffCount").textContent = `${fmtCount(rows.length)} Fonds`;
+  document.getElementById("ffTable").innerHTML = `<table class="st" style="min-width:900px"><thead><tr><th style="width:36px" title="Zum Vergleichen auswählen (max. 4)">⇆</th><th>Fonds</th><th>Punktzahl<span class="q" title="Kosten 25 · Rendite/Risiko 20 · Dividende 20 (nur ausschüttend) · Grösse 15 · Erfahrung 10 · Streuung 10. Fehlende Säulen werden auf die übrigen umgerechnet.">?</span></th>
+    <th class="num">Gebühr</th><th class="num">Letztes Jahr</th><th class="num">Grösse</th><th class="num">Dividende</th><th class="num">Value Top-10<span class="q" title="Gewichtete Value-Punktzahl der grössten Positionen aus deinem Value-Radar (nur US-Aktien). Darunter: welcher Anteil des ETFs abgedeckt ist.">?</span></th><th style="width:36px">☆</th></tr></thead>
+    <tbody>${rows.slice(FS.page * per, FS.page * per + per).map(r => `<tr>
+      <td><input type="checkbox" data-cmp="${esc(r.t)}" ${cm.includes(r.t) ? "checked" : ""} aria-label="Vergleichen"></td>
+      <td class="fn"><a class="tk2" href="#f/${encodeURIComponent(r.t)}">${esc(r.t)}</a><span class="nm">${esc(r.n)}</span>${r.lev ? ` <span class="bdg ins">Hebel</span>` : ""}</td>
+      <td>${fbadge(r)}</td>
+      <td class="num">${r.ter == null ? "–" : r.ter.toFixed(2) + "%"}</td>
+      <td class="num ${r.r1 > 0 ? "pos" : r.r1 < 0 ? "neg" : ""}">${fpct(r.r1, 1, true)}</td>
+      <td class="num">${fsize(r.aum)}</td>
+      <td class="num">${r.dist === "T" ? '<span class="hint" title="Thesaurierend: Dividenden werden wieder angelegt">thes.</span>' : fpct(r.dy, 2)}</td>
+      <td class="num">${r.vt == null ? "–" : `${r.vt}<div class="hint" style="font-size:11px">${Math.round((r.vtc || 0) * 100)} % abgedeckt</div>`}</td>
+      <td><button class="star ${w.includes(r.t) ? "on" : ""}" data-fw="${esc(r.t)}">${w.includes(r.t) ? "★" : "☆"}</button></td></tr>`).join("") || `<tr><td colspan="9" class="empty">Keine Fonds für diese Auswahl.</td></tr>`}</tbody></table>`;
+  const pg = [];
+  for (let i = 0; i < pages; i++) if (i < 2 || i >= pages - 1 || Math.abs(i - FS.page) <= 1) pg.push(i); else if (pg[pg.length - 1] !== "…") pg.push("…");
+  document.getElementById("ffPager").innerHTML = `<span>${fmtCount(rows.length)} Fonds · Seite ${FS.page + 1} von ${pages}</span><div class="pg"><button data-pg="${FS.page - 1}" ${FS.page === 0 ? "disabled" : ""}>Zurück</button>${pg.map(i => i === "…" ? "<span style='padding:8px'>…</span>" : `<button data-pg="${i}" class="${i === FS.page ? "on" : ""}">${i + 1}</button>`).join("")}<button data-pg="${FS.page + 1}" ${FS.page >= pages - 1 ? "disabled" : ""}>Weiter</button></div>`;
+  document.querySelectorAll("[data-pg]").forEach(b => b.onclick = () => { FS.page = +b.dataset.pg; fundsTable(); document.getElementById("ffTable").scrollIntoView({ block: "start" }); });
+  document.querySelectorAll("[data-cmp]").forEach(b => b.onchange = () => { toggleList("fcmp", b.dataset.cmp, 4); fundsTable(); cmpBar(); });
+  document.querySelectorAll("[data-fw]").forEach(b => b.onclick = () => { toggleList("fwatch", b.dataset.fw); fundsTable(); });
+  cmpBar();
+}
+function cmpBar() {
+  let bar = document.getElementById("cmpBar");
+  const c = fcmp();
+  if (!c.length || !location.hash.startsWith("#funds") || FS.view === "compare") { if (bar) bar.remove(); return; }
+  if (!bar) { bar = document.createElement("div"); bar.id = "cmpBar"; bar.className = "cmp-bar"; document.body.appendChild(bar); }
+  bar.innerHTML = `<span>${c.length} von 4 zum Vergleich: ${c.map(esc).join(", ")}</span><button id="cmpGo">Vergleichen →</button><button id="cmpClr" style="background:none;color:#16140f;border:1px solid #16140f">Leeren</button>`;
+  bar.querySelector("#cmpGo").onclick = () => { FS.view = "compare"; location.hash = "#funds"; render(); };
+  bar.querySelector("#cmpClr").onclick = () => { store.set("fcmp", []); bar.remove(); if (document.getElementById("ffTable")) fundsTable(); };
+}
+function fundsCSV() {
+  const rows = fundsFilter(FUNDS.rows);
+  const head = ["Ticker", "Name", "Börse", "Domizil", "Punktzahl", "Stufe", ...FPIL.map(p => p[1]), "Gebühr %", "1 Jahr", "3 Jahre p.a.", "Volatilität", "Grösse", "Dividendenrendite", "Ausschüttung", "Value Top-10", "Themen"];
+  const cell = v => v == null ? "" : typeof v === "number" ? String(Math.round(v * 10000) / 10000) : `"${String(v).replace(/"/g, '""')}"`;
+  const lines = [head.join(";")].concat(rows.map(r => [r.t, r.n, r.mk, r.dom, r.sc, r.lab, ...FPIL.map(p => r.p ? r.p[p[0]] : null), r.ter, r.r1, r.r3, r.vol, r.aum, r.dy, r.dist === "A" ? "ausschüttend" : "thesaurierend", r.vt, (r.th || []).join(", ")].map(cell).join(";")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" }));
+  a.download = `marktblick_fonds_${new Date().toISOString().slice(0, 10)}.csv`; a.click();
+}
+const C4 = [C_GOLD, C_BLUE, C_ROSE, "#8f86e0"];
+async function compareHTML() {
+  const sel = fcmp().map(t => FUNDS.rows.find(r => r.t === t)).filter(Boolean);
+  if (sel.length < 2) return `<div class="placeholder">Wähle in der Liste unter „Entdecken“ mit dem Kästchen ⇆ zwei bis vier Fonds aus. Danach erscheint hier der Vergleich.</div>`;
+  const series = await Promise.all(sel.map(r => fetch(`f/${encodeURIComponent(r.t)}.json`).then(x => x.ok ? x.json() : null).catch(() => null)));
+  const start = series.filter(Boolean).map(s => cut(s.adj, 1095)[0]?.[0]).filter(Boolean).sort().pop();
+  const lines = sel.map((r, i) => { const s = series[i]; if (!s) return null; const pts = s.adj.filter(p => p[0] >= start); const b = pts[0]?.[1]; return { name: r.t, short: r.t, color: C4[i], pts: pts.map(p => [p[0], p[1] / b * 100]) }; }).filter(Boolean);
+  const row = (label, f) => `<tr><td>${label}</td>${sel.map(r => `<td>${f(r)}</td>`).join("")}</tr>`;
+  // Überschneidung der Top-10
+  const pairs = [];
+  for (let i = 0; i < sel.length; i++) for (let j = i + 1; j < sel.length; j++) {
+    const A = new Map((sel[i].top || []).map(x => [x[0], x])), B = (sel[j].top || []);
+    const common = B.filter(x => A.has(x[0]));
+    const ov = common.reduce((s, x) => s + Math.min(x[2], A.get(x[0])[2]), 0);
+    pairs.push(`<tr><td>${esc(sel[i].t)} ↔ ${esc(sel[j].t)}</td><td style="text-align:right">${(sel[i].top || []).length && B.length ? fpct(ov, 1) : "–"}</td><td style="text-align:left">${common.map(x => esc(x[1] || x[0])).join(", ") || "keine gemeinsamen Top-10-Positionen"}</td></tr>`);
+  }
+  setTimeout(() => wireCharts(), 0);
+  return `<table class="cmp"><thead><tr><th></th>${sel.map((r, i) => `<th><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${C4[i]};margin-right:6px"></span><a href="#f/${encodeURIComponent(r.t)}" style="text-decoration:none">${esc(r.t)}</a><div class="hint" style="font-weight:400">${esc(r.n)}</div></th>`).join("")}</tr></thead><tbody>
+    ${row("Punktzahl", r => fbadge(r))}
+    ${FPIL.map(p => row(`${p[1]} (max. ${p[2]})`, r => r.p && r.p[p[0]] != null ? r.p[p[0]] : "–")).join("")}
+    ${row("Gebühr", r => r.ter == null ? "–" : r.ter.toFixed(2) + "%")}
+    ${row("Letztes Jahr", r => fpct(r.r1, 1, true))}
+    ${row("3 Jahre p.a.", r => fpct(r.r3, 1, true))}
+    ${row("Schwankung p.a.", r => fpct(r.vol, 1))}
+    ${row("Grösse", r => fsize(r.aum))}
+    ${row("Dividende", r => r.dist === "T" ? "thesaurierend" : `${fpct(r.dy, 2)} · ${r.freq || ""}`)}
+    ${row("Value Top-10", r => r.vt == null ? "–" : r.vt)}
+    ${row("Alter", r => r.age == null ? "–" : r.age.toFixed(0) + " J.")}
+    ${row("Domizil", r => esc(r.dom || "–"))}</tbody></table>
+    <h2 class="plain">Wertentwicklung, 3 Jahre (Start = 100, inkl. Dividenden)</h2>
+    <div class="legend" style="margin-top:12px">${lines.map(l => `<span><i style="background:${l.color}"></i>${esc(l.name)}</span>`).join("")}</div>
+    ${lines.length >= 2 ? lineChart({ title: "Vergleich", series: lines, fmt: v => v.toFixed(1), labels: true, w: 900, h: 300 }) : ""}
+    <h2 class="plain">Überschneidung der grössten Positionen</h2>
+    <p class="hint">Summe der kleineren Gewichte aller gemeinsamen Top-10-Positionen. Je höher, desto mehr kaufst du mit beiden Fonds dasselbe.</p>
+    <table class="cmp"><tbody>${pairs.join("")}</tbody></table>`;
+}
+PAGES.funds = async function () {
+  await Promise.all([loadFunds(), loadStocks().catch(() => null)]);
+  if (!FUNDS.rows.length) return `<div class="page"><p class="eyebrow">Funds</p><h1>Finde einen Fonds</h1><div class="placeholder">Noch keine Daten. Der Funds-Tab wird beim nächsten Lauf des Workflows aufgebaut.</div></div>`;
+  const counts = {}; FUNDS.rows.forEach(r => (r.th || []).forEach(t => counts[t] = (counts[t] || 0) + 1));
+  const groups = {}; FUNDS.themes.forEach(([g, n]) => (groups[g] = groups[g] || []).push(n));
+  const tabs = `<div class="ff-tabs" id="ffTabs">${[["discover", "Entdecken"], ["compare", `Vergleichen (${fcmp().length})`], ["watch", `Watchlist (${fwatch().length})`]].map(([v, l]) => `<button data-v="${v}" class="${FS.view === v ? "on" : ""}">${l}</button>`).join("")}</div>`;
+  setTimeout(() => {
+    document.querySelectorAll("#ffTabs button").forEach(b => b.onclick = () => { FS.view = b.dataset.v; FS.page = 0; render(); });
+    if (FS.view === "compare") { cmpBar(); return; }
+    const q = document.getElementById("ffQ"); if (q) { q.value = FS.q; q.oninput = () => { FS.q = q.value; FS.page = 0; fundsTable(); }; }
+    document.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { FS.theme = FS.theme === b.dataset.th ? null : b.dataset.th; FS.page = 0; if (["Dividende", "Dividendenwachstum"].includes(FS.theme)) FS.sort = "D"; render.keepScroll = true; render().then(() => { render.keepScroll = false; document.getElementById("ffTable")?.scrollIntoView({ block: "start" }); }); });
+    document.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => { FS.mk = b.dataset.mk; FS.page = 0; document.querySelectorAll("[data-mk]").forEach(x => x.classList.toggle("on", x === b)); fundsTable(); });
+    document.querySelectorAll("[data-so]").forEach(b => b.onclick = () => { FS.sort = b.dataset.so; FS.page = 0; document.querySelectorAll("[data-so]").forEach(x => x.classList.toggle("on", x === b)); fundsTable(); });
+    const lev = document.getElementById("ffLev"); if (lev) lev.onchange = () => { FS.lev = lev.checked; FS.page = 0; fundsTable(); };
+    const csv = document.getElementById("ffCsv"); if (csv) csv.onclick = fundsCSV;
+    const clr = document.getElementById("ffClr"); if (clr) clr.onclick = () => { FS.theme = null; FS.q = ""; render(); };
+    fundsTable();
+  }, 0);
+  const gen = FUNDS.generated ? new Date(FUNDS.generated).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
+  if (FS.view === "compare") return `<div class="page" style="max-width:1240px"><p class="eyebrow">Funds</p>${tabs}<h1>Fonds vergleichen</h1>${await compareHTML()}</div>`;
+  const listControls = `
+    <div class="ff-bar"><b style="color:var(--text)">${FS.view === "watch" ? "Deine Watchlist" : FS.theme ? esc(FS.theme) : "Alle Fonds"}</b>${FS.theme || FS.q ? `<button class="lnk" id="ffClr">× Auswahl aufheben</button>` : ""}
+      <label style="margin-left:6px"><input type="checkbox" id="ffLev" ${FS.lev ? "checked" : ""}> gehebelte und inverse einbeziehen</label><span style="margin-left:auto" class="count" id="ffCount"></span></div>
+    <div class="ff-bar">Börse: ${MKS.map(([k, l]) => `<button class="lnk ${FS.mk === k ? "on" : ""}" data-mk="${k}">${l}</button>`).join("")}</div>
+    <div class="ff-bar">Sortieren: ${FSORTS.map(([k, l]) => `<button class="lnk ${FS.sort === k ? "on" : ""}" data-so="${k}">${l}</button>`).join("")}<button class="btn-small" id="ffCsv" style="margin-left:auto">⬇ CSV exportieren</button></div>
+    <div class="st-wrap" id="ffTable"></div><div class="pager" id="ffPager"></div>`;
+  if (FS.view === "watch") return `<div class="page" style="max-width:1240px"><p class="eyebrow">Funds</p>${tabs}<h1>Watchlist</h1><p class="lede">Deine gemerkten Fonds. Mit dem Stern ☆ fügst du Fonds hinzu.</p>${listControls}</div>`;
+  return `<div class="page" style="max-width:1240px">
+    <p class="eyebrow">Funds</p>${tabs}
+    <h1>Finde einen Fonds</h1>
+    <div class="ff-search">${icon("search")}<input id="ffQ" placeholder='Ticker, Fondsname oder Thema, z. B. „Goldminen“, „VWRL“, „S&amp;P 500“' autocomplete="off"></div>
+    <div class="ff-grid">${["Stil", "Themen", "Einkommen", "Märkte"].map(g => `<div><h4>${g}</h4>${(groups[g] || []).filter(n => counts[n]).map(n => `<button data-th="${esc(n)}" class="${FS.theme === n ? "on" : ""}">${esc(n)}<small>${counts[n]}</small></button>`).join("")}</div>`).join("")}</div>
+    ${listControls}
+    <div class="howto"><h3>So entsteht die Fonds-Punktzahl</h3>
+      <dl>${FPIL.map(p => `<dt>${p[1]} · ${p[2]} Punkte</dt><dd>${p[3]}</dd>`).join("")}
+      <dt>Stufen</dt><dd>ab 85 Hervorragend · ab 70 Gut · ab 50 Solide · darunter Schwach. Fehlt eine Säule (z. B. Dividende bei thesaurierenden Fonds), wird auf die übrigen umgerechnet.</dd>
+      <dt>Value Top-10</dt><dd>Zählt nicht zur Punktzahl. Zeigt, wie die grössten Positionen nach deinen Value-Kriterien abschneiden.</dd></dl>
+      <p class="hint" style="margin-bottom:0">Daten vom ${gen}. Gebühr, Grösse und Positionen werden im Wechsel aktualisiert (jeder Fonds etwa einmal pro Woche). Keine Anlageberatung.</p></div>
+  </div>`;
+};
+PAGES.fund = async function (t) {
+  await Promise.all([loadFunds(), loadStocks().catch(() => null)]);
+  const r = FUNDS.rows.find(x => x.t === t);
+  if (!r) return `<div class="page"><a class="back" href="#funds">${icon("back")} Funds</a><h1>${esc(t)}</h1><div class="empty">Dieser Fonds ist nicht in unseren Daten.</div></div>`;
+  let s = null; try { const x = await fetch(`f/${encodeURIComponent(t)}.json`); if (x.ok) s = await x.json(); } catch (e) {}
+  const inCmp = fcmp().includes(t), inW = fwatch().includes(t);
+  setTimeout(() => {
+    wireCharts();
+    document.getElementById("fCmp").onclick = () => { toggleList("fcmp", t, 4); render(); };
+    document.getElementById("fW").onclick = () => { toggleList("fwatch", t); render(); };
+    document.querySelectorAll("#fRange button").forEach(b => b.onclick = () => {
+      document.querySelectorAll("#fRange button").forEach(x => x.classList.toggle("on", x === b));
+      const tg = document.getElementById("fChart"); tg.innerHTML = lineChart({ title: "Kurs", series: [{ name: "Kurs", pts: cut(s.adj, +b.dataset.d) }], fmt: v => v.toFixed(2), peak: true, refLast: true, w: 900, h: 260 }); wireCharts(tg);
+    });
+  }, 0);
+  const sc = STOCKS ? new Map(STOCKS.rows.map(x => [x.t, x])) : new Map();
+  const facts = [["Gebühr (TER)", r.ter == null ? "–" : r.ter.toFixed(2) + "% pro Jahr"], ["Grösse", fsize(r.aum)], ["Alter", r.age == null ? "–" : r.age.toFixed(1) + " Jahre"],
+    ["Letztes Jahr", fpct(r.r1, 1, true)], ["3 Jahre p.a.", fpct(r.r3, 1, true)], ["Schwankung p.a.", fpct(r.vol, 1)],
+    ["Ausschüttung", r.dist === "A" ? `ausschüttend, ${r.freq || ""}` : "thesaurierend"], ["Domizil", r.dom || "–"], ["Börse", ({ US: "USA", CH: "SIX Schweiz", EU: "Europa", UK: "London" })[r.mk] || r.mk],
+    ["Kategorie", r.cat || "–"], ["Anbieter", r.fam || "–"], ["Letzter Kurs", r.px == null ? "–" : `${r.px.toFixed(2)} ${esc(r.cur || "")} (${dShort(r.pxd)})`]];
+  const div = r.dist === "A" ? `<h2 class="plain">Dividende</h2><div class="vgrid">
+      <div>Rendite, 12 Monate<b>${fpct(r.dy, 2)}</b></div><div>Wachstum p.a., 5 Jahre<b>${fpct(r.g5, 1, true)}</b></div>
+      <div>Kürzungen in 10 Jahren<b>${r.cuts == null ? "–" : r.cuts}</b></div><div>Kurs ohne Dividenden, 5 Jahre<b>${fpct(r.sub5, 1, true)}</b></div></div>
+      <p class="hint">Das Domizil (${esc(r.dom || "unbekannt")}) beeinflusst, wie viel Quellensteuer auf die Dividenden anfällt und was du zurückfordern kannst. Was für dich steuerlich besser ist, klärst du am besten mit deiner Bank oder einer Steuerberatung.</p>` : "";
+  const top = (r.top || []).length ? `<h2 class="plain">Die 10 grössten Positionen</h2><table class="rec"><thead><tr><th>Position</th><th class="num">Gewicht</th><th class="num">Value-Punktzahl</th></tr></thead><tbody>
+      ${r.top.map(x => { const k = x[0].toUpperCase().replace(".", "-"), st = sc.get(k); return `<tr><td>${st ? `<a class="tk" style="font-size:16px" href="#t/${encodeURIComponent(k)}">${esc(k)}</a> ` : `<b>${esc(x[0])}</b> `}<span class="hint">${esc(x[1])}</span></td><td class="num">${fpct(x[2], 2)}</td><td class="num">${st && st.sc != null ? pillHTML(st.sc) : "–"}</td></tr>`; }).join("")}</tbody></table>
+      ${r.vt != null ? `<p class="hint">Gewichtete Value-Punktzahl dieser Positionen: <b>${r.vt}</b>, sie decken ${Math.round(r.vtc * 100)} % des Fonds ab.</p>` : ""}` : "";
+  return `<div class="page">
+    <a class="back" href="#funds">${icon("back")} Funds</a>
+    <p class="eyebrow">Fonds${r.lev ? " · gehebelt/invers" : ""}</p>
+    <h1>${esc(r.t)}</h1><p class="lede" style="margin-bottom:14px">${esc(r.n)}</p>
+    <button class="btn-small ${inCmp ? "on" : ""}" id="fCmp">${inCmp ? "Im Vergleich ✓" : "⇆ Zum Vergleich"}</button> <button class="btn-small ${inW ? "on" : ""}" id="fW">${inW ? "In der Watchlist ★" : "☆ Watchlist"}</button>
+    <div class="vcard"><div class="top">${fbadge(r)}<div><div class="kicker">Fonds-Punktzahl</div><div class="hint">${(r.th || []).map(esc).join(" · ") || "ohne Thema"}${r.upd ? ` · Details vom ${dShort(r.upd)}` : " · Details folgen"}</div></div>
+      <div class="pills">${FPIL.map(p => `<div title="${esc(p[3])}"><div class="hint" style="font-size:12px;text-align:center">${p[1]}</div>${r.p[p[0]] == null ? `<div class="pb na"><b>–</b><div class="bar"></div></div>` : `<div class="pb"><b>${r.p[p[0]]}</b><div class="bar"><i style="width:${r.p[p[0]] / p[2] * 100}%;background:${r.p[p[0]] / p[2] >= 0.7 ? "#3fb57a" : r.p[p[0]] / p[2] >= 0.4 ? "#c9a03a" : "#d0675d"}"></i></div></div>`}</div>`).join("")}</div></div>
+      ${(r.w || []).length ? `<ul class="warnl">${r.w.map(x => `<li>⚠ ${esc(x)}</li>`).join("")}</ul>` : ""}
+      <div class="vgrid">${facts.map(([a, b]) => `<div>${a}<b>${esc(b)}</b></div>`).join("")}</div></div>
+    ${s ? `<h2 class="plain">Kursverlauf inkl. Dividenden</h2><div class="toggle" id="fRange" style="margin-top:14px">${[["1J", 365], ["3J", 1095], ["5J", 1830]].map(([l, d], i) => `<button data-d="${d}" class="${i === 1 ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div id="fChart">${lineChart({ title: "Kurs", series: [{ name: "Kurs", pts: cut(s.adj, 1095) }], fmt: v => v.toFixed(2), peak: true, refLast: true, w: 900, h: 260 })}</div>` : ""}
+    ${div}${top}
+  </div>`;
+};
 function goldChart(pts, r, fmt) {
   return lineChart({ title: "Preis", series: [{ name: "Preis", pts: cut(pts, { "3M": 92, "1J": 365, "5J": 1830 }[r]) }], fmt, peak: true, refLast: true });
 }
@@ -1342,7 +1566,7 @@ function goldChart(pts, r, fmt) {
 async function render() {
   const hash = decodeURIComponent(location.hash.replace(/^#/, "")) || "home";
   const [sec, arg] = hash.split("/");
-  const active = sec === "t" || sec === "p" ? "insiders" : sec === "news" ? "home" : sec;
+  const active = sec === "t" || sec === "p" ? "insiders" : sec === "f" ? "funds" : sec === "news" ? "home" : sec;
   document.querySelectorAll(".nav a").forEach(a => a.classList.toggle("active", a.dataset.id === active));
   document.body.classList.remove("nav-open");
   const main = document.getElementById("main");
@@ -1358,13 +1582,16 @@ async function render() {
     else if (sec === "metals") html = await PAGES.metals(arg);
     else if (sec === "news") html = await PAGES.news();
     else if (sec === "stocks") html = await PAGES.stocks();
-    else if (["funds", "research", "support"].includes(sec)) html = PAGES.placeholder(sec);
+    else if (sec === "funds") html = await PAGES.funds();
+    else if (sec === "f" && arg) html = await PAGES.fund(arg.toUpperCase());
+    else if (["research", "support"].includes(sec)) html = PAGES.placeholder(sec);
     else html = PAGES.notfound();
   } catch (e) {
     console.error(e);
     html = `<div class="page"><h1>Fehler</h1><p class="hint">Die Daten konnten nicht geladen werden. Bitte Seite neu laden.</p></div>`;
   }
   main.innerHTML = html;
+  if (!location.hash.startsWith("#funds")) { const cb = document.getElementById("cmpBar"); if (cb) cb.remove(); }
   if (sec === "home" || (sec === "insiders" && !arg)) refreshYourNames();
   if (!render.keepScroll) window.scrollTo(0, 0);
 }
