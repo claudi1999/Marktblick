@@ -1,0 +1,33 @@
+# Schweizer und europäische ETFs (UCITS), die Marktblick zusätzlich zu allen US-ETFs bewertet.
+# Eine Zeile pro ETF:  YAHOO-TICKER  DOMIZIL  # Name
+# Domizil: IE = Irland, LU = Luxemburg, CH = Schweiz, DE = Deutschland, FR = Frankreich
+# Börsenkürzel bei Yahoo: .SW = SIX Swiss Exchange, .L = London, .DE = Xetra, .AS = Amsterdam
+# Du kannst jederzeit Zeilen ergänzen. Stimmt ein Ticker nicht, wird er einfach übersprungen.
+
+# --- SIX Swiss Exchange ---
+CSSPX.SW   IE   # iShares Core S&P 500 UCITS ETF
+CSNDX.SW   IE   # iShares Nasdaq 100 UCITS ETF
+VWRL.SW    IE   # Vanguard FTSE All-World UCITS ETF (ausschüttend)
+EIMI.SW    IE   # iShares Core MSCI EM IMI UCITS ETF
+CHSPI.SW   CH   # iShares Core SPI (CH)
+CSSMI.SW   CH   # iShares SMI (CH)
+CHDVD.SW   CH   # iShares Swiss Dividend (CH)
+SPICHA.SW  CH   # UBS ETF (CH) SPI
+ZGLD.SW    CH   # ZKB Gold ETF
+ZSIL.SW    CH   # ZKB Silver ETF
+
+# --- Xetra ---
+EUNL.DE    IE   # iShares Core MSCI World UCITS ETF
+VWCE.DE    IE   # Vanguard FTSE All-World UCITS ETF (thesaurierend)
+SXR8.DE    IE   # iShares Core S&P 500 UCITS ETF
+IS3N.DE    IE   # iShares Core MSCI EM IMI UCITS ETF
+XDWD.DE    IE   # Xtrackers MSCI World UCITS ETF
+SPPW.DE    IE   # SPDR MSCI World UCITS ETF
+
+# --- London / Amsterdam ---
+VUSA.L     IE   # Vanguard S&P 500 UCITS ETF (ausschüttend)
+VWRL.L     IE   # Vanguard FTSE All-World UCITS ETF (ausschüttend)
+CSPX.L     IE   # iShares Core S&P 500 UCITS ETF
+SWDA.L     IE   # iShares Core MSCI World UCITS ETF
+ISF.L      IE   # iShares Core FTSE 100 UCITS ETF
+IWDA.AS    IE   # iShares Core MSCI World UCITS ETF
