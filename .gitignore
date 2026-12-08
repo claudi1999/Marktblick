@@ -10,3 +10,5 @@ value/text/
 value/sec_user_agent.txt
 value/charts/*.png
 value/charts/*_dashboard.html
+value/report/_cache/
+value/report/*/_browserprofil/

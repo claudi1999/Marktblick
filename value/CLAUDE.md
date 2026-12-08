@@ -37,6 +37,13 @@ weitere Agenten-Dateien (z. B. `_bilanz.csv`, `_owner_earnings.csv`, `_geschaeft
 als Tiefenanalyse: Marktblick nimmt dann diese Dateien statt der SEC-Daten. Nach einer Analyse die Dateien
 mit GitHub Desktop committen und pushen. `berichte/` und `text/` werden nicht hochgeladen.
 
+## Research-Berichte
+- `/report <Thema>` erstellt einen Marktblick-Research-Bericht (PDF) nach `report/BAUPLAN.md`:
+  Plan abstimmen -> `scripts/report_daten.py` (Zahlen aus der Marktblick-Website) -> report-recherche ->
+  report-analyst -> report-faktencheck -> `scripts/report_pdf.py` (PDF nach `../research/Research-Reports/`).
+- Entwuerfe liegen in `report/<JJJJ-MM-TT>-<kurzname>/` (daten.md, recherche.md, bericht.md, bericht.html).
+- Absender ist immer "Marktblick Research"; keine Texte, Logos oder Werbung anderer Anbieter uebernehmen.
+
 ## Regeln
 - Niemals Zahlen schaetzen oder erfinden. Jede Zahl braucht eine Quelle (Datei + Seite).
   SEC-Daten von `scripts/sec_daten.py` gelten als Quelle ("SEC 10-K eingereicht ... (XBRL)").
