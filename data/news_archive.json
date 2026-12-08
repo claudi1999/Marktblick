@@ -1,6 +1,111 @@
 {
 "2026-12-08": [
 {
+"title": "'Apologize, apologize' — a fiery Cramer on Jensen Huang's misstep with senators",
+"summary": "CNBC's Jim Cramer on Tuesday unloaded on Jensen Huang over how he conducted himself during last week's Senate testimony.",
+"link": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
+"source": "CNBC",
+"time": "2026-12-08T18:54+00:00"
+},
+{
+"title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+"summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+"link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+"source": "CNBC",
+"time": "2026-12-08T18:47+00:00"
+},
+{
+"title": "Anthropic restricts Claude AI models from being used to break cryptography",
+"summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+"link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+"source": "CNBC",
+"time": "2026-12-08T18:46+00:00"
+},
+{
+"title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+"summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+"link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T18:44+00:00"
+},
+{
+"title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+"summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+"link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+"source": "CNBC",
+"time": "2026-12-08T18:44+00:00"
+},
+{
+"title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+"summary": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
+"link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+"source": "CNBC",
+"time": "2026-12-08T18:33+00:00"
+},
+{
+"title": "The right — and wrong — reasons to buy value stocks in 2027",
+"summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn’t mean much for what’ll happen next year.",
+"link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T18:30+00:00"
+},
+{
+"title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+"summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+"link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T18:30+00:00"
+},
+{
+"title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+"summary": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
+"link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T18:29+00:00"
+},
+{
+"title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
+"summary": "Follow along as CNBC covers the biggest stock moves of the day.",
+"link": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+"source": "CNBC",
+"time": "2026-12-08T18:04+00:00"
+},
+{
+"title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+"summary": "“He was with a man in a black suit, asking her to sign a document.”",
+"link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T18:00+00:00"
+},
+{
+"title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+"summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
+"link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T17:56+00:00"
+},
+{
+"title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
+"summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+"link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T17:48+00:00"
+},
+{
+"title": "Why the risks for a government shutdown this week are rising in Washington",
+"summary": "The chances of a government shutdown beginning this weekend are on the rise, meaning Americans could face travel disruptions, shuttered national parks and delays in getting benefits.",
+"link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T17:30+00:00"
+},
+{
+"title": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
+"summary": "AT&T’s broadband stumble has sent shares of Charter and Comcast surging.",
+"link": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-08T17:19+00:00"
+},
+{
 "title": "Treasury yields little changed ahead of Fed’s December meeting",
 "summary": "Yields on U.S. Treasurys were little changed on Tuesday.",
 "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
