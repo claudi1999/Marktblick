@@ -1,0 +1,12 @@
+jahr,zinsaufwand,aktivierte_zinsen,zinsertrag,gezahlte_zinsen,finanzschulden_kurz,finanzschulden_lang,leasingverbindlichkeiten,fluessige_mittel,kurzfristige_finanzanlagen,leasing_abschreibungen,umlaufvermoegen,vorraete,kurzfristige_verbindlichkeiten,aufnahme_finanzschulden,rueckzahlung_finanzschulden,quelle
+2015,,,,,,,,543.3,348.074,,1270.543,83.868,678.67,,,SEC 10-K eingereicht 2018-02-26 (XBRL)
+2016,,,,,,,,709,376.522,,1538.716,106.887,829.44,,,SEC 10-K eingereicht 2019-02-27 (XBRL)
+2017,,,,,,,,811,440.3,,1716.8,77.3,1027.2,,,SEC 10-K eingereicht 2020-02-26 (XBRL)
+2018,,,,,,,,1112.4,537.2,,2220.9,90,1256.4,,,SEC 10-K eingereicht 2021-02-19 (XBRL)
+2019,0,,,,,,46.1,1222.5,843.1,,2769,117.9,1455.8,0,,SEC 10-K eingereicht 2022-02-25 (XBRL)
+2020,0,,,,,0,53.1,1061.8,775.5,,2740.4,139.8,1829.5,0,,SEC 10-K eingereicht 2023-02-24 (XBRL)
+2021,14.9,,,8.4,,988.4,66.8,1319.1,,,3600.6,175.8,2318.1,989.4,,SEC 10-K eingereicht 2024-02-26 (XBRL)
+2022,18,,,16,,990.4,95.7,1682.9,,,3810.4,264.6,3078.4,0,,SEC 10-K eingereicht 2025-02-21 (XBRL)
+2023,21,,,16,,992.3,79.1,1397.9,,,4428.3,484.8,3719,0,,SEC 10-K eingereicht 2026-02-25 (XBRL)
+2024,20,,,16,0,994.3,79.1,2875.9,,,5971.5,315.5,4060.7,,,SEC 10-K eingereicht 2026-02-25 (XBRL)
+2025,20.1,,,16,499.7,496.6,65.5,2495.3,,,5900.2,399.5,5034,,,SEC 10-K eingereicht 2026-02-25 (XBRL)
