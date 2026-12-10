@@ -1,0 +1,3 @@
+# aktien: ausstehende Aktien per 31.12.2025 (743 Mio.) lt. daten/FTNT.csv (SEC 10-K eingereicht 2026-02-25, XBRL); Rueckkaeufe laufen, aktuelle Zahl kann abweichen
+datum,kurs,aktien,boersenwert,waehrung,quelle
+2026-12-08,184.56,743,,USD,https://investor.fortinet.com/stock-information (Nasdaq-Schluss 08.12.2026; bestaetigt durch https://www.morningstar.com/stocks/xnas/ftnt/quote)
