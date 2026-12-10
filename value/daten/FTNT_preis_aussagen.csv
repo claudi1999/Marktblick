@@ -1,0 +1,16 @@
+jahr,thema,richtung,aussage,quelle
+2022,preiserhoehung,positiv,"Produktumsatz +42 % u. a. durch Aenderungen im Preismodell bzw. Preismassnahmen; Service-Umsatz +26 % auch durch erste Effekte von Preismassnahmen.",Fortinet_AR_2023.txt S.58 und S.68
+2022,kostenweitergabe,positiv,"Produkt-Bruttomarge stieg um 0,1 Pp. auf 61,2 %, weil hoehere Durchschnittspreise die hoeheren Expresszuschlaege und Bauteilkosten aus Lieferengpaessen ausglichen.",Fortinet_AR_2023.txt S.62 und S.69
+2022,kostenweitergabe,neutral,"Bruttomarge schwankte quartalsweise mit dem Timing von Lieferanten-Kostenerhoehungen und eigenen Listenpreiserhoehungen; 2022 ungewoehnlich hohe Expresszuschlaege und Frachtkosten.",Fortinet_AR_2023.txt S.71
+2022,preiserhoehung,negativ,"Risiko: Produktpreiserhoehungen zur Abfederung niedrigerer Margen koennten von Kunden nicht akzeptiert werden.",Fortinet_AR_2023.txt S.4
+2022,sonstiges,neutral,"Kunden ziehen Bestellungen vor angekuendigten Listenpreiserhoehungen vor (Vorzieheffekte verzerren Mengen).",Fortinet_AR_2023.txt S.18
+2023,preiserhoehung,positiv,"Service-Bruttomarge +0,9 Pp. auf 86,0 %, vor allem dank Preismassnahmen frueherer Perioden.",Fortinet_AR_2024.txt S.65
+2023,preiserhoehung,neutral,"Produktumsatz nur +8 % (nach +42 %), beeinflusst durch fruehere Preismassnahmen, Lieferkettenentspannung, Auftragsbestand und schwaechere Konjunktur.",Fortinet_AR_2024.txt S.55 und S.64
+2023,preisdruck,negativ,"Risikofaktoren erstmals: Fortinet hat kuerzlich Preissenkungen vorgenommen; zunehmender Wettbewerb fuehrt zu steigendem Preisdruck.",Fortinet_AR_2024.txt S.29
+2024,preisdruck,negativ,"Im ersten Quartal 2024 wurden die Listenpreise ausgewaehlter Produkte gesenkt; reduzierte Preise belasteten die Produkt-Bruttomarge.",Fortinet_AR_2025.txt S.69-70
+2024,sonstiges,neutral,"Produkt-Bruttomarge trotzdem +5,4 Pp. auf 65,8 % durch geringere Lagerabwertungen, Expresszuschlaege und Fracht sowie mehr Software; Gesamt-Bruttomarge 80,6 % (+3,9 Pp.) v. a. durch Mix-Verschiebung zu Services.",Fortinet_AR_2025.txt S.59 und S.69
+2024,sonstiges,neutral,"Produktumsatz -1 % gegenueber Vorjahr nach Abbau des Auftragsbestands 2023.",Fortinet_AR_2025.txt S.59-60
+2025,preiserhoehung,neutral,"Wegen Speicherchip-Knappheit (KI-Ausbau) fuehrt Fortinet Preiserhoehungen ein; ob sie die hoeheren Hardwarekosten ausgleichen, haengt von Timing und Marktakzeptanz ab, sonst sinkt die Produktmarge.",Fortinet_AR_2026.txt S.62-63
+2025,preiserhoehung,negativ,"Management warnt, dass die Preiserhoehungen die Nachfrage nach Produkten daempfen und zu Margendruck fuehren koennen.",Fortinet_AR_2026.txt S.63
+2025,wettbewerb,negativ,"Groessere Wettbewerber mit breiterem Angebot koennen Preise konkurrierender Produkte senken oder buendeln; erwarteter zunehmender Preisdruck.",Fortinet_AR_2026.txt S.36
+2025,marke_premium,positiv,"Bruttomarge stabil bei 80,5 % (Produkt 67,3 %, Service 86,8 %) bei Umsatz +14 % und Produktumsatz +16 %.",Fortinet_AR_2026.txt S.61 und S.72

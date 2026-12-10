@@ -1,0 +1,42 @@
+{
+  "stichtag": 2025,
+  "zinsen_im_operativen_cf": true,
+  "quelle_zinsen": "US GAAP: bezahlte Zinsen sind im operativen Cashflow enthalten; die Geldflussrechnung (Fortinet_AR_2026 S. 85) zeigt keine separate Zeile, der Anhang nennt 16,0 Mio. USD bezahlte Zinsen auf die Senior Notes (Fortinet_AR_2026 S. 104). Im Finanzierungs-Cashflow keine Zinszahlungen.",
+  "branche_typ": "normal",
+  "branche_begruendung": "Cybersecurity-Hersteller (Hardware-Appliances plus Abo-/Servicegeschaeft) mit stabil positiven Gewinnen und hohem operativem Cashflow (2.590,6 Mio. USD 2025, Fortinet_AR_2026 S. 85); keine Finanzsparte. Leichte Saisonalitaet (Q4 stark, S. 74), aber nicht zyklisch im Sinne der Kategorie.",
+  "faelligkeiten": [
+    {"jahr": "2026", "betrag": 500.0, "quelle": "Fortinet_AR_2026 S. 104 (2026 Senior Notes, faellig 15.03.2026)"},
+    {"jahr": "2027", "betrag": 0, "quelle": "Fortinet_AR_2026 S. 104"},
+    {"jahr": "2028", "betrag": 0, "quelle": "Fortinet_AR_2026 S. 104"},
+    {"jahr": "2029", "betrag": 0, "quelle": "Fortinet_AR_2026 S. 104"},
+    {"jahr": "2030", "betrag": 0, "quelle": "Fortinet_AR_2026 S. 104"},
+    {"jahr": "2031+", "betrag": 500.0, "quelle": "Fortinet_AR_2026 S. 104 (2031 Senior Notes, faellig 15.03.2031)"}
+  ],
+  "zinsstruktur": {"fix_anteil": 100, "variabel_anteil": 0, "nach_absicherung": false,
+                   "absicherung": "Keine Zinsabsicherung genannt; beide Anleihen festverzinslich (1,0 % und 2,2 % Kupon). Derivate nur fuer Waehrung (CAD-Termingeschaefte, S. 77).",
+                   "quelle": "Fortinet_AR_2026 S. 104, S. 77"},
+  "durchschnittszins": null,
+  "instrumente": [
+    {"name": "2026 Senior Notes", "betrag": 500.0, "zins": 1.0, "faellig": "2026-03-15", "art": "fix", "quelle": "Fortinet_AR_2026 S. 104 (Effektivzins 1,3 %; unbesichert; als kurzfristig ausgewiesen 499,7, S. 81)"},
+    {"name": "2031 Senior Notes", "betrag": 500.0, "zins": 2.2, "faellig": "2031-03-15", "art": "fix", "quelle": "Fortinet_AR_2026 S. 104 (Effektivzins 2,3 %; Buchwert 496,6, S. 81; ohne Make-Whole kuendbar ab 15.12.2030)"}
+  ],
+  "refinanzierungszins": {"wert": 4.8, "begruendung": "Einschaetzung: Seit 2021 keine neue Anleihe begeben; der Bericht nennt keinen aktuellen Marktzins. Der Marktwert der Notes von 950,1 Mio. USD fuer 1.000 Mio. Nominal (S. 104) zeigt, dass Marktrenditen ueber den Kupons liegen. Annahme ca. 4,5-5 % fuer eine neue 5-10-jaehrige Investment-Grade-Anleihe. Laut Bericht soll die 2026-Anleihe aus vorhandener Liquiditaet getilgt werden (S. 75-76), eine Refinanzierung ist also nicht geplant.", "quelle": "Einschaetzung"},
+  "covenants": [],
+  "rating": [],
+  "kreditlinien": {"betrag": 0, "genutzt": 0, "laufzeit": null, "quelle": "Fortinet_AR_2026: keine Kreditlinie/Revolving Credit Facility erwaehnt (Suche nach 'credit facility', 'revolving', 'line of credit' ohne Treffer); Liquiditaet stuetzt sich auf Cash, Anlagen und operativen Cashflow (S. 75-76)"},
+  "gebundenes_cash": [
+    {"beschreibung": "Cash, Cash-Aequivalente und Anlagen bei auslaendischen Tochtergesellschaften (keine Beschraenkung genannt, nur Information)", "betrag": 266.9, "quelle": "Fortinet_AR_2026 S. 76"}
+  ],
+  "klumpen": [
+    {"beschreibung": "Nur zwei Anleihen von je 500 Mio. USD; 50 % der Finanzschulden (2026 Senior Notes) faellig am 15.03.2026, Tilgung aus eigener Liquiditaet geplant. Liquiditaet 3.922,2 Mio. USD deckt das um ein Vielfaches.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 74, S. 75-76, S. 104"},
+    {"beschreibung": "Keine Bankkreditlinie als Reserve – Liquiditaet haengt allein an Cash/Anlagen und operativem Cashflow (Einschaetzung: bei Nettocash-Position unkritisch).", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 75-76; Einschaetzung"},
+    {"beschreibung": "Hohe Aktienrueckkaeufe (2.289,8 Mio. USD 2025, weitere 470,5 Mio. bis Feb. 2026) verbrauchen den Grossteil des freien Cashflows; Cash sank 2025 um 380,6 Mio. USD.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 75, S. 85"}
+  ],
+  "weitere_risiken": [
+    {"beschreibung": "Change of Control: Bei Kontrollwechsel mit gleichzeitiger Rating-Herabstufung der Notes muss Fortinet die Notes vor Faelligkeit zurueckkaufen.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 25"},
+    {"beschreibung": "Nicht-finanzielle Covenants in den Anleihebedingungen; bei Verletzung ohne Waiver kann die Schuld faellig gestellt werden (S. 24-25). Laut Anhang keine Financial Covenants.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 24-25, S. 104"},
+    {"beschreibung": "Unbedingte Abnahmeverpflichtungen fuer Vorraete bei Auftragsfertigern 810,6 Mio. USD (davon 720,9 Mio. 2026) plus 118,3 Mio. sonstige langfristige Verpflichtungen – schuldaehnliche Zahlungsverpflichtungen ausserhalb der Bilanz.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 75, S. 104"},
+    {"beschreibung": "Working Capital nur 866,2 Mio. USD (Vorjahr 1.910,8), weil kurzfristige Verbindlichkeiten von 3.636,0 Mio. USD abgegrenzten Umsatzerloesen (Deferred Revenue) dominiert werden – keine Geldschuld, sondern Leistungsverpflichtung.", "stufe": "gering", "quelle": "Fortinet_AR_2026 S. 74, S. 81"}
+  ],
+  "notizen": "- Finanzschulden 31.12.2025: Nominal 1.000,0 Mio. USD (Buchwert 499,7 kurzfristig + 496,6 langfristig = 996,3; S. 81, S. 104). Leasing (nur Operating Leases) 65,5 Mio. (S. 103); Finance Leases unwesentlich (S. 102).\n- Zinsaufwand 2025 20,1 Mio. (S. 69/82), davon 18,0 Mio. Senior Notes (S. 104); Rest 'sonstige Zinsaufwendungen'. Bezahlte Zinsen 16,0 Mio. (nur Notes, S. 104). Keine aktivierten Zinsen (S. 104).\n- Keine Financial Covenants (S. 104: 'there are no financial covenants with which we must comply'). Keine Kreditlinie genannt. Rating: im 10-K kein Rating genannt, nur 'investment grade debt' (S. 75) -> Liste leer.\n- Liquiditaet 31.12.2025: Cash 2.495,3 + kurzfr. Anlagen 1.087,2 + langfr. Anlagen 339,7 = 3.922,2 Mio. (S. 74). Kurzfr. Anlagen enthalten 98,2 Mio. boersennotierte Aktien (S. 97); in der CSV daher 989,0 (= 1.087,2 - 98,2) als sofort verfuegbare Anlagen. 2021-2024 in der CSV: kurzfr. Anlagen ohne Marketable Equity Securities wie urspruenglich ausgewiesen (AR_2023 S. 80, AR_2024 S. 74, AR_2025 S. 79); im AR_2026 wurden diese umgegliedert (S. 86). Langfristige Anlagen (339,7) nicht in der CSV.\n- Plausibilitaet: Nettoverschuldung 2025 = 996,3 + 65,5 - 2.495,3 = rund -1.434 Mio. (Nettocash), inkl. Anlagen rund -2.860 Mio. Der Bericht weist keine Nettoverschuldung aus.\n- Summe Faelligkeiten 1.000,0 = Nominal; Differenz zum Buchwert 3,7 Mio. unamortisiertes Disagio/Kosten (S. 104).\n- 2026 Senior Notes sollten am 15.03.2026 aus vorhandener Liquiditaet getilgt werden (S. 75-76); der Vollzug ist im vorliegenden Bericht (Stichtag 31.12.2025) noch nicht belegt.\n- Fair Value der Notes 950,1 Mio. inkl. Stueckzinsen (S. 104).\n- Saisonalitaet: Q4 mit hoeheren Billings (S. 74); Cash am Stichtag dadurch tendenziell hoch – keine Unterjahresangabe im Bericht.\n- CSV 2021: Rueckzahlung 19,5 = Tilgung uebernommener Schulden aus Akquisition; 2020: 4,1 (Fortinet_AR_2023 S. 84). Aufnahme 2021 989,4 = Emission Senior Notes netto.\n- Leasing-Abschreibungen leer: nur Operating Leases nach US GAAP (keine separate ROU-Abschreibung; Operating Lease Expense 51,7 Mio. 2025, S. 102)."
+}

@@ -1,0 +1,14 @@
+jahr,beschreibung,kategorie,betrag,hinzurechnen,testfrage_antwort,sicherheit,quelle
+2020,Amortization of deferred contract costs (aktivierte Vertriebsprovisionen),sonstiges,137.4,nein,"Ja – die Provisionen wurden bar bezahlt; der Abfluss steckt in der Bilanz-Veraenderung der Deferred contract costs im Working Capital, Hinzurechnen waere doppelt",hoch,Fortinet_AR_2023 S. 84
+2021,Amortization of deferred contract costs,sonstiges,175.9,nein,"Ja – bar bezahlte Provisionen, bereits ueber Working Capital (Deferred contract costs) erfasst",hoch,Fortinet_AR_2024 S. 78
+2022,Amortization of deferred contract costs,sonstiges,223.3,nein,"Ja – bar bezahlte Provisionen, bereits ueber Working Capital (Deferred contract costs) erfasst",hoch,Fortinet_AR_2025 S. 83
+2023,Amortization of deferred contract costs,sonstiges,266.3,nein,"Ja – bar bezahlte Provisionen, bereits ueber Working Capital (Deferred contract costs) erfasst",hoch,Fortinet_AR_2026 S. 85
+2024,Amortization of deferred contract costs,sonstiges,293.7,nein,"Ja – bar bezahlte Provisionen, bereits ueber Working Capital (Deferred contract costs) erfasst",hoch,Fortinet_AR_2026 S. 85
+2025,Amortization of deferred contract costs,sonstiges,336.3,nein,"Ja – bar bezahlte Provisionen, bereits ueber Working Capital (Deferred contract costs) erfasst",hoch,Fortinet_AR_2026 S. 85
+2020,Amortisation Agio auf Anleihe-Investments (Amortization of investment premiums),finanzen,1.3,nein,"Ja – das Agio wurde beim Kauf bar bezahlt und wird bei Faelligkeit nicht zurueckgezahlt; echte Minderung des Zinsertrags",mittel,Fortinet_AR_2023 S. 84
+2021,Amortisation Agio auf Anleihe-Investments,finanzen,6.9,nein,"Ja – bar bezahltes Agio, wird nicht zurueckgezahlt",mittel,Fortinet_AR_2024 S. 78
+2022,Amortisation Agio auf Anleihe-Investments,finanzen,4.4,nein,"Ja – bar bezahltes Agio, wird nicht zurueckgezahlt",mittel,Fortinet_AR_2025 S. 83
+2020,KFR-Zeile Other (sonstige zahlungsunwirksame Posten),sonstiges,6.0,nein,"Ja – im Bericht nicht aufgegliedert, kein Nachweis, dass kein Cash-Abfluss/Verlust folgt",niedrig,Fortinet_AR_2023 S. 84
+2021,KFR-Zeile Other (enthaelt u. a. Verluste aus marktgaengigen Wertpapieren),sonstiges,7.9,nein,"Ja – nicht aufgegliedert; Wertpapierverluste werden bereits in _sondereinfluesse bereinigt",niedrig,Fortinet_AR_2024 S. 78
+2022,KFR-Zeile Other (enthaelt u. a. Verluste aus marktgaengigen Wertpapieren),sonstiges,23.6,nein,"Ja – nicht aufgegliedert; Wertpapierverluste werden bereits in _sondereinfluesse bereinigt",niedrig,Fortinet_AR_2025 S. 83
+2023,KFR-Zeile Other (ohne Equity-Verlust Linksys 42.1),sonstiges,18.5,nein,"Ja – nicht aufgegliedert; kein Nachweis fuer reine Buchung ohne Cash-Wirkung",niedrig,Fortinet_AR_2025 S. 83

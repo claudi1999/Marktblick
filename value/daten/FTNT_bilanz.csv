@@ -1,0 +1,128 @@
+jahr,seite,position,betrag,klassifikation,sicherheit,begruendung,quelle
+2021,aktiv,Cash and cash equivalents,1319.1,nicht_operativ,hoch,Zinsertrag in Interest income (unter Operating income),Fortinet_AR_2023 S. 80
+2021,aktiv,Short-term investments,1194.0,nicht_operativ,hoch,Wertpapiere; Ertrag in Interest income / Other income (expense),Fortinet_AR_2023 S. 80
+2021,aktiv,Marketable equity securities,38.6,nicht_operativ,hoch,Wertpapiere; Gewinne/Verluste in Other income (expense),Fortinet_AR_2023 S. 80
+2021,aktiv,Accounts receivable - net,807.7,operativ,hoch,Forderungen aus Lieferungen und Leistungen,Fortinet_AR_2023 S. 80
+2021,aktiv,Inventory,175.8,operativ,hoch,Vorraete,Fortinet_AR_2023 S. 80
+2021,aktiv,Prepaid expenses and other current assets,65.4,operativ,mittel,Ueberwiegend Rechnungsabgrenzung/operative Forderungen; keine Aufgliederung im Anhang,Fortinet_AR_2023 S. 80
+2021,aktiv,Long-term investments,440.8,nicht_operativ,hoch,Wertpapiere; Zinsertrag in Interest income,Fortinet_AR_2023 S. 80
+2021,aktiv,Property and equipment - net,687.6,operativ,hoch,Sachanlagen; Abschreibung im EBIT,Fortinet_AR_2023 S. 80
+2021,aktiv,Deferred contract costs,423.3,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation in Sales and marketing (EBIT),Fortinet_AR_2023 S. 80
+2021,aktiv,Deferred tax assets,342.3,nicht_operativ,hoch,Latente Steuern,Fortinet_AR_2023 S. 80
+2021,aktiv,Goodwill,125.1,operativ_goodwill,hoch,Geschaeftswert,Fortinet_AR_2023 S. 80
+2021,aktiv,Other intangible assets - net,63.6,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,Fortinet_AR_2023 S. 80
+2021,aktiv,Other assets - Operating lease ROU assets,65.1,operativ,hoch,Nutzungsrechte Leasing; Teil von Other assets 235.8 (Leases-Note),Fortinet_AR_2023 S. 102
+2021,aktiv,Other assets - Linksys (Equity-Methode),152.4,nicht_operativ,mittel,Ergebnis unter Ertragsteuern (Loss from equity method investment); Buchwert abgeleitet: 160.0 Investition 2021 minus 7.6 Verlust 2021,Fortinet_AR_2023 S. 96-97
+2021,aktiv,Other assets - Beteiligungen an privaten Firmen (at cost),1.0,nicht_operativ,hoch,Finanzanlage; Ertrag in Other expense - net,Fortinet_AR_2023 S. 97
+2021,aktiv,Other assets - uebrige,17.3,operativ,niedrig,Rest Other assets (Kautionen u. ae.); keine Aufgliederung,Fortinet_AR_2023 S. 80
+2021,passiv,Accounts payable,148.4,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,Fortinet_AR_2023 S. 80
+2021,passiv,Accrued liabilities - Operating lease liabilities current,26.3,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Accrued liabilities 197.3,Fortinet_AR_2023 S. 102
+2021,passiv,Accrued liabilities - uebrige,171.0,operativ,mittel,"Abgrenzungen (u. a. Kaufverpflichtungen Inventar, Rabatte, sonstige Steuern); keine vollst. Aufgliederung",Fortinet_AR_2023 S. 80
+2021,passiv,Accrued payroll and compensation,195.0,operativ,hoch,Personalverbindlichkeiten,Fortinet_AR_2023 S. 80
+2021,passiv,Deferred revenue - current,1777.4,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2023 S. 80
+2021,passiv,Deferred revenue - non-current,1675.5,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2023 S. 80
+2021,passiv,Long-term debt,988.4,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2023 S. 80
+2021,passiv,Income tax liabilities (langfristig),79.5,nicht_operativ,hoch,Ertragsteuerverbindlichkeiten,Fortinet_AR_2023 S. 80
+2021,passiv,Other liabilities - Operating lease liabilities non-current,40.5,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Other liabilities 59.2,Fortinet_AR_2023 S. 102
+2021,passiv,Other liabilities - uebrige,18.7,operativ,niedrig,Rest nach Leasing und Ertragsteuern; keine Aufgliederung,Fortinet_AR_2023 S. 80
+2021,passiv,Total stockholders' equity,781.7,eigenkapital,hoch,Eigenkapital,Fortinet_AR_2023 S. 80
+2021,passiv,Non-controlling interests,16.7,eigenkapital,hoch,Minderheiten,Fortinet_AR_2023 S. 80
+2022,aktiv,Cash and cash equivalents,1682.9,nicht_operativ,hoch,Zinsertrag in Interest income (unter Operating income),Fortinet_AR_2024 S. 74
+2022,aktiv,Short-term investments,502.6,nicht_operativ,hoch,Wertpapiere; Ertrag in Interest income / Other income (expense),Fortinet_AR_2024 S. 74
+2022,aktiv,Marketable equity securities,25.5,nicht_operativ,hoch,Wertpapiere; Gewinne/Verluste in Other income (expense),Fortinet_AR_2024 S. 74
+2022,aktiv,Accounts receivable - net,1261.7,operativ,hoch,Forderungen aus Lieferungen und Leistungen,Fortinet_AR_2024 S. 74
+2022,aktiv,Inventory,264.6,operativ,hoch,Vorraete,Fortinet_AR_2024 S. 74
+2022,aktiv,Prepaid expenses and other current assets,73.1,operativ,mittel,Ueberwiegend Rechnungsabgrenzung/operative Forderungen; keine Aufgliederung im Anhang,Fortinet_AR_2024 S. 74
+2022,aktiv,Long-term investments,45.5,nicht_operativ,hoch,Wertpapiere; Zinsertrag in Interest income,Fortinet_AR_2024 S. 74
+2022,aktiv,Property and equipment - net,898.5,operativ,hoch,Sachanlagen; Abschreibung im EBIT,Fortinet_AR_2024 S. 74
+2022,aktiv,Deferred contract costs,518.2,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation in Sales and marketing (EBIT),Fortinet_AR_2024 S. 74
+2022,aktiv,Deferred tax assets,569.4,nicht_operativ,hoch,Latente Steuern,Fortinet_AR_2024 S. 74
+2022,aktiv,Goodwill,128.0,operativ_goodwill,hoch,Geschaeftswert,Fortinet_AR_2024 S. 74
+2022,aktiv,Other intangible assets - net,56.0,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,Fortinet_AR_2024 S. 74
+2022,aktiv,Other assets - Operating lease ROU assets,96.3,operativ,hoch,Nutzungsrechte Leasing; Teil von Other assets 202.0 (Leases-Note),Fortinet_AR_2024 S. 96
+2022,aktiv,Other assets - Linksys (Equity-Methode),84.3,nicht_operativ,hoch,"Ergebnis nach Ertragsteuern als Loss from equity method investments, nicht im EBIT",Fortinet_AR_2024 S. 91
+2022,aktiv,Other assets - Beteiligungen an privaten Firmen (at cost),1.0,nicht_operativ,hoch,Finanzanlage; Ertrag in Other expense - net,Fortinet_AR_2023 S. 97
+2022,aktiv,Other assets - uebrige,20.4,operativ,niedrig,Rest Other assets (Kautionen u. ae.); keine Aufgliederung,Fortinet_AR_2024 S. 74
+2022,passiv,Accounts payable,243.4,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,Fortinet_AR_2024 S. 74
+2022,passiv,Accrued liabilities - Operating lease liabilities current,33.2,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Accrued liabilities 266.3,Fortinet_AR_2024 S. 96
+2022,passiv,Accrued liabilities - uebrige,233.1,operativ,mittel,"Abgrenzungen (u. a. Kaufverpflichtungen Inventar, Rabatte, sonstige Steuern); keine vollst. Aufgliederung",Fortinet_AR_2024 S. 74
+2022,passiv,Accrued payroll and compensation,219.4,operativ,hoch,Personalverbindlichkeiten,Fortinet_AR_2024 S. 74
+2022,passiv,Deferred revenue - current,2349.3,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2024 S. 74
+2022,passiv,Deferred revenue - non-current,2291.0,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2024 S. 74
+2022,passiv,Long-term debt,990.4,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2024 S. 74
+2022,passiv,Income tax liabilities (langfristig),67.8,nicht_operativ,hoch,Ertragsteuerverbindlichkeiten; ab 10-K 2023 in Other liabilities enthalten,Fortinet_AR_2023 S. 80 / Fortinet_AR_2024 S. 79
+2022,passiv,Other liabilities - Operating lease liabilities non-current,62.5,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Other liabilities 149.8,Fortinet_AR_2024 S. 96
+2022,passiv,Other liabilities - uebrige,19.5,operativ,niedrig,Rest nach Leasing und Ertragsteuern; keine Aufgliederung,Fortinet_AR_2024 S. 74
+2022,aktiv,Nicht durch Eigenkapital gedeckter Fehlbetrag (Total stockholders' deficit),281.6,eigenkapital,hoch,Negatives Eigenkapital (Rueckkaeufe) auf Aktivseite fuer Summenkontrolle,Fortinet_AR_2024 S. 74
+2023,aktiv,Cash and cash equivalents,1397.9,nicht_operativ,hoch,Zinsertrag in Interest income (unter Operating income),Fortinet_AR_2025 S. 79
+2023,aktiv,Short-term investments,1021.5,nicht_operativ,hoch,Wertpapiere; Ertrag in Interest income / Other income (expense),Fortinet_AR_2025 S. 79
+2023,aktiv,Marketable equity securities,21.0,nicht_operativ,hoch,Wertpapiere; Gewinne/Verluste in Other income (expense),Fortinet_AR_2025 S. 79
+2023,aktiv,Accounts receivable - net,1402.0,operativ,hoch,Forderungen aus Lieferungen und Leistungen,Fortinet_AR_2025 S. 79
+2023,aktiv,Inventory,484.8,operativ,hoch,Vorraete,Fortinet_AR_2025 S. 79
+2023,aktiv,Prepaid expenses and other current assets,101.1,operativ,mittel,Ueberwiegend Rechnungsabgrenzung/operative Forderungen; keine Aufgliederung im Anhang,Fortinet_AR_2025 S. 79
+2023,aktiv,Property and equipment - net,1044.4,operativ,hoch,Sachanlagen; Abschreibung im EBIT,Fortinet_AR_2025 S. 79
+2023,aktiv,Deferred contract costs,605.6,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation in Sales and marketing (EBIT),Fortinet_AR_2025 S. 79
+2023,aktiv,Deferred tax assets,868.8,nicht_operativ,hoch,Latente Steuern,Fortinet_AR_2025 S. 79
+2023,aktiv,Goodwill,126.5,operativ_goodwill,hoch,Geschaeftswert,Fortinet_AR_2025 S. 79
+2023,aktiv,Other intangible assets - net,35.3,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,Fortinet_AR_2025 S. 79
+2023,aktiv,Other assets - Operating lease ROU assets,76.0,operativ,hoch,Nutzungsrechte Leasing; Teil von Other assets 150.0 (Leases-Note),Fortinet_AR_2025 S. 101
+2023,aktiv,Other assets - Linksys (Equity-Methode),42.2,nicht_operativ,hoch,"Ergebnis nach Ertragsteuern als Loss from equity method investments, nicht im EBIT",Fortinet_AR_2024 S. 91
+2023,aktiv,Other assets - weitere Equity-Beteiligung (19.5 %),8.5,nicht_operativ,hoch,"Ergebnis in Loss from equity method investments, nicht im EBIT",Fortinet_AR_2024 S. 91
+2023,aktiv,Other assets - uebrige,23.3,operativ,niedrig,Rest Other assets (Kautionen u. ae.); keine Aufgliederung,Fortinet_AR_2025 S. 79
+2023,passiv,Accounts payable,204.3,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,Fortinet_AR_2025 S. 79
+2023,passiv,Accrued liabilities - Operating lease liabilities current,33.4,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Accrued liabilities 423.7,Fortinet_AR_2025 S. 101
+2023,passiv,Accrued liabilities - uebrige,390.3,operativ,mittel,"Abgrenzungen (u. a. Kaufverpflichtungen Inventar, Rabatte, sonstige Steuern); keine vollst. Aufgliederung",Fortinet_AR_2025 S. 79
+2023,passiv,Accrued payroll and compensation,242.3,operativ,hoch,Personalverbindlichkeiten,Fortinet_AR_2025 S. 79
+2023,passiv,Deferred revenue - current,2848.7,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2025 S. 79
+2023,passiv,Deferred revenue - non-current,2886.3,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2025 S. 79
+2023,passiv,Long-term debt,992.3,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2025 S. 79
+2023,passiv,Other liabilities - Operating lease liabilities non-current,45.7,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Other liabilities 124.7,Fortinet_AR_2025 S. 101
+2023,passiv,Other liabilities - uebrige (ueberw. Ertragsteuerverbindlichkeiten),79.0,nicht_operativ,niedrig,"Mischposition; enthaelt seit Umgliederung die langfr. Income tax liabilities (2022: 67.8 von 87.3), daher ueberwiegend Steuern",Fortinet_AR_2024 S. 79; Fortinet_AR_2025 S. 79
+2023,aktiv,Nicht durch Eigenkapital gedeckter Fehlbetrag (Total stockholders' deficit),463.4,eigenkapital,hoch,Negatives Eigenkapital (Rueckkaeufe) auf Aktivseite fuer Summenkontrolle,Fortinet_AR_2025 S. 79
+2024,aktiv,Cash and cash equivalents,2875.9,nicht_operativ,hoch,Zinsertrag in Interest income (unter Operating income),Fortinet_AR_2026 S. 81
+2024,aktiv,Short-term investments (inkl. Marketable equity securities),1190.6,nicht_operativ,hoch,Wertpapiere; Ertrag in Interest income / Other income (expense),Fortinet_AR_2026 S. 81
+2024,aktiv,Accounts receivable - net,1463.4,operativ,hoch,Forderungen aus Lieferungen und Leistungen,Fortinet_AR_2026 S. 81
+2024,aktiv,Inventory,315.5,operativ,hoch,Vorraete,Fortinet_AR_2026 S. 81
+2024,aktiv,Prepaid expenses and other current assets,126.1,operativ,mittel,Ueberwiegend Rechnungsabgrenzung/operative Forderungen; keine Aufgliederung im Anhang,Fortinet_AR_2026 S. 81
+2024,aktiv,Property and equipment - net,1349.5,operativ,hoch,Sachanlagen; Abschreibung im EBIT,Fortinet_AR_2026 S. 81
+2024,aktiv,Deferred contract costs,622.9,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation in Sales and marketing (EBIT),Fortinet_AR_2026 S. 81
+2024,aktiv,Deferred tax assets,1335.6,nicht_operativ,hoch,Latente Steuern,Fortinet_AR_2026 S. 81
+2024,aktiv,Goodwill,235.4,operativ_goodwill,hoch,Geschaeftswert,Fortinet_AR_2026 S. 81
+2024,aktiv,Other intangible assets - net,115.0,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,Fortinet_AR_2026 S. 81
+2024,aktiv,Other assets - Operating lease ROU assets,72.2,operativ,hoch,Nutzungsrechte Leasing; Teil von Other assets 133.2 (Leases-Note),Fortinet_AR_2026 S. 103
+2024,aktiv,Other assets - Linksys (Equity-Methode),13.2,nicht_operativ,hoch,"Ergebnis nach Ertragsteuern als Loss from equity method investments, nicht im EBIT",Fortinet_AR_2025 S. 96
+2024,aktiv,Other assets - uebrige,47.8,operativ,niedrig,"Rest Other assets (Kautionen u. ae.); keine Aufgliederung; enthaelt nicht bezifferte, laut Anhang unwesentliche Equity-Beteiligung",Fortinet_AR_2026 S. 81
+2024,passiv,Accounts payable,190.9,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,Fortinet_AR_2026 S. 81
+2024,passiv,Accrued liabilities - Operating lease liabilities current,32.7,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Accrued liabilities 337.9,Fortinet_AR_2026 S. 103
+2024,passiv,Accrued liabilities - uebrige,305.2,operativ,mittel,"Abgrenzungen (u. a. Kaufverpflichtungen Inventar, Rabatte, sonstige Steuern); keine vollst. Aufgliederung",Fortinet_AR_2026 S. 81
+2024,passiv,Accrued payroll and compensation,255.7,operativ,hoch,Personalverbindlichkeiten,Fortinet_AR_2026 S. 81
+2024,passiv,Deferred revenue - current,3276.2,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2026 S. 81
+2024,passiv,Deferred revenue - non-current,3084.7,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2026 S. 81
+2024,passiv,Long-term debt,994.3,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2026 S. 81
+2024,passiv,Other liabilities - Operating lease liabilities non-current,46.4,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Other liabilities 129.6,Fortinet_AR_2026 S. 103
+2024,passiv,Other liabilities - uebrige (ueberw. Ertragsteuerverbindlichkeiten),83.2,nicht_operativ,niedrig,"Mischposition; enthaelt seit Umgliederung die langfr. Income tax liabilities (2022: 67.8 von 87.3), daher ueberwiegend Steuern",Fortinet_AR_2024 S. 79; Fortinet_AR_2026 S. 81
+2024,passiv,Total stockholders' equity,1493.8,eigenkapital,hoch,Eigenkapital,Fortinet_AR_2026 S. 81
+2025,aktiv,Cash and cash equivalents,2495.3,nicht_operativ,hoch,Zinsertrag in Interest income (unter Operating income),Fortinet_AR_2026 S. 81
+2025,aktiv,Short-term investments,1087.2,nicht_operativ,hoch,Wertpapiere; Ertrag in Interest income / Other income (expense),Fortinet_AR_2026 S. 81
+2025,aktiv,Accounts receivable - net,1691.2,operativ,hoch,Forderungen aus Lieferungen und Leistungen,Fortinet_AR_2026 S. 81
+2025,aktiv,Inventory,399.5,operativ,hoch,Vorraete,Fortinet_AR_2026 S. 81
+2025,aktiv,Prepaid expenses and other current assets,227.0,operativ,mittel,Ueberwiegend Rechnungsabgrenzung/operative Forderungen; keine Aufgliederung im Anhang,Fortinet_AR_2026 S. 81
+2025,aktiv,Long-term investments,339.7,nicht_operativ,hoch,Wertpapiere; Zinsertrag in Interest income,Fortinet_AR_2026 S. 81
+2025,aktiv,Property and equipment - net,1619.0,operativ,hoch,Sachanlagen; Abschreibung im EBIT,Fortinet_AR_2026 S. 81
+2025,aktiv,Deferred contract costs,735.5,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation in Sales and marketing (EBIT),Fortinet_AR_2026 S. 81
+2025,aktiv,Deferred tax assets,1314.9,nicht_operativ,hoch,Latente Steuern,Fortinet_AR_2026 S. 81
+2025,aktiv,Goodwill,257.4,operativ_goodwill,hoch,Geschaeftswert,Fortinet_AR_2026 S. 81
+2025,aktiv,Other intangible assets - net,97.3,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,Fortinet_AR_2026 S. 81
+2025,aktiv,Other assets - Operating lease ROU assets,64.4,operativ,hoch,Nutzungsrechte Leasing; Teil von Other assets 125.2 (Leases-Note),Fortinet_AR_2026 S. 103
+2025,aktiv,Other assets - uebrige,60.8,operativ,niedrig,"Rest Other assets (Kautionen u. ae.); keine Aufgliederung; enthaelt nicht bezifferte, laut Anhang unwesentliche Equity-Beteiligung",Fortinet_AR_2026 S. 81
+2025,passiv,Accounts payable,230.8,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,Fortinet_AR_2026 S. 81
+2025,passiv,Accrued liabilities - Operating lease liabilities current,36.1,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Accrued liabilities 354.6,Fortinet_AR_2026 S. 103
+2025,passiv,Accrued liabilities - uebrige,318.5,operativ,mittel,"Abgrenzungen (u. a. Kaufverpflichtungen Inventar, Rabatte, sonstige Steuern); keine vollst. Aufgliederung",Fortinet_AR_2026 S. 81
+2025,passiv,Accrued payroll and compensation,312.9,operativ,hoch,Personalverbindlichkeiten,Fortinet_AR_2026 S. 81
+2025,passiv,Current portion of long-term debt,499.7,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2026 S. 81
+2025,passiv,Deferred revenue - current,3636.0,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2026 S. 81
+2025,passiv,Deferred revenue - non-current,3479.8,operativ,hoch,Vertragsverbindlichkeiten (vorausbezahlte Service-/Supportvertraege),Fortinet_AR_2026 S. 81
+2025,passiv,Long-term debt,496.6,nicht_operativ,hoch,Finanzschulden (Senior Notes),Fortinet_AR_2026 S. 81
+2025,passiv,Other liabilities - Operating lease liabilities non-current,29.4,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung); Teil von Other liabilities 141.3,Fortinet_AR_2026 S. 103
+2025,passiv,Other liabilities - uebrige (ueberw. Ertragsteuerverbindlichkeiten),111.9,nicht_operativ,niedrig,"Mischposition; enthaelt seit Umgliederung die langfr. Income tax liabilities (2022: 67.8 von 87.3), daher ueberwiegend Steuern",Fortinet_AR_2024 S. 79; Fortinet_AR_2026 S. 81
+2025,passiv,Total stockholders' equity,1237.5,eigenkapital,hoch,Eigenkapital,Fortinet_AR_2026 S. 81

@@ -1460,6 +1460,14 @@ def main(argv=None):
         funds.build(Path(OUT_DIR), Path(DATA_DIR), now, online=not args.no_fetch)
     except Exception as e:
         log(f"Funds übersprungen: {e}")
+
+    # Research-Tab: deine eigenen Berichte aus dem Ordner research/
+    try:
+        from pathlib import Path
+        import research
+        research.build(Path(OUT_DIR), Path(DATA_DIR), now)
+    except Exception as e:
+        log(f"Research übersprungen: {e}")
     log(f"Fertig in {(time.monotonic() - start) / 60:.1f} Minuten. Stand: {asof}")
 
 

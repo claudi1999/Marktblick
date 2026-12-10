@@ -282,6 +282,8 @@ table.st td.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size
 .st .bdg{font-size:11px;font-weight:700;letter-spacing:.04em;padding:2px 7px;border-radius:5px;background:#2b2822;color:var(--soft)}
 .st .bdg.ins{background:#3a2f15;color:#f0c360}
 .st .bdg.deep{background:#1f3324;color:#7fd6a0}
+.st .bdg.new{background:#16304a;color:#7cc3f0;white-space:nowrap}
+.st .co .ern{color:#e5a33a}
 .st .co{font-size:15px;max-width:200px}
 .st .co .sub{color:var(--muted);font-size:12px;white-space:nowrap}
 .spill{display:inline-flex;align-items:baseline;gap:2px;border-radius:999px;padding:7px 14px;font-weight:800;font-size:20px;color:#fff;min-width:78px;justify-content:center}
@@ -309,6 +311,12 @@ table.st td.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-size
 .vgrid b{display:block;color:var(--text);font-size:18px;font-family:"IBM Plex Mono",monospace;margin-top:2px}
 .warnl{margin:14px 0 0;padding:0;list-style:none}
 .warnl li{color:#f0a097;font-size:15px;padding:3px 0}
+.warnl li.i{color:#e9c88a}
+.vtag{display:block;width:fit-content;font-size:11px;font-weight:700;letter-spacing:.05em;padding:2px 8px;border-radius:5px;margin:6px 0 2px}
+.vtag.auto{background:#3a2f15;color:#f0c360}.vtag.ok{background:#1f3324;color:#7fd6a0}
+.vnews{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.vnews span{background:var(--panel);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--soft)}
+.vnews b{color:var(--text)}
 @media (max-width:900px){.howto dl{grid-template-columns:1fr}}
 /* Funds */
 .ff-tabs{display:flex;gap:30px;border-bottom:1px solid var(--line);margin:6px 0 26px}
@@ -382,6 +390,59 @@ table.cmp thead th{color:var(--text);font-size:15px}
   .issuer,.since,.detail,.tag,.readline,.lede,.footnote{font-size:16px}
   .btn-cream,.btn-outline{font-size:18px}
   table.rec .hide-m{display:none}
+}
+
+/* ---------- Research ---------- */
+.rs .sub{font-size:20px;color:var(--soft);margin:0 0 30px}
+.rs hr{border:0;border-top:1px solid var(--line);margin:0}
+.rs .kick{color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:15px;margin:44px 0 14px}
+.rs .big{font-family:"Source Serif 4",Georgia,serif;font-weight:500;font-size:36px;line-height:1.22;margin:0 0 18px;letter-spacing:-.005em}
+.rs .intro{font-family:"Source Serif 4",Georgia,serif;font-size:21px;line-height:1.6;color:var(--soft);max-width:900px;margin:0 0 26px}
+.rs-go{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.rs-go input{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:14px 16px;font-size:18px;width:240px;text-transform:uppercase;color:var(--text)}
+.obtn{display:inline-flex;align-items:center;gap:10px;border:1px solid #5a5446;border-radius:3px;padding:14px 22px;font-weight:600;font-size:18px;color:var(--text);background:transparent;cursor:pointer;text-decoration:none}
+.obtn:hover{border-color:var(--gold);color:var(--gold)}
+.obtn.gold{border-color:var(--gold)}
+.obtn svg{width:19px;height:19px;flex:none}
+.rs-msg{color:#f0a097;font-size:16px;min-height:22px;margin:6px 0 0}
+.deepgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:22px 0 44px}
+.deepc{border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;background:var(--panel);display:flex;flex-direction:column;gap:6px}
+.deepc .dt{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.deepc .tkr{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:20px;color:var(--gold)}
+.deepc .nm{color:var(--soft);font-size:16px;line-height:1.35}
+.deepc .ln{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px;font-size:15px;white-space:nowrap}
+.deepc .ln a{color:var(--text);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#5a5446}
+.deepc .ln a:hover{color:var(--gold)}
+.rs-latest{display:grid;grid-template-columns:300px minmax(0,1fr);gap:46px;align-items:start;margin:8px 0 46px}
+.paper{background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.2);display:block;overflow:hidden;aspect-ratio:3/4}
+.paper img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.paper.ph{display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;color:#222;font-family:Georgia,serif;font-size:13px;line-height:1.3}
+.rs-latest h3{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:44px;line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+.rs .meta{font-family:"IBM Plex Mono",monospace;color:var(--soft);font-size:19px;margin:0 0 14px}
+.rs .desc{color:var(--soft);font-size:19px;line-height:1.5;margin:0 0 22px}
+.rs-stats{font-family:"IBM Plex Mono",monospace;color:var(--soft);font-size:19px;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rs-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:26px 0 0}
+.rs-tools input{margin-left:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:16px;width:230px;color:var(--text)}
+.rs-q{display:flex;justify-content:space-between;align-items:baseline;margin:46px 0 30px}
+.rs-q b{font-family:"IBM Plex Mono",monospace;color:var(--muted);font-size:21px;letter-spacing:.08em}
+.rs-q b::before{content:"§ ";color:var(--gold)}
+.rs-q span{color:var(--soft);font-size:18px}
+.rs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;padding-bottom:30px;border-bottom:1px solid var(--line)}
+.rcard{display:grid;grid-template-columns:133px minmax(0,1fr);gap:25px;padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.rcard h4{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:26px;line-height:1.28;margin:0 0 8px;letter-spacing:-.005em}
+.rcard h4 a{color:inherit;text-decoration:none}.rcard h4 a:hover{color:var(--gold)}
+.rcard .desc{font-size:17px;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rcard .meta{font-size:17px;margin:0 0 18px}
+.rcard .cat{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.rcard .obtn{padding:11px 18px;font-size:17px}
+@media (max-width:820px){
+  .rs .big{font-size:27px} .rs .intro{font-size:18px}
+  .rs-latest{grid-template-columns:1fr;gap:22px} .rs-latest .paper{max-width:240px}
+  .rs-latest h3{font-size:32px}
+  .rs-grid{grid-template-columns:minmax(0,1fr)}
+  .rcard{grid-template-columns:92px minmax(0,1fr);gap:16px} .rcard h4{font-size:21px}
+  .rs-tools input{margin-left:0;width:100%}
+  .rs-go input{width:100%}
 }
 </style>
 </head>
@@ -841,7 +902,7 @@ const PAGES = {
       const st = STOCKS?.rows.find(x => x.t === t);
       items.push({ type: "t", id: t, date: last ? last.filed : "", html: `
         <div class="fl"><div><a class="tk" href="#t/${encodeURIComponent(t)}">${esc(t)}</a> <span class="ftype">Firma</span></div>
-          <div class="fsub">${esc(d?.issuer || st?.n || companies.get(t) || "")}${st && st.sc != null ? ` · Value-Punktzahl <b>${st.sc}</b>` : ""}</div>
+          <div class="fsub">${esc(d?.issuer || st?.n || companies.get(t) || "")}${st && st.sc != null ? ` · Value-Punktzahl <b>${st.sc}</b>` : ""}${st && st.ed ? ` · <span style="color:#e5a33a">${earnText(st)}</span>` : ""}${st && st.nf ? ` · neuer ${esc(st.nf.f)} vom ${dShort(st.nf.d)}` : ""}</div>
           <div class="flast">${last ? `Letzte Insider-Meldung ${dLong(last.filed)}: ${ownerLink(last.owner, last.cik)} (${esc(last.role)}) ${last.code === "P" ? "kaufte" : "verkaufte"} ${money(last.value)}` : "Keine Insider-Meldungen in unseren Daten."}</div></div>
         <div class="fr">${flowHTML(w)}${localT.includes(t) ? `<button class="btn-small" data-unt="${esc(t)}">Entfernen</button>` : `<span class="hint">following.txt</span>`}</div>` });
     }
@@ -1229,9 +1290,9 @@ const loadStocks = async () => { if (!STOCKS) { const r = await fetch("stocks.js
 const PILLARS = [
   ["W", "Wachstum", "Wachstum & Beständigkeit: Umsatz- und Gewinn-je-Aktie-Wachstum (CAGR) über bis zu 10 Jahre und wie oft der Umsatz zurückging."],
   ["Q", "Qualität", "Gewinnqualität: Free Cashflow im Verhältnis zum Nettogewinn (ideal 0,8–1,3), Jahre mit positivem FCF und ob das EBIT mindestens so schnell wächst wie der Umsatz."],
-  ["R", "Rendite", "Kapitalrendite: Eigenkapitalrendite (≥ 15 % gut), vereinfachter ROIC und wie stabil die operative Marge ist."],
+  ["R", "Rendite", "Kapitalrendite: Eigenkapitalrendite (≥ 15 % gut), ROIC nach deiner Methode aus roic.py (NOPAT / durchschnittliches Invested Capital, bereinigte Steuerquote; ≥ 15 % sehr gut) und wie stabil die operative Marge ist."],
   ["B", "Bilanz", "Bilanz & Schulden: Zinsdeckung EBIT/Zinsen (≥ 8 sehr gut), Nettoschulden/EBITDA (< 1 sehr stark) und Jahre, um die Schulden mit dem FCF zurückzuzahlen."],
-  ["P", "Preis", "Bewertung: Free-Cashflow-Rendite (≥ 8 % günstig), Kurs-Gewinn-Verhältnis und Kurs-Buchwert-Verhältnis."]
+  ["P", "Preis", "Bewertung: Owner-Earnings-Rendite nach deiner Formel aus owner_earnings.py (≥ 8 % günstig; ohne Owner Earnings die Free-Cashflow-Rendite), Kurs-Gewinn-Verhältnis und Kurs-Buchwert-Verhältnis."]
 ];
 const PRESETS = [
   ["top", "Höchste Punktzahl", "Die stärksten Firmen zuerst – hohe Punkte bei Wachstum, Gewinnqualität, Rendite, Bilanz und Preis."],
@@ -1240,6 +1301,8 @@ const PRESETS = [
   ["div", "Dividenden", "Dividendenrendite ab 2 % bei gesunder Bilanz (Bilanz-Punkte ≥ 12), sortiert nach Rendite."],
   ["value", "Deep Value", "Günstig bewertet (Preis ≥ 14) und trotzdem solide (Qualität + Bilanz ≥ 24)."],
   ["insider", "Insider kaufen", "Firmen, bei denen Insider in den letzten 30 Tagen mit eigenem Geld gekauft haben – nach Punktzahl sortiert."],
+  ["new", "Neue Berichte", "Firmen, die in den letzten 7 Tagen einen Jahres- oder Quartalsbericht (10-K, 10-Q) bei der SEC eingereicht haben – die Zahlen sind bereits neu gerechnet."],
+  ["earn", "Earnings bald", "Firmen, die in den nächsten 14 Tagen Earnings melden – nach Datum sortiert."],
   ["deep", "Tiefenanalysen", "Firmen, die du mit deinen Agenten im Detail ausgewertet hast."],
   ["danger", "Warnzeichen", "Firmen mit Warnzeichen: schwache Zinsdeckung, hohe Schulden, negativer Free Cashflow oder wiederholte Verluste."]
 ];
@@ -1251,6 +1314,11 @@ function sparkHTML(eps) {
   const v = (eps || []).filter(x => x != null); if (!v.length) return `<span class="hint">–</span>`;
   const m = Math.max(...v.map(Math.abs)) || 1;
   return `<div class="spark" title="Gewinn je Aktie, letzte ${eps.length} Jahre: ${eps.map(x => x == null ? "–" : x.toFixed(2)).join(" · ")}">${eps.map(x => x == null ? `<i style="height:2px;background:#3a3731"></i>` : `<i class="${x < 0 ? "neg" : ""}" style="height:${Math.max(2, Math.abs(x) / m * 30)}px;background:${x < 0 ? "#d0675d" : "#3fb57a"}"></i>`).join("")}</div>`;
+}
+function earnText(r, lang) {
+  if (!r || !r.ed) return "";
+  const z = r.et === "vor" ? "vor Börsenstart" : r.et === "nach" ? "nach Börsenschluss" : "";
+  return lang ? `${dLong(r.ed)}${z ? " · " + z : ""}` : `Earnings ${dShort(r.ed)}${z ? ` (${z})` : ""}`;
 }
 function insiderBuys() {
   const m = {};
@@ -1274,12 +1342,14 @@ function stocksFilter(rows) {
       case "value": out = out.filter(r => (r.p[4] ?? 0) >= 14 && (r.p[1] ?? 0) + (r.p[3] ?? 0) >= 24); break;
       case "insider": out = out.filter(r => ins[r.t]); break;
       case "deep": out = out.filter(r => r.deep); break;
+      case "new": out = out.filter(r => r.nf); def = "nf"; sorters.nf = r => r.nf ? r.nf.d : ""; break;
+      case "earn": { const lim = new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10); out = out.filter(r => r.ed && r.ed <= lim); def = "ed"; sorters.ed = r => r.ed || "9"; break; }
       case "danger": out = out.filter(r => (r.w || []).length); def = "warn"; sorters.warn = r => (r.w || []).length * 1000 + (r.mc || 0) / 1e6; break;
     }
   }
   const q = ST.q.trim().toLowerCase();
   if (q) out = out.filter(r => (r.t + " " + r.n).toLowerCase().includes(q));
-  const key = ST.sort || def, fn = sorters[key] || sorters.sc, dir = ST.sort ? ST.dir : -1;
+  const key = ST.sort || def, fn = sorters[key] || sorters.sc, dir = ST.sort ? ST.dir : key === "ed" ? 1 : -1;
   return [...out].sort((a, b) => { const x = fn(a), y = fn(b); return (x < y ? -1 : x > y ? 1 : 0) * dir || (b.mc || 0) - (a.mc || 0); });
 }
 function stocksTable() {
@@ -1292,8 +1362,8 @@ function stocksTable() {
     ${th("px", "Kurs", "", 1)}${th("mc", "Börsenwert", "", 1)}${PILLARS.map((p, i) => th(p[0], p[0], p[1] + ": " + p[2])).join("")}</tr></thead>
     <tbody>${rows.slice(0, ST.shown).map(r => `<tr>
       <td><button class="star ${f.includes(r.t) ? "on" : ""}" data-star="${esc(r.t)}" aria-label="Folgen">${f.includes(r.t) ? "★" : "☆"}</button></td>
-      <td class="tkc"><a href="#t/${encodeURIComponent(r.t)}">${esc(r.t)}</a><div class="badges">${r.sp ? `<span class="bdg">S&amp;P</span>` : ""}${ins[r.t] ? `<span class="bdg ins" title="Insider-Käufe, 30 Tage">⚡ Insider</span>` : ""}${r.deep ? `<span class="bdg deep" title="Mit deinen Agenten analysiert">Tiefe</span>` : ""}</div></td>
-      <td class="co">${esc(r.n)}${r.y ? `<div class="sub">Zahlen ${esc(r.y)}</div>` : ""}</td>
+      <td class="tkc"><a href="#t/${encodeURIComponent(r.t)}">${esc(r.t)}</a><div class="badges">${r.sp ? `<span class="bdg">S&amp;P</span>` : ""}${ins[r.t] ? `<span class="bdg ins" title="Insider-Käufe, 30 Tage">⚡ Insider</span>` : ""}${r.deep ? `<span class="bdg deep" title="Mit deinen Agenten analysiert">Tiefe</span>` : ""}${r.nf ? `<span class="bdg new" title="Neuer Bericht bei der SEC am ${dLong(r.nf.d)} – Zahlen neu gerechnet">Neu ${esc(r.nf.f)}</span>` : ""}</div></td>
+      <td class="co">${esc(r.n)}${r.y ? `<div class="sub">Zahlen ${esc(r.y)}</div>` : ""}${r.ed ? `<div class="sub ern" title="${esc(earnText(r, 1))}">Earnings ${dShort(r.ed)}</div>` : ""}</td>
       <td>${pillHTML(r.sc, r.why)}</td>
       <td>${sparkHTML(r.eps)}</td>
       <td class="num">${r.px == null ? "–" : fUsd(r.px)}</td>
@@ -1305,9 +1375,9 @@ function stocksTable() {
 }
 function stocksCSV() {
   const rows = stocksFilter(STOCKS.rows), k = r => r.k || {};
-  const head = ["Ticker", "Firma", "S&P 500", "Punkte", "Wachstum", "Qualität", "Rendite", "Bilanz", "Preis", "Kurs", "Börsenwert (Mio. USD)", "Umsatz-CAGR", "EPS-CAGR", "FCF/Gewinn", "ROE", "ROIC", "Zinsdeckung", "Nettoschulden/EBITDA", "FCF-Rendite", "KGV", "KBV", "Dividendenrendite", "Warnzeichen"];
+  const head = ["Ticker", "Firma", "S&P 500", "Punkte", "Wachstum", "Qualität", "Rendite", "Bilanz", "Preis", "Kurs", "Börsenwert (Mio. USD)", "Umsatz-CAGR", "EPS-CAGR", "FCF/Gewinn", "ROE", "ROIC", "ROIC nach deiner Methode", "Zinsdeckung", "Nettoschulden/EBITDA", "FCF-Rendite", "Owner-Earnings-Rendite", "KGV", "KBV", "Dividendenrendite", "Warnzeichen", "Hinweise", "Neuer Bericht", "Nächste Earnings"];
   const cell = v => v == null ? "" : typeof v === "number" ? String(Math.round(v * 10000) / 10000) : `"${String(v).replace(/"/g, '""')}"`;
-  const lines = [head.join(";")].concat(rows.map(r => [r.t, r.n, r.sp ? "ja" : "nein", r.sc, ...(r.p || []), r.px, r.mc, k(r).u_cagr, k(r).eps_cagr, k(r).fcf_ni, k(r).roe, k(r).roic, k(r).int_cov, k(r).nd_ebitda, k(r).fcf_yield, k(r).pe, k(r).pb, k(r).div_yield, (r.w || []).join(", ")].map(cell).join(";")));
+  const lines = [head.join(";")].concat(rows.map(r => [r.t, r.n, r.sp ? "ja" : "nein", r.sc, ...(r.p || []), r.px, r.mc, k(r).u_cagr, k(r).eps_cagr, k(r).fcf_ni, k(r).roe, k(r).roic, k(r).roic_m ? "ja" : "nein", k(r).int_cov, k(r).nd_ebitda, k(r).fcf_yield, k(r).oe_yield, k(r).pe, k(r).pb, k(r).div_yield, (r.w || []).join(", "), (r.h || []).join(", "), r.nf ? r.nf.f + " " + r.nf.d : "", r.ed || ""].map(cell).join(";")));
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" }));
   a.download = `marktblick_stocks_${new Date().toISOString().slice(0, 10)}.csv`; a.click();
@@ -1343,8 +1413,9 @@ PAGES.stocks = async function () {
     <div class="st-wrap" id="stTable"></div>
     <div class="more"><button class="btn-small" id="stMore">Mehr anzeigen</button></div>
     <div class="howto"><h3>So entsteht die Punktzahl</h3>
-      <p class="hint" style="margin-top:0">Fünf Säulen à 20 Punkte, mit den Schwellen aus deinem value-analyst. Grundlage sind die letzten bis zu 10 Geschäftsjahre aus den SEC-Jahresberichten – oder deine eigenen Zahlen, wenn es eine Tiefenanalyse gibt.</p>
+      <p class="hint" style="margin-top:0">Fünf Säulen à 20 Punkte, mit den Schwellen aus deinem value-analyst. Grundlage sind die letzten bis zu 10 Geschäftsjahre aus den SEC-Jahresberichten – oder deine eigenen Zahlen, wenn es eine Tiefenanalyse gibt. ROIC und Owner Earnings rechnen deine Skripte roic.py und owner_earnings.py; ohne Tiefenanalyse mit einer festen Bilanz-Zuordnung und ohne Bereinigung von Sondereinflüssen (deshalb „automatisch – ungeprüft“).</p>
       <dl>${PILLARS.map(p => `<dt>${p[0]} · ${p[1]}</dt><dd>${p[2]}</dd>`).join("")}
+      <dt>Aktualisierung</dt><dd>Bei jedem Lauf prüft der Value-Radar das Tagesverzeichnis der SEC: Firmen mit neuem 10-K oder 10-Q werden sofort neu gerechnet und 7 Tage als „Neu“ markiert. Kurse einmal täglich, alle SEC-Daten zur Sicherheit einmal pro Woche komplett.</dd>
       <dt>Ohne Punktzahl</dt><dd>Banken und Versicherungen (Kennzahlen nicht vergleichbar, wie in deinem Dashboard) und Firmen mit weniger als 5 Jahren Daten.</dd></dl>
       <p class="hint" style="margin-bottom:0">Eine Punktzahl ist ein Filter, kein Urteil: Sie zeigt, welche Firmen sich einen genaueren Blick lohnen. Keine Anlageberatung.</p></div>
   </div>`;
@@ -1354,15 +1425,17 @@ function valueCardHTML(t) {
   if (!r) return "";
   const k = r.k || {}, P = v => v == null ? "–" : (v * 100).toFixed(1) + "%", X = (v, s = "×") => v == null ? "–" : v >= 99 ? "keine Schulden" : v.toFixed(1) + s;
   const m = [["Umsatzwachstum (CAGR)", P(k.u_cagr)], ["Gewinn je Aktie (CAGR)", P(k.eps_cagr)], ["Free Cashflow / Gewinn", k.fcf_ni == null ? "–" : k.fcf_ni.toFixed(2)],
-    ["Eigenkapitalrendite (Ø 5 J.)", P(k.roe)], ["ROIC vereinfacht (Ø 5 J.)", P(k.roic)], ["EBIT-Marge", P(k.ebit_margin)],
+    ["Eigenkapitalrendite (Ø 5 J.)", P(k.roe)], [k.roic_m ? "ROIC deine Methode (Ø 5 J.)" : "ROIC vereinfacht (Ø 5 J.)", P(k.roic)],
+    ...(k.roic_m ? [["ROIC ohne Goodwill (Ø 5 J.)", P(k.roic_og)]] : []), ["EBIT-Marge", P(k.ebit_margin)],
     ["Zinsdeckung (Tiefstwert 3 J.)", X(k.int_cov)], ["Nettoschulden / EBITDA", k.nd_ebitda == null ? "–" : k.nd_ebitda <= 0 ? "Nettocash" : k.nd_ebitda.toFixed(1) + "×"],
-    ["Schulden in Jahren FCF", X(k.debt_fcf, " J.")], ["Free-Cashflow-Rendite", P(k.fcf_yield)], ["KGV", X(k.pe)], ["Kurs/Buchwert", X(k.pb)],
+    ["Schulden in Jahren FCF", X(k.debt_fcf, " J.")], ["Owner-Earnings-Rendite (Ø aller Jahre)", P(k.oe_yield)], ["Free-Cashflow-Rendite", P(k.fcf_yield)], ["KGV", X(k.pe)], ["Kurs/Buchwert", X(k.pb)],
     ["Dividendenrendite", P(k.div_yield)], ["Capex / Umsatz (Ø 5 J.)", P(k.capex_u)]];
-  return `<div class="vcard"><div class="top">${pillHTML(r.sc, r.why)}<div><div class="kicker">Value-Punktzahl${r.deep ? " · Tiefenanalyse" : ""}</div>
+  return `<div class="vcard"><div class="top">${pillHTML(r.sc, r.why)}<div><div class="kicker">Value-Punktzahl${r.deep ? `<span class="vtag ok" title="Deine eigenen Auswertungen der Geschäftsberichte">GEPRÜFT</span>` : `<span class="vtag auto" title="Aus den SEC-Daten nach deinen Regeln, aber ohne Prüfung durch deine Agenten">AUTOMATISCH – UNGEPRÜFT</span>`}</div>
       <div class="hint">${r.sc == null ? esc(r.why) : `Zahlen ${esc(r.y)}${r.why ? " · " + esc(r.why) : ""}`}${r.sp ? " · S&amp;P 500" : ""}</div></div>
       <div class="pills">${PILLARS.map((p, i) => `<div title="${esc(p[2])}"><div class="hint" style="font-size:12px;text-align:center">${p[1]}</div>${pbHTML(r.p[i])}</div>`).join("")}</div></div>
+    ${r.nf || r.ed ? `<div class="vnews">${r.nf ? `<span>Neuer Bericht: <b>${esc(r.nf.f)}</b> vom ${dLong(r.nf.d)} – Zahlen neu gerechnet</span>` : ""}${r.ed ? `<span>Nächste Earnings: <b>${earnText(r, 1)}</b></span>` : ""}</div>` : ""}
     <div class="vgrid">${m.map(([a, b]) => `<div>${a}<b>${b}</b></div>`).join("")}</div>
-    ${(r.w || []).length ? `<ul class="warnl">${r.w.map(w => `<li>⚠ ${esc(w)}</li>`).join("")}</ul>` : ""}
+    ${(r.w || []).length || (r.h || []).length ? `<ul class="warnl">${(r.w || []).map(w => `<li>⚠ ${esc(w)}</li>`).join("")}${(r.h || []).map(w => `<li class="i" title="Automatisch erkannt – hier können die automatischen Zahlen täuschen">ℹ ${esc(w)}</li>`).join("")}</ul>` : ""}
     <div style="margin-top:18px">${bigBtn(`value/dashboard.html?t=${encodeURIComponent(t)}`, "Ganzes Dashboard öffnen", "btn-cream")}</div></div>`;
 }
 /* ---------- Funds: ETFs ---------- */
@@ -1562,6 +1635,92 @@ function goldChart(pts, r, fmt) {
   return lineChart({ title: "Preis", series: [{ name: "Preis", pts: cut(pts, { "3M": 92, "1J": 365, "5J": 1830 }[r]) }], fmt, peak: true, refLast: true });
 }
 
+
+/* ---------- Research ---------- */
+let RESEARCH = null;
+const loadResearch = async () => { if (!RESEARCH) { const r = await fetch("research.json", { cache: "no-cache" }); RESEARCH = r.ok ? await r.json() : { reports: [], cats: [] }; } return RESEARCH; };
+const RS = { cat: "", q: "" };
+const ICON_DL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg>`;
+const monthYear = d => new Date(d + "T12:00:00").toLocaleDateString("de-CH", { month: "long", year: "numeric" });
+const rsMeta = r => `${dLong(r.date)}${r.pages ? ` · ${r.pages} ${r.pages === 1 ? "Seite" : "Seiten"}` : ""}`;
+const paper = r => r.thumb ? `<a class="paper" href="${r.file}" target="_blank" rel="noopener"><img src="${r.thumb}" alt="" loading="lazy"></a>`
+  : `<a class="paper ph" href="${r.file}" target="_blank" rel="noopener">${esc(r.title)}</a>`;
+const dlBtn = (r, label) => `<a class="obtn" href="${r.file}" download="${esc(r.name || r.title + ".pdf")}">${ICON_DL}${label || "PDF herunterladen"}</a>`;
+
+function researchList() {
+  const box = document.getElementById("rsList");
+  if (!box) return;
+  const q = RS.q.trim().toLowerCase();
+  const rows = RESEARCH.reports.filter(r => (!RS.cat || r.cat === RS.cat) && (!q || (r.title + " " + r.desc + " " + r.cat).toLowerCase().includes(q)));
+  if (!rows.length) { box.innerHTML = `<div class="empty">Keine Berichte gefunden.</div>`; return; }
+  const groups = [];
+  rows.forEach(r => {
+    const d = new Date(r.date + "T12:00:00"), key = `Q${Math.floor(d.getMonth() / 3) + 1} ${d.getFullYear()}`;
+    let g = groups[groups.length - 1];
+    if (!g || g.key !== key) groups.push(g = { key, items: [] });
+    g.items.push(r);
+  });
+  box.innerHTML = groups.map(g => `<div class="rs-q"><b>${g.key}</b><span>${g.items.length} ${g.items.length === 1 ? "Bericht" : "Berichte"}</span></div>
+    <div class="rs-grid">${g.items.map(r => `<div class="rcard">${paper(r)}<div>
+      ${r.cat && !RS.cat ? `<div class="cat">${esc(r.cat)}</div>` : ""}
+      <h4><a href="${r.file}" target="_blank" rel="noopener">${esc(r.title)}</a></h4>
+      ${r.desc ? `<p class="desc" title="${esc(r.desc)}">${esc(r.desc)}</p>` : ""}
+      <p class="meta">${rsMeta(r)}</p>${dlBtn(r)}</div></div>`).join("")}</div>`).join("");
+}
+
+PAGES.research = async function () {
+  await Promise.all([loadResearch(), loadStocks().catch(() => null)]);
+  const reps = RESEARCH.reports, st = (STOCKS && STOCKS.rows) || [];
+  const deep = st.filter(r => r.deep).sort((a, b) => (b.sc ?? -1) - (a.sc ?? -1));
+  const nAuto = st.filter(r => !r.deep && r.sc != null).length;
+  setTimeout(() => {
+    const f = document.getElementById("rsGo"), inp = document.getElementById("rsT"), msg = document.getElementById("rsMsg");
+    if (f) f.onsubmit = e => {
+      e.preventDefault();
+      const t = inp.value.trim().toUpperCase();
+      if (!t) return;
+      const r = st.find(x => x.t === t);
+      if (r) { msg.textContent = ""; window.open(`value/dashboard.html?t=${encodeURIComponent(t)}`, "_blank", "noopener"); }
+      else msg.textContent = `Für ${t} gibt es kein Dashboard – nur US-Firmen mit vollständigen SEC-Jahreszahlen.`;
+    };
+    document.querySelectorAll("[data-rc]").forEach(b => b.onclick = () => { RS.cat = b.dataset.rc; document.querySelectorAll("[data-rc]").forEach(x => x.classList.toggle("on", x === b)); researchList(); });
+    const q = document.getElementById("rsQ"); if (q) { q.value = RS.q; q.oninput = () => { RS.q = q.value; researchList(); }; }
+    researchList();
+  }, 0);
+  const latest = reps[0];
+  const oldest = reps.length ? reps[reps.length - 1] : null;
+  return `<div class="page rs">
+    <p class="eyebrow">Research</p>
+    <h1>Research-Bibliothek</h1>
+    <p class="sub">Deine eigenen Berichte, Analysen und Tiefenanalysen</p>
+    <hr>
+    <div class="kick">Tiefenanalysen · ${deep.length} verfügbar</div>
+    <p class="big">Gib einen Ticker ein. Dein Value-Dashboard zeigt dir die ganze Firma.</p>
+    <p class="intro">Für ${nAuto ? num(nAuto) + " US-Firmen" : "alle US-Firmen mit SEC-Jahreszahlen"} rechnen deine Skripte Wachstum, ROIC, Owner Earnings und die fünf Säulen automatisch. Geprüft sind die Firmen, die du mit deinen Agenten in VS Code im Detail ausgewertet hast.</p>
+    <form class="rs-go" id="rsGo"><input id="rsT" placeholder="Ticker, z. B. AAPL" autocomplete="off" aria-label="Ticker"><button class="obtn gold" type="submit">Dashboard öffnen</button>${deep.length ? `<a class="obtn" href="#stocks" onclick="ST.preset='deep'">Alle Tiefenanalysen im Value-Radar</a>` : ""}</form>
+    <p class="rs-msg" id="rsMsg"></p>
+    ${deep.length ? `<div class="deepgrid">${deep.map(r => `<div class="deepc"><div class="dt"><span class="tkr">${esc(r.t)}</span>${r.sc != null ? pillHTML(r.sc) : ""}</div>
+      <div class="nm">${esc(r.n)}</div><span class="vtag ok">GEPRÜFT</span>
+      <div class="ln"><a href="value/dashboard.html?t=${encodeURIComponent(r.t)}" target="_blank" rel="noopener">Dashboard öffnen</a><a href="#t/${encodeURIComponent(r.t)}">Aktienseite</a></div></div>`).join("")}</div>`
+      : `<div class="empty" style="margin-bottom:40px">Noch keine Tiefenanalysen. Starte in VS Code <b>/analyse TICKER</b> und pushe den Ordner value/daten – die Firma erscheint dann hier.</div>`}
+    <hr>
+    ${latest ? `<div class="kick">Neuester Bericht</div>
+    <div class="rs-latest">${paper(latest)}<div>
+      ${latest.cat ? `<div class="kick" style="margin:0 0 10px;font-size:13px">${esc(latest.cat)}</div>` : ""}
+      <h3>${esc(latest.title)}</h3>
+      <p class="meta">${rsMeta(latest)}</p>
+      ${latest.desc ? `<p class="desc">${esc(latest.desc)}</p>` : ""}
+      <div class="rs-go">${dlBtn(latest, "Neuesten Bericht herunterladen").replace('class="obtn"', 'class="obtn gold"')}<a class="obtn" href="${latest.file}" target="_blank" rel="noopener">Im Browser lesen</a></div>
+    </div></div>
+    <div class="rs-stats">${reps.length} ${reps.length === 1 ? "Bericht" : "Berichte"} veröffentlicht · seit ${new Date(oldest.date + "T12:00:00").toLocaleDateString("de-CH", { month: "short", year: "numeric" })} · zuletzt ${monthYear(latest.date)}</div>
+    ${RESEARCH.cats.length || reps.length > 6 ? `<div class="rs-tools">${RESEARCH.cats.length ? [["", "Alle"], ...RESEARCH.cats.map(c => [c, c])].map(([v, l]) => `<button class="btn-small ${RS.cat === v ? "on" : ""}" data-rc="${esc(v)}">${esc(l)}</button>`).join("") : ""}<input id="rsQ" placeholder="Berichte durchsuchen" aria-label="Berichte durchsuchen"></div>` : ""}
+    <div id="rsList"></div>`
+    : `<div class="kick">Deine Berichte</div><div class="placeholder">Noch keine Berichte. Lege deine PDFs im Repository in den Ordner <b>research</b> – nach dem nächsten Lauf erscheinen sie hier, nach Quartalen sortiert, mit Vorschaubild und Download.<br><br>
+      Tipp: Das Datum vorne in den Dateinamen schreiben, z. B. <b>2026-12-05 Gold und Silber.pdf</b>. Unterordner (z. B. <b>research/Wochen-Reports</b>) werden zu Kategorien.</div>`}
+    <p class="footnote">Eigene Berichte zu Lern- und Informationszwecken. Keine Anlageberatung.</p>
+  </div>`;
+};
+
 /* ---------- Navigation ---------- */
 async function render() {
   const hash = decodeURIComponent(location.hash.replace(/^#/, "")) || "home";
@@ -1584,7 +1743,8 @@ async function render() {
     else if (sec === "stocks") html = await PAGES.stocks();
     else if (sec === "funds") html = await PAGES.funds();
     else if (sec === "f" && arg) html = await PAGES.fund(arg.toUpperCase());
-    else if (["research", "support"].includes(sec)) html = PAGES.placeholder(sec);
+    else if (sec === "research") html = await PAGES.research();
+    else if (["support"].includes(sec)) html = PAGES.placeholder(sec);
     else html = PAGES.notfound();
   } catch (e) {
     console.error(e);
