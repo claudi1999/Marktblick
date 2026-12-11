@@ -1,0 +1,7 @@
+jahr,capex,akquisitionen,desinvestitionen,dividenden,aktienrueckkaeufe,rueckkauf_kurs,schuldenabbau,quelle
+2020,125.9,40.2,0,0,1080.1,,4.1,"Fortinet_AR_2023.txt S. 84 (KFR); Rückkauf vor 5:1-Split 2022, Durchschnittskurs nicht genannt; zusätzlich 108,2 Mio. Steuern für Netto-Aktienausgabe (SBC)"
+2021,295.9,234.9,0,0,741.8,,-969.9,"Fortinet_AR_2023.txt S. 84 (KFR): Unternehmenskäufe 74,9 (v. a. Alaxala) + Beteiligung Linksys 160,0; Anleihen 989,4 aufgenommen, 19,5 übernommene Schulden getilgt (gerechnet netto -969,9); SBC-Steuern 167,9"
+2022,281.2,30.8,0,0,1991.2,55.3,0,"Fortinet_AR_2023.txt S. 84 (KFR) und S. 110 (36,0 Mio. Aktien für 1,99 Mrd. -> 55,3 USD gerechnet); SBC-Steuern 160,4"
+2023,204.1,8.5,0,0,1500.5,55.1,0,"Fortinet_AR_2026.txt S. 85 (KFR); Fortinet_AR_2024.txt S. 103 (27,2 Mio. Aktien für 1,50 Mrd. -> 55,1 USD gerechnet); akquisitionen = Beteiligung an Privatfirma 8,5; SBC-Steuern 112,5"
+2024,378.9,275.5,0,0,0.6,,0,"Fortinet_AR_2026.txt S. 85 (KFR): Lacework, Next DLP, Perception Point; praktisch keine Rückkäufe; Capex inkl. Immobilienkäufe (u. a. 192,0 Mio. Santa Clara, Fortinet_AR_2024.txt S. 109); SBC-Steuern 100,9"
+2025,364.8,41.6,0,0,2289.8,79.8,0,"Fortinet_AR_2026.txt S. 85 (KFR) und S. 111 (28,7 Mio. Aktien für 2,29 Mrd. -> 79,8 USD gerechnet); 500-Mio.-Anleihe fällig März 2026; SBC-Steuern 126,3"

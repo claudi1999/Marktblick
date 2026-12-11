@@ -1,0 +1,10 @@
+jahr,ziel,kaufpreis,goodwill,wertminderung,wertminderung_jahr,quelle
+2021,"Linksys Holdings (50,8 % Vorzugsaktien, Consumer-WLAN; Equity-Methode)",160.0,,138.5,2022,"Fortinet_AR_2023.txt S. 77 (Einsatz 160,0) und S. 42/58 (OTTI 22,2 Mio. Q4 2022, Verlust 2022 gesamt 68,1); Fortinet_AR_2025.txt S. 72 (OTTI 8,0 Mio. 2024); Fortinet_AR_2026.txt S. 98 (Neubewertung 31.01.2025 auf 21,5 Mio.); wertminderung = 160,0 - 21,5 gerechnet (OTTI + anteilige Verluste 2021-2024)"
+2021,"Alaxala Networks (75 %, Netzwerk-Switches Japan)",64.2,25.5,0,,"Fortinet_AR_2023.txt S. 97-98; keine Goodwill-Wertminderung je (Fortinet_AR_2026.txt S. 100)"
+2022,"Alaxala Networks (restliche 25 %)",13.5,,0,,Fortinet_AR_2023.txt S. 97
+2022,"Network-Detection-and-Response-Geschäft (Asset Deal)",18.0,5.8,0,,Fortinet_AR_2023.txt S. 97
+2024,"Lacework (Cloud-Security/CNAPP)",152.3,0,0,,"Fortinet_AR_2025.txt S. 96-97: kein Goodwill, sondern Gewinn aus günstigem Erwerb 106,3 Mio. (v. a. latente Steueransprüche 244,4 aus Verlustvorträgen); Lacework Aug.-Dez. 2024 Umsatz 31,1, Verlust 45,8"
+2024,"Next DLP (Insider Risk/Data Loss Prevention)",105.0,82.6,0,,Fortinet_AR_2025.txt S. 97; Fortinet_AR_2026.txt S. 99
+2024,"Perception Point (E-Mail-/Collaboration-Security, Asset Deal)",33.7,24.5,0,,Fortinet_AR_2025.txt S. 98; Fortinet_AR_2026.txt S. 99
+2025,"Linksys (restliche Anteile, nun 100 %)",20.8,0,0,,"Fortinet_AR_2026.txt S. 98: Gesamtgegenleistung 42,3 (inkl. Fair Value Altanteil 21,5); Gewinn aus günstigem Erwerb 39,9 Mio. (latente Steuern), aber Ausbuchung latenter Steueranspruch 30,6"
+2025,"Sonstige Zukäufe 2025 (nicht namentlich genannt)",38.3,21.9,0,,Fortinet_AR_2026.txt S. 99

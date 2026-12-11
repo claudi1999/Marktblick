@@ -1,0 +1,40 @@
+{
+  "stand": "2026-12-10",
+  "anleihenrendite": {
+    "wert": 4.92,
+    "laufzeit": "10 Jahre",
+    "land": "USA (Treasury)",
+    "datum": "2026-12-09",
+    "quelle": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026 (Daily Treasury Par Yield Curve, 10 Yr, 09.12.2026; Vortag 08.12.2026: 5,01 %; abgerufen 10.12.2026)"
+  },
+  "normalisierung": {
+    "jahre": 6,
+    "begruendung": "Einschaetzung: Fortinet ist nur teilweise zyklisch (Produktgeschaeft rund 33 % des Umsatzes haengt an Firewall-Erneuerungszyklen, 2024 Produktumsatz leicht ruecklaeufig; rund zwei Drittel wiederkehrende Abos/Support, FTNT_geschaeftsmodell.json). Gewaehlt werden alle 6 verfuegbaren Jahre 2020-2025 (charts/FTNT_owner_earnings.csv: 785 / 1.286 / 1.646 / 1.922 / 2.256 / 2.216 Mio. USD), Mittel 1.685 Mio. USD = rund 2,27 USD je Aktie bei 743 Mio. Aktien (FTNT_markt.csv). Grund fuer die bewusst vorsichtige Basis: Die Owner Earnings sind aus Buffett-Sicht ueberzeichnet. (1) Sie enthalten jedes Jahr hohe Vorauszahlungen aus dem Wachstum der Deferred Revenue (Delta NWC 2021-2025: -692 / -730 / -760 / -606 / -343 Mio. USD). Dieser Zufluss gibt es nur, solange die Billings wachsen; bei Stagnation (Billings 2024 nur +2 %) faellt er weg. (2) Die aktienbasierte Verguetung (2025: 279,5 Mio. USD) ist nicht abgezogen, obwohl sie die Eigentuemer echt kostet. Eigene Rechnung fuer 2025 ohne Deferred-Revenue-Effekt: bereinigter Nettogewinn 1.828 + D&A 152 - Maintenance Capex 108 = 1.872 Mio. USD; nach Abzug der SBC 1.593 Mio. USD. Das 6-Jahres-Mittel von 1.685 liegt nahe an diesem 'Steady-State'-Wert, das 5-Jahres-Mittel 2021-2025 (1.865 Mio. USD, 2,51 USD je Aktie) nur am Wert vor SBC-Abzug. Das Dashboard mittelt ohne SBC-Abzug; der Abzug steckt hier implizit in der laengeren Mittelung. Zum Vergleich, strenger: Mittel 2020-2025 der Owner Earnings minus SBC = 1.451 Mio. USD. Hinweis: 2026 duerfte ueber dem Mittel liegen (Billings-Prognose 9.568-9.718 Mio. USD = rund +28 % gegenueber 7.553,7 Mio. 2025, FTNT_prognosen.csv), weil der Firewall-Refresh viel Vorauszahlung bringt; das ist bewusst nicht in die Basis eingerechnet."
+  },
+  "jahre_phase1": 10,
+  "szenarien": {
+    "pessimistisch": {
+      "g1": 2.0,
+      "g2": 1.0,
+      "begruendung": "Einschaetzung: Der Moat ist nur 'schmal' (FTNT_geschaeftsmodell.json). Tritt die Substitution ein (Sicherheit aus der Cloud statt Firewall-Appliance, Zscaler/CrowdStrike) und druecken groessere Rivalen (Cisco, Palo Alto, Microsoft) die Preise, laeuft der Refresh-Zyklus nach 2026 aus wie 2023/2024 (Billings 2024 +2 %, Produktumsatz 2024 von 1.927 auf 1.909 Mio. USD). Dann schrumpft auch der Deferred-Revenue-Zufluss, der die Owner Earnings bisher um 343-760 Mio. USD p. a. erhoeht hat (charts/FTNT_owner_earnings.csv) - schon 2025 fielen die Owner Earnings von 2.256 auf 2.216 Mio. USD, obwohl der Umsatz um 14 % stieg. Die Bruttomarge von 80,5 % (2025) und die GAAP-operative Marge von 30,7 % (2.084,7/6.799,6) lassen kaum weiteren Margenhebel; die Speicherchip-Knappheit kann die Produktmarge senken (FTNT_preis_notizen.md). 2 % p. a. heisst: real etwa Stillstand je Aktie, Rueckkaeufe (Aktien 2020-2025 von 812,7 auf 743 Mio., rund -1,8 % p. a.) gleichen nur die SBC-Verwaesserung aus. g2 1,0 %: unter dem Wirtschaftswachstum und weit unter der Treasury-Rendite von 4,92 %."
+    },
+    "basis": {
+      "g1": 8.0,
+      "g2": 2.0,
+      "begruendung": "Einschaetzung: Das 'moegliche Wachstum' Reinvestitionsrate x ROIC laesst sich nicht rechnen, weil das Invested Capital wegen der Deferred Revenue negativ ist (2025: -2.826 Mio. USD, charts/FTNT_roic.csv). Wachstum kostet Fortinet also kaum Kapital; begrenzt wird es durch Markt und Wettbewerb, nicht durch Kapital. Daher Orientierung am bisherigen Wachstum, deutlich abgeschlagen: Umsatz-CAGR 2020-2025 21,3 % (2.594,4 auf 6.799,6 Mio. USD), aber abnehmend (2024 +12,3 %, 2025 +14,2 %); Owner-Earnings-CAGR 2021-2025 14,6 %, 2025 aber -1,8 %. Der Gewinnsprung 2022-2025 (bereinigter Nettogewinn 919 auf 1.828 Mio. USD) kam stark aus der Margenausweitung, die nicht wiederholbar ist. Das Mittelfristmodell des Managements (>12 % Umsatz- und Billings-Wachstum, Analyst Day Nov. 2024, FTNT_ziele.csv) wird nicht voll uebernommen, weil die Ziele des Analyst Day 2022 klar verfehlt wurden (Umsatz 2025 6,80 statt 8 Mrd., Billings 7,55 statt 10 Mrd. USD). Ausserdem waechst die Owner-Earnings-Basis langsamer als der Umsatz, sobald das Billings-Wachstum sich normalisiert (geringerer Deferred-Revenue-Zufluss) und weil die SBC (192 auf 280 Mio. USD 2020-2025, +7,9 % p. a.) mitwaechst. 8 % liegt rund ein Drittel unter dem Managementziel und gut die Haelfte unter dem Owner-Earnings-CAGR 2021-2025; Rueckkaeufe aus dem Nettocash (ca. 3,92 Mrd. USD Cash und Anlagen gegen 1 Mrd. Senior Notes, FTNT_verschuldung.json) stuetzen das Wachstum je Aktie. Die starke 2026-Prognose (Umsatz-Mitte 8.170 Mio. USD = +20 %) wird als Refresh-Spitze nicht fortgeschrieben. g2 2,0 %: unter dem langfristigen nominalen Wirtschaftswachstum und unter der Treasury-Rendite von 4,92 %."
+    },
+    "optimistisch": {
+      "g1": 12.0,
+      "g2": 2.5,
+      "begruendung": "Einschaetzung mit konkretem Grund: Fortinet erreicht das eigene Mittelfristmodell von >12 % Umsatz- und Billings-Wachstum p. a. (FTNT_ziele.csv) - 2025 lag es mit +14,2 % Umsatz und +15,6 % Billings darueber, und die Prognose 2026 wurde dreimal angehoben (Billings 9.568-9.718 Mio. USD, rund +28 %; Umsatz 8.125-8.215 Mio. USD, FTNT_prognosen.csv). Treiber: der Firewall-Refresh-Zyklus und das Wachstum der Abo-Dienste (Security-Abos 2025 +14 %, 38,7 % des Umsatzes inkl. SASE und SecOps, FTNT_geschaeftsmodell.json). Ein Zehnjahresdurchschnitt von 12 % liegt dennoch unter dem Umsatz-CAGR 2020-2025 von 21,3 % und dem Owner-Earnings-CAGR 2021-2025 von 14,6 %, weil der Refresh-Effekt nicht zehn Jahre anhaelt, die Margen schon hoch sind (GAAP-operativ 30,7 %, non-GAAP-Prognose 2026 36,5-37,5 %) und SBC einen Teil des Wachstums je Aktie aufzehrt. g2 2,5 %: am oberen Rand des nominalen Wirtschaftswachstums, unter der Treasury-Rendite von 4,92 %."
+    }
+  },
+  "begruendung_allgemein": "Das Geschaeft ist recht gut vorhersehbar: Rund zwei Drittel des Umsatzes sind Abos und Support, 7,12 Mrd. USD Umsatz waren Ende 2025 schon vorausbezahlt, und Fortinet braucht netto kein Kapital (Invested Capital negativ, Nettocash). Die groesste Unsicherheit ist, ob das Wachstum der Billings anhaelt: Davon haengen nicht nur Umsatz, sondern ueber die Vorauszahlungen auch ein grosser Teil der Owner Earnings ab - und das Produktgeschaeft ist zyklisch (Billings 2024 +2 %, 2026e rund +28 %). Dazu kommt ein nur schmaler Moat in einem 'extrem wettbewerbsintensiven' Markt und ein Management, das seine Ziele von 2022 deutlich verfehlt hat.",
+  "risiken": [
+    "Ende des Firewall-Refresh-Zyklus nach 2026: Billings stagnieren wie 2024 (+2 %), der Deferred-Revenue-Zufluss (bisher 343-760 Mio. USD p. a.) faellt weg und die Owner Earnings sinken spuerbar, auch wenn der GAAP-Gewinn haelt.",
+    "Substitution durch Cloud-Sicherheit (SASE, Zscaler, CrowdStrike) und Buendelangebote groesserer Rivalen (Cisco, Palo Alto, Microsoft) druecken Preise und Marktanteil der Appliance-Firewalls.",
+    "Sicherheitsluecken in eigenen Produkten beschaedigen gerade bei einem Sicherheitsanbieter Ruf und Verlaengerungsraten (Risiko 'hoch' in FTNT_geschaeftsmodell.json).",
+    "Lieferkette und Kosten: Chip-Fertigung bei TSMC (Taiwan), Speicherchip-Knappheit und Zoelle; dazu Abhaengigkeit von drei Distributoren mit zusammen 55 % des Umsatzes.",
+    "Steigende aktienbasierte Verguetung (279,5 Mio. USD 2025) verwaessert die Eigentuemer; Rueckkaeufe werden opportunistisch und unregelmaessig eingesetzt (2024 praktisch keine)."
+  ]
+}

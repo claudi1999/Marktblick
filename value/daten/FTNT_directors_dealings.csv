@@ -1,0 +1,223 @@
+datum,person,rolle,art,anzahl,kurs,volumen,waehrung,quelle
+2026-12-07,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,43,180.0,7740,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000025/form4-12082026_041204.xml
+2026-11-30,Janet Napolitano,Director,verkauf,665,141.7,94230,USD,https://www.sec.gov/Archives/edgar/data/1262039/000182100826000009/form4-12012026_041204.xml
+2026-11-16,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,215,126.62,27223,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000024/form4-11172026_091148.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,621,126.0811,78296,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,400,127.5975,51039,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,400,129.3425,51737,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,1100,130.6236,143686,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,300,131.2933,39388,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,200,132.92,26584,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Michael Xie,"President und CTO, Director",verkauf,100,133.95,13395,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000020/form4-11032026_091111.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,32988,126.172,4162162,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,11916,127.4092,1518208,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,13083,128.2742,1678211,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,13800,129.5059,1787181,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,60167,130.4369,7847997,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,20329,131.1202,2665543,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,6500,132.312,860028,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-11-02,Ken Xie,CEO und Chairman,verkauf,2700,133.8349,361354,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000016/form4-11032026_091112.xml
+2026-09-24,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,48,180.0,8640,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000020/form4-09252026_080926.xml
+2026-09-15,John Whittle,COO,verkauf,2835,168.74,478378,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000014/form4-09162026_080920.xml
+2026-09-14,John Whittle,COO,verkauf,52707,165.4274,8719182,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000014/form4-09162026_080920.xml
+2026-09-14,John Whittle,COO,verkauf,1158,166.0175,192248,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000014/form4-09162026_080920.xml
+2026-08-04,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,387,164.59,63696,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000018/form4-08042026_090829.xml
+2026-08-03,Michael Xie,"President und CTO, Director",verkauf,700,160.36,112252,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000018/form4-08042026_090822.xml
+2026-08-03,Michael Xie,"President und CTO, Director",verkauf,200,161.75,32350,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000018/form4-08042026_090822.xml
+2026-08-03,Michael Xie,"President und CTO, Director",verkauf,1421,163.1181,231791,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000018/form4-08042026_090822.xml
+2026-08-03,Michael Xie,"President und CTO, Director",verkauf,800,163.9763,131181,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000018/form4-08042026_090822.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,18409,160.1376,2947973,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,19647,160.823,3159689,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,7350,161.8201,1189378,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,67971,163.0821,11084853,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,47943,163.91,7858337,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-08-03,Ken Xie,CEO und Chairman,verkauf,162,164.49,26647,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000014/form4-08042026_090854.xml
+2026-06-03,Michael Xie,"President und CTO, Director",verkauf,464,144.458,67029,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000014/form4-06032026_100611.xml
+2026-06-03,Michael Xie,"President und CTO, Director",verkauf,410,145.7184,59745,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000014/form4-06032026_100611.xml
+2026-06-03,Michael Xie,"President und CTO, Director",verkauf,2337,146.5502,342488,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000014/form4-06032026_100611.xml
+2026-06-03,Michael Xie,"President und CTO, Director",verkauf,564,147.7076,83307,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000014/form4-06032026_100611.xml
+2026-06-03,Michael Xie,"President und CTO, Director",verkauf,132,148.3009,19576,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000014/form4-06032026_100611.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,9641,142.3735,1372623,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,19867,143.4337,2849597,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,39854,144.2902,5750542,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,12821,145.0395,1859551,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,37540,146.3618,5494422,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,13790,147.3747,2032297,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,18492,148.235,2741162,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-06-02,Ken Xie,CEO und Chairman,verkauf,8627,148.9353,1284865,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000012/form4-06032026_100613.xml
+2026-05-21,John Whittle,COO,verkauf,86820,128.1457,11125610,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000010/form4-05222026_080502.xml
+2026-05-21,John Whittle,COO,verkauf,54979,128.7431,7078167,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000010/form4-05222026_080502.xml
+2026-05-21,John Whittle,COO,verkauf,4216,129.5474,546172,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147633626000010/form4-05222026_080502.xml
+2026-05-20,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,238,130.0,30940,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000016/form4-05202026_100524.xml
+2026-05-14,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,756,120.0,90720,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000014/form4-05152026_090550.xml
+2026-05-11,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,238,115.0,27370,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000012/form4-05132026_080552.xml
+2026-05-07,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,756,110.0,83160,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000010/form4-05082026_100517.xml
+2026-05-05,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,596,89.7,53461,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000008/form4-05052026_090519.xml
+2026-05-04,Michael Xie,"President und CTO, Director",verkauf,190,87.0417,16538,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000010/form4-05052026_090501.xml
+2026-05-04,Michael Xie,"President und CTO, Director",verkauf,197,88.0859,17353,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000010/form4-05052026_090501.xml
+2026-05-04,Michael Xie,"President und CTO, Director",verkauf,2028,89.1249,180745,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000010/form4-05052026_090501.xml
+2026-05-04,Michael Xie,"President und CTO, Director",verkauf,63,89.6086,5645,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000010/form4-05052026_090501.xml
+2026-05-04,Ken Xie,CEO und Chairman,verkauf,410,87.0417,35687,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000010/form4-05052026_090524.xml
+2026-05-04,Ken Xie,CEO und Chairman,verkauf,425,88.0878,37437,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000010/form4-05052026_090524.xml
+2026-05-04,Ken Xie,CEO und Chairman,verkauf,4383,89.1247,390634,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000010/form4-05052026_090524.xml
+2026-05-04,Ken Xie,CEO und Chairman,verkauf,137,89.6107,12277,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000010/form4-05052026_090524.xml
+2026-02-20,Michael Xie,"President und CTO, Director",zuteilung,18792,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000008/form4-02232026_090223.xml
+2026-02-20,Ken Xie,CEO und Chairman,zuteilung,31320,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000006/form4-02232026_090202.xml
+2026-02-03,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,507,80.73,40930,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681326000002/form4-02042026_010238.xml
+2026-02-02,Michael Xie,"President und CTO, Director",verkauf,129378,81.0089,10480769,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000004/form4-02042026_010256.xml
+2026-02-02,Michael Xie,"President und CTO, Director",verkauf,204282,81.6387,16677317,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000004/form4-02042026_010256.xml
+2026-02-02,Michael Xie,"President und CTO, Director",verkauf,9446,82.2831,777246,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000004/form4-02042026_010256.xml
+2026-02-02,Ken Xie,CEO und Chairman,verkauf,80392,81.057,6516334,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000004/form4-02042026_010241.xml
+2026-02-02,Ken Xie,CEO und Chairman,verkauf,94170,81.7179,7695375,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000004/form4-02042026_010241.xml
+2026-02-02,Ken Xie,CEO und Chairman,verkauf,1175,82.3304,96738,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000004/form4-02042026_010241.xml
+2026-01-16,Michael Xie,"President und CTO, Director",zuteilung,28823,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558626000002/form4-01202026_090108.xml
+2026-01-16,Ken Xie,CEO und Chairman,zuteilung,62109,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558726000002/form4-01202026_090158.xml
+2025-11-04,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,110,86.5,9515,USD,https://www.sec.gov/Archives/edgar/data/1262039/000201681325000003/form4-11052025_121103.xml
+2025-11-03,Michael Xie,"President und CTO, Director",verkauf,700,85.3664,59756,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558625000004/form4-11052025_121156.xml
+2025-11-03,Michael Xie,"President und CTO, Director",verkauf,1642,86.4197,141901,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558625000004/form4-11052025_121156.xml
+2025-11-03,Michael Xie,"President und CTO, Director",verkauf,1204,87.3483,105167,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558625000004/form4-11052025_121156.xml
+2025-11-03,Ken Xie,CEO und Chairman,verkauf,40471,85.496,3460109,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558725000004/form4-11052025_121108.xml
+2025-11-03,Ken Xie,CEO und Chairman,verkauf,57868,86.3647,4997752,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558725000004/form4-11052025_121108.xml
+2025-11-03,Ken Xie,CEO und Chairman,verkauf,60146,87.3295,5252520,USD,https://www.sec.gov/Archives/edgar/data/1262039/000147558725000004/form4-11052025_121108.xml
+2025-08-05,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,110,98.45,10830,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021077/form4-08052025_100851.xml
+2025-08-04,Michael Xie,"President und CTO, Director",verkauf,14100,97.3912,1373216,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021084/form4-08052025_100829.xml
+2025-08-04,Michael Xie,"President und CTO, Director",verkauf,387223,98.4349,38116257,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021084/form4-08052025_100829.xml
+2025-08-04,Michael Xie,"President und CTO, Director",verkauf,75273,98.9275,7446570,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021084/form4-08052025_100829.xml
+2025-08-04,Ken Xie,CEO und Chairman,verkauf,4900,97.3533,477031,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021079/form4-08052025_100829.xml
+2025-08-04,Ken Xie,CEO und Chairman,verkauf,129209,98.4383,12719114,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021079/form4-08052025_100829.xml
+2025-08-04,Ken Xie,CEO und Chairman,verkauf,24377,98.9353,2411746,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925021079/form4-08052025_100829.xml
+2025-06-06,William H. Neukom,Director,kauf,335,104.215,34912,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925016086/form4-06072025_120640.xml
+2025-06-06,Christiane Ohlgart,CFO (ab Mai 2025),verkauf,1164,104.7109,121883,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925016084/form4-06062025_110619.xml
+2025-05-02,Michael Xie,"President und CTO, Director",verkauf,766,105.656,80932,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925012003/form4-05052025_100527.xml
+2025-05-02,Michael Xie,"President und CTO, Director",verkauf,2780,106.2378,295341,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925012003/form4-05052025_100527.xml
+2025-05-02,Ken Xie,CEO und Chairman,verkauf,37536,105.6417,3965367,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925012001/form4-05052025_100525.xml
+2025-05-02,Ken Xie,CEO und Chairman,verkauf,120952,106.2358,12849432,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925012001/form4-05052025_100525.xml
+2025-03-12,Kenneth A. Goldman,Director,verkauf,2000,100.0,200000,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007913/form4-03122025_110358.xml
+2025-03-11,Michael Xie,"President und CTO, Director",verkauf,9913,96.105,952689,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007744/form4-03122025_120314.xml
+2025-03-11,Michael Xie,"President und CTO, Director",verkauf,92915,97.3411,9044448,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007744/form4-03122025_120314.xml
+2025-03-11,Michael Xie,"President und CTO, Director",verkauf,151842,98.2619,14920283,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007744/form4-03122025_120314.xml
+2025-03-11,Michael Xie,"President und CTO, Director",verkauf,69914,99.301,6942530,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007744/form4-03122025_120314.xml
+2025-03-11,Michael Xie,"President und CTO, Director",verkauf,2200,99.8027,219566,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007744/form4-03122025_120314.xml
+2025-03-10,Kenneth A. Goldman,Director,verkauf,1000,99.32,99320,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007742/form4-03122025_120327.xml
+2025-03-10,Ken Xie,CEO und Chairman,verkauf,93941,96.2891,9045494,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007740/form4-03122025_120343.xml
+2025-03-10,Ken Xie,CEO und Chairman,verkauf,79479,97.0534,7713707,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007740/form4-03122025_120343.xml
+2025-03-10,Ken Xie,CEO und Chairman,verkauf,23597,98.3046,2319694,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007740/form4-03122025_120343.xml
+2025-03-10,Ken Xie,CEO und Chairman,verkauf,8983,98.9693,889041,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007740/form4-03122025_120343.xml
+2025-03-06,William H. Neukom,Director,kauf,328,106.335,34878,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925007230/form4-03062025_090313.xml
+2025-02-26,Keith Jensen,CFO (bis Mai 2025),verkauf,8663,108.8387,942870,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925005861/form4-02272025_090258.xml
+2025-02-26,Keith Jensen,CFO (bis Mai 2025),verkauf,8142,109.4392,891054,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925005861/form4-02272025_090258.xml
+2025-02-26,Keith Jensen,CFO (bis Mai 2025),verkauf,855,110.1055,94140,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925005861/form4-02272025_090258.xml
+2025-02-21,Michael Xie,"President und CTO, Director",zuteilung,20802,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925005467/form4-02252025_090217.xml
+2025-02-21,Ken Xie,CEO und Chairman,zuteilung,36405,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925005470/form4-02252025_090228.xml
+2025-02-19,Keith Jensen,CFO (bis Mai 2025),verkauf,7200,112.4318,809509,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925004960/form4-02212025_120244.xml
+2025-02-19,Keith Jensen,CFO (bis Mai 2025),verkauf,6436,113.5699,730936,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925004960/form4-02212025_120244.xml
+2025-02-19,Keith Jensen,CFO (bis Mai 2025),verkauf,9864,114.3672,1128118,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925004960/form4-02212025_120244.xml
+2025-02-12,Ken Xie,CEO und Chairman,verkauf,3300,105.2245,347241,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-12,Ken Xie,CEO und Chairman,verkauf,7520,106.0925,797816,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-12,Ken Xie,CEO und Chairman,verkauf,8534,107.2009,914852,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-12,Ken Xie,CEO und Chairman,verkauf,3367,107.6502,362458,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-11,Ken Xie,CEO und Chairman,verkauf,16357,108.5365,1775332,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-11,Ken Xie,CEO und Chairman,verkauf,6243,109.3015,682369,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-02-11,Ken Xie,CEO und Chairman,verkauf,100,109.99,10999,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925003894/form4-02132025_090223.xml
+2025-01-17,Michael Xie,"President und CTO, Director",zuteilung,32034,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001729/form4-01182025_120115.xml
+2025-01-17,Ken Xie,CEO und Chairman,zuteilung,69232,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001731/form4-01182025_120122.xml
+2025-01-15,Ken Xie,CEO und Chairman,verkauf,22344,93.3009,2084715,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001511/form4-01162025_120109.xml
+2025-01-15,Ken Xie,CEO und Chairman,verkauf,700,93.9214,65745,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001511/form4-01162025_120109.xml
+2025-01-14,Ken Xie,CEO und Chairman,verkauf,9711,91.9042,892482,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001511/form4-01162025_120109.xml
+2025-01-14,Ken Xie,CEO und Chairman,verkauf,13302,92.5313,1230851,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588925001511/form4-01162025_120109.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,4621,93.5271,432189,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,3552,94.44,335451,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,6144,95.5848,587273,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,5300,96.3272,510534,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,2911,97.5872,284076,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-18,Ken Xie,CEO und Chairman,verkauf,400,98.3125,39325,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-17,Ken Xie,CEO und Chairman,verkauf,14416,97.5722,1406601,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-17,Ken Xie,CEO und Chairman,verkauf,7700,98.4642,758174,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-17,Ken Xie,CEO und Chairman,verkauf,800,99.2088,79367,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924029868/form4-12192024_091242.xml
+2024-12-06,William H. Neukom,Director,kauf,355,98.5,34968,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924028469/form4-12062024_091215.xml
+2024-11-26,Keith Jensen,CFO (bis Mai 2025),verkauf,4076,94.9719,387105,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924027881/form4-11272024_091143.xml
+2024-11-26,Keith Jensen,CFO (bis Mai 2025),verkauf,9983,95.65,954874,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924027881/form4-11272024_091143.xml
+2024-11-26,Keith Jensen,CFO (bis Mai 2025),verkauf,3591,96.4515,346357,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924027881/form4-11272024_091143.xml
+2024-11-19,Keith Jensen,CFO (bis Mai 2025),verkauf,2650,90.5272,239897,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924027334/form4-11202024_091101.xml
+2024-11-19,Keith Jensen,CFO (bis Mai 2025),verkauf,1600,91.3225,146116,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924027334/form4-11202024_091101.xml
+2024-11-13,Ken Xie,CEO und Chairman,verkauf,10145,98.1453,995684,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-13,Ken Xie,CEO und Chairman,verkauf,5213,99.1448,516842,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-13,Ken Xie,CEO und Chairman,verkauf,7538,100.1321,754796,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-12,Ken Xie,CEO und Chairman,verkauf,3731,97.9137,365316,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-12,Ken Xie,CEO und Chairman,verkauf,18807,98.654,1855386,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-12,Ken Xie,CEO und Chairman,verkauf,400,99.315,39726,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026852/form4-11142024_091145.xml
+2024-11-08,Keith Jensen,CFO (bis Mai 2025),verkauf,39421,85.002,3350864,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026580/form4-11122024_091137.xml
+2024-11-08,Keith Jensen,CFO (bis Mai 2025),verkauf,13504,85.9828,1161112,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026580/form4-11122024_091137.xml
+2024-11-08,Keith Jensen,CFO (bis Mai 2025),verkauf,3780,86.9085,328514,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026580/form4-11122024_091137.xml
+2024-11-08,John Whittle,COO,verkauf,31582,85.3784,2696421,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026578/form4-11122024_091142.xml
+2024-11-08,John Whittle,COO,verkauf,6913,86.3946,597246,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026578/form4-11122024_091142.xml
+2024-11-04,Michael Xie,"President und CTO, Director",verkauf,13481,78.6746,1060612,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026133/form4-11052024_091122.xml
+2024-11-04,Michael Xie,"President und CTO, Director",verkauf,11231,79.091,888271,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924026133/form4-11052024_091122.xml
+2024-10-16,Ken Xie,CEO und Chairman,verkauf,23207,81.8904,1900431,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924025235/form4-10162024_101059.xml
+2024-10-16,Ken Xie,CEO und Chairman,verkauf,100,82.45,8245,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924025235/form4-10162024_101059.xml
+2024-10-15,Ken Xie,CEO und Chairman,verkauf,23302,82.6344,1925547,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924025235/form4-10162024_101059.xml
+2024-09-18,Ken Xie,CEO und Chairman,verkauf,22438,74.9005,1680617,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924023644/form4-09182024_090955.xml
+2024-09-18,Ken Xie,CEO und Chairman,verkauf,1100,75.6604,83226,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924023644/form4-09182024_090955.xml
+2024-09-17,Ken Xie,CEO und Chairman,verkauf,23511,75.7502,1780963,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924023644/form4-09182024_090955.xml
+2024-09-06,William H. Neukom,Director,kauf,459,76.18,34967,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924023066/form4-09092024_080906.xml
+2024-08-27,Keith Jensen,CFO (bis Mai 2025),verkauf,10015,75.487,756002,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924022412/form4-08282024_080805.xml
+2024-08-27,Keith Jensen,CFO (bis Mai 2025),verkauf,1970,75.8692,149462,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924022412/form4-08282024_080805.xml
+2024-08-21,John Whittle,COO,verkauf,103325,75.2071,7770774,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924022025/form4-08222024_080808.xml
+2024-08-20,Keith Jensen,CFO (bis Mai 2025),verkauf,3750,75.6216,283581,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924022028/form4-08222024_080837.xml
+2024-08-20,Keith Jensen,CFO (bis Mai 2025),verkauf,500,76.11,38055,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924022028/form4-08222024_080837.xml
+2024-08-14,Ken Xie,CEO und Chairman,verkauf,1829,72.0796,131834,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924021387/form4-08152024_090804.xml
+2024-08-14,Ken Xie,CEO und Chairman,verkauf,20052,73.1056,1465913,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924021387/form4-08152024_090804.xml
+2024-08-14,Ken Xie,CEO und Chairman,verkauf,1812,73.5925,133350,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924021387/form4-08152024_090804.xml
+2024-08-13,Ken Xie,CEO und Chairman,verkauf,4335,70.4127,305239,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924021387/form4-08152024_090804.xml
+2024-08-13,Ken Xie,CEO und Chairman,verkauf,19404,71.2112,1381782,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924021387/form4-08152024_090804.xml
+2024-08-02,Michael Xie,"President und CTO, Director",verkauf,23467,56.0888,1316236,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924020673/form4-08022024_100833.xml
+2024-08-02,Michael Xie,"President und CTO, Director",verkauf,1245,56.6035,70471,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924020673/form4-08022024_100833.xml
+2024-07-16,Ken Xie,CEO und Chairman,verkauf,24246,59.6629,1446587,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924019656/form4-07172024_080754.xml
+2024-07-15,Ken Xie,CEO und Chairman,verkauf,21460,59.9523,1286576,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924019656/form4-07172024_080754.xml
+2024-07-15,Ken Xie,CEO und Chairman,verkauf,2807,60.4869,169787,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924019656/form4-07172024_080754.xml
+2024-06-12,Ken Xie,CEO und Chairman,verkauf,7764,59.5921,462673,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924016646/form4-06132024_080607.xml
+2024-06-12,Ken Xie,CEO und Chairman,verkauf,16492,60.53,998261,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924016646/form4-06132024_080607.xml
+2024-06-11,Ken Xie,CEO und Chairman,verkauf,3778,58.7256,221865,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924016646/form4-06132024_080607.xml
+2024-06-11,Ken Xie,CEO und Chairman,verkauf,20457,59.6753,1220778,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924016646/form4-06132024_080607.xml
+2024-06-06,William H. Neukom,Director,kauf,586,59.5521,34898,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924015814/form4-06062024_090619.xml
+2024-06-05,Keith Jensen,CFO (bis Mai 2025),verkauf,39049,59.22,2312482,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924015816/form4-06062024_090613.xml
+2024-06-05,Keith Jensen,CFO (bis Mai 2025),verkauf,18701,59.6834,1116139,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924015816/form4-06062024_090613.xml
+2024-05-15,Ken Xie,CEO und Chairman,verkauf,24230,60.9045,1475716,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924013358/form4-05162024_080527.xml
+2024-05-14,Ken Xie,CEO und Chairman,verkauf,20361,59.9869,1221393,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924013358/form4-05162024_080527.xml
+2024-05-14,Ken Xie,CEO und Chairman,verkauf,3901,60.357,235453,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924013358/form4-05162024_080527.xml
+2024-05-02,Michael Xie,"President und CTO, Director",verkauf,5074,63.4272,321830,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924012056/form4-05022024_090545.xml
+2024-05-02,Michael Xie,"President und CTO, Director",verkauf,16960,64.6756,1096898,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924012056/form4-05022024_090545.xml
+2024-05-02,Michael Xie,"President und CTO, Director",verkauf,2676,65.1927,174456,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924012056/form4-05022024_090545.xml
+2024-04-17,Ken Xie,CEO und Chairman,verkauf,23904,64.8766,1550810,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924011080/form4-04182024_120437.xml
+2024-04-17,Ken Xie,CEO und Chairman,verkauf,100,65.52,6552,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924011080/form4-04182024_120437.xml
+2024-04-16,Ken Xie,CEO und Chairman,verkauf,23737,64.7374,1536672,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924011080/form4-04182024_120437.xml
+2024-04-16,Ken Xie,CEO und Chairman,verkauf,255,65.5139,16706,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924011080/form4-04182024_120437.xml
+2024-03-13,Ken Xie,CEO und Chairman,verkauf,18783,70.6455,1326934,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007896/form4-03142024_120330.xml
+2024-03-13,Ken Xie,CEO und Chairman,verkauf,4916,71.1532,349789,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007896/form4-03142024_120330.xml
+2024-03-12,Ken Xie,CEO und Chairman,verkauf,23094,71.3867,1648604,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007896/form4-03142024_120330.xml
+2024-03-12,Ken Xie,CEO und Chairman,verkauf,600,71.8133,43088,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007896/form4-03142024_120330.xml
+2024-03-06,William H. Neukom,Director,kauf,497,70.2999,34939,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007055/form4-03062024_090355.xml
+2024-03-06,Judith Sim,Lead Independent Director,verkauf,1807,69.7297,126002,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007178/form4-03072024_090300.xml
+2024-03-06,Judith Sim,Lead Independent Director,verkauf,15867,70.8066,1123488,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007178/form4-03072024_090300.xml
+2024-03-06,Judith Sim,Lead Independent Director,verkauf,2963,71.3186,211317,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924007178/form4-03072024_090300.xml
+2024-02-21,Michael Xie,"President und CTO, Director",zuteilung,35876,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924004847/form4-02222024_090236.xml
+2024-02-21,Ken Xie,CEO und Chairman,zuteilung,72921,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924004851/form4-02222024_100228.xml
+2024-02-14,Ken Xie,CEO und Chairman,verkauf,44338,70.5142,3126459,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924003956/form4-02152024_100253.xml
+2024-02-14,Ken Xie,CEO und Chairman,verkauf,1801,70.0961,126243,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924003956/form4-02152024_100253.xml
+2024-02-13,Ken Xie,CEO und Chairman,verkauf,33310,68.9457,2296581,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924003956/form4-02152024_100253.xml
+2024-02-13,Ken Xie,CEO und Chairman,verkauf,12774,69.3977,886486,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924003956/form4-02152024_100253.xml
+2024-02-12,John Whittle,COO,verkauf,43745,70.429,3080917,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924003521/form4-02132024_090254.xml
+2024-02-02,Michael Xie,"President und CTO, Director",verkauf,37769,66.4385,2509316,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924002511/form4-02052024_090251.xml
+2024-02-02,Michael Xie,"President und CTO, Director",verkauf,600,66.9383,40163,USD,https://www.sec.gov/Archives/edgar/data/1262039/000141588924002511/form4-02052024_090251.xml
+2024-01-24,Michael Xie,"President und CTO, Director",zuteilung,9637,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124002303/doc4.xml
+2024-01-24,Ken Xie,CEO und Chairman,zuteilung,21834,0,0,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124002302/doc4.xml
+2024-01-10,Ken Xie,CEO und Chairman,verkauf,11808,59.5348,702987,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124001453/doc4.xml
+2024-01-10,Ken Xie,CEO und Chairman,verkauf,16244,60.6789,985668,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124001453/doc4.xml
+2024-01-10,Ken Xie,CEO und Chairman,verkauf,18840,61.4029,1156831,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124001453/doc4.xml
+2024-01-09,Ken Xie,CEO und Chairman,verkauf,23165,59.6233,1381174,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124001453/doc4.xml
+2024-01-09,Ken Xie,CEO und Chairman,verkauf,23568,60.6005,1428233,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919124001453/doc4.xml
+2023-12-21,Patrice Perche,Chief Revenue Officer,verkauf,7535,58.2156,438655,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919123059552/doc4.xml
+2023-12-13,Ken Xie,CEO und Chairman,verkauf,47306,55.2216,2612313,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919123058618/doc4.xml
+2023-12-12,Ken Xie,CEO und Chairman,verkauf,5851,53.8759,315228,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919123058618/doc4.xml
+2023-12-12,Ken Xie,CEO und Chairman,verkauf,36331,55.0083,1998507,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919123058618/doc4.xml
+2023-12-12,Ken Xie,CEO und Chairman,verkauf,5270,55.5205,292593,USD,https://www.sec.gov/Archives/edgar/data/1262039/000120919123058618/doc4.xml
