@@ -472,6 +472,15 @@ def build(out_dir: Path, data_dir: Path, now: dt.datetime, online: bool = True) 
         rows.append(row)
         adj = prices[f["t"]]["adj"]
         (fdir / f"{f['t']}.json").write_text(json.dumps({"t": f["t"], "adj": adj}, separators=(",", ":")), encoding="utf-8")
+    # Alle Positionen der US-ETFs (SEC N-PORT, vierteljährlich)
+    try:
+        import holdings
+        hinfo = holdings.build(out_dir, now, online, {r["t"] for r in rows if r["mk"] == "US"})
+        for r in rows:
+            if r["t"] in hinfo:
+                r["hn"], r["hd"] = hinfo[r["t"]]
+    except Exception as e:
+        log(f"  Alle Positionen übersprungen: {e}")
     themes = [[g, n] for g, n, _ in THEMES]
     (out_dir / "funds.json").write_text(json.dumps({"generated": now.isoformat(timespec="minutes"), "themes": themes,
                                                     "rows": rows}, ensure_ascii=False, separators=(",", ":")),

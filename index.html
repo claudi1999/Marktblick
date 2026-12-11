@@ -393,6 +393,7 @@ table.cmp thead th{color:var(--text);font-size:15px}
   table.rec .hide-m{display:none}
 }
 
+
 /* ---------- Research ---------- */
 .rs .sub{font-size:20px;color:var(--soft);margin:0 0 30px}
 .rs hr{border:0;border-top:1px solid var(--line);margin:0}
@@ -445,6 +446,25 @@ table.cmp thead th{color:var(--text);font-size:15px}
   .rs-tools input{margin-left:0;width:100%}
   .rs-go input{width:100%}
 }
+
+/* ---------- Alle Positionen (ETF) ---------- */
+.hold-head{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;color:var(--soft);font-size:15px;margin:6px 0 18px}
+.hold-head b{color:var(--text)}
+.sizebar{display:flex;height:26px;border-radius:4px;overflow:hidden;gap:2px;background:var(--bg);margin:10px 0 10px}
+.sizebar i{display:block;height:100%}
+.sizeleg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-bottom:22px}
+.sizeleg span{display:inline-flex;align-items:center;gap:6px}.sizeleg i{width:11px;height:11px;border-radius:2px;display:inline-block}
+.sizeleg b{color:var(--text);font-weight:600}
+.hold-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 12px}
+.hold-tools input{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:15px;width:260px;color:var(--text)}
+table.hold{width:100%;border-collapse:collapse;font-size:15px}
+table.hold th{text-align:left;color:var(--muted);font-weight:600;font-size:13px;padding:8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.hold td{padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.hold td.num,table.hold th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.hold .nm{color:var(--soft);font-size:14px}
+table.hold tr.rest td{color:var(--muted);font-style:italic}
+.holdwrap{overflow-x:auto}
+@media (max-width:820px){ table.hold .hide-m{display:none} .hold-tools input{width:100%} }
 </style>
 </head>
 <body>
@@ -1523,14 +1543,28 @@ async function compareHTML() {
   const start = series.filter(Boolean).map(s => cut(s.adj, 1095)[0]?.[0]).filter(Boolean).sort().pop();
   const lines = sel.map((r, i) => { const s = series[i]; if (!s) return null; const pts = s.adj.filter(p => p[0] >= start); const b = pts[0]?.[1]; return { name: r.t, short: r.t, color: C4[i], pts: pts.map(p => [p[0], p[1] / b * 100]) }; }).filter(Boolean);
   const row = (label, f) => `<tr><td>${label}</td>${sel.map(r => `<td>${f(r)}</td>`).join("")}</tr>`;
-  // Überschneidung der Top-10
-  const pairs = [];
+  // Überschneidung: mit allen Positionen (SEC), sonst mit den Top-10
+  const hs = await Promise.all(sel.map(r => r.hn ? loadHold(r.t) : null));
+  const pairs = [], details = [];
+  let full = 0;
   for (let i = 0; i < sel.length; i++) for (let j = i + 1; j < sel.length; j++) {
-    const A = new Map((sel[i].top || []).map(x => [x[0], x])), B = (sel[j].top || []);
-    const common = B.filter(x => A.has(x[0]));
-    const ov = common.reduce((s, x) => s + Math.min(x[2], A.get(x[0])[2]), 0);
-    pairs.push(`<tr><td>${esc(sel[i].t)} ↔ ${esc(sel[j].t)}</td><td style="text-align:right">${(sel[i].top || []).length && B.length ? fpct(ov, 1) : "–"}</td><td style="text-align:left">${common.map(x => esc(x[1] || x[0])).join(", ") || "keine gemeinsamen Top-10-Positionen"}</td></tr>`);
+    if (hs[i] && hs[j]) {
+      full++;
+      const A = new Map(); hs[i].rows.forEach(x => { const k = holdKey(x); A.set(k, (A.get(k) || 0) + x[2]); });
+      const B = new Map(); hs[j].rows.forEach(x => { const k = holdKey(x); if (!B.has(k)) B.set(k, [x, 0]); B.get(k)[1] += x[2]; });
+      const common = [...B.entries()].filter(([k]) => A.has(k)).map(([k, [x, w]]) => [x, Math.min(w, A.get(k)), A.get(k), w]).sort((a, b) => b[1] - a[1]);
+      const ov = common.reduce((s, x) => s + x[1], 0), id = `ov${i}${j}`;
+      pairs.push(`<tr><td>${esc(sel[i].t)} ↔ ${esc(sel[j].t)}</td><td style="text-align:right">${fpct(ov, 1)}</td><td style="text-align:left">${num(common.length)} gemeinsame Positionen${common.length ? ` · <a href="#" data-ov="${id}">Liste anzeigen</a>` : ""}</td></tr>`);
+      details.push(`<div id="${id}" hidden><h3 style="margin:24px 0 8px">Gemeinsame Positionen ${esc(sel[i].t)} ↔ ${esc(sel[j].t)}</h3><div class="holdwrap"><table class="hold"><thead><tr><th>Position</th><th class="num">in ${esc(sel[i].t)}</th><th class="num">in ${esc(sel[j].t)}</th><th class="num">Überschneidung</th></tr></thead><tbody>
+        ${common.map(([x, m, a, b]) => `<tr><td>${x[5] ? `<a class="tk" style="font-size:15px" href="#t/${encodeURIComponent(x[5])}">${esc(x[5])}</a> ` : ""}<span class="nm">${esc(x[0])}</span></td><td class="num">${fpct(a, 2)}</td><td class="num">${fpct(b, 2)}</td><td class="num">${fpct(m, 2)}</td></tr>`).join("")}</tbody></table></div></div>`);
+    } else {
+      const A = new Map((sel[i].top || []).map(x => [x[0], x])), B = (sel[j].top || []);
+      const common = B.filter(x => A.has(x[0]));
+      const ov = common.reduce((s, x) => s + Math.min(x[2], A.get(x[0])[2]), 0);
+      pairs.push(`<tr><td>${esc(sel[i].t)} ↔ ${esc(sel[j].t)}</td><td style="text-align:right">${(sel[i].top || []).length && B.length ? fpct(ov, 1) : "–"}</td><td style="text-align:left">${common.map(x => esc(x[1] || x[0])).join(", ") || "keine gemeinsamen Top-10-Positionen"} <span class="hint">(nur Top-10)</span></td></tr>`);
+    }
   }
+  setTimeout(() => document.querySelectorAll("[data-ov]").forEach(a => a.onclick = e => { e.preventDefault(); const d = document.getElementById(a.dataset.ov); d.hidden = !d.hidden; a.textContent = d.hidden ? "Liste anzeigen" : "Liste ausblenden"; }), 0);
   setTimeout(() => wireCharts(), 0);
   return `<table class="cmp"><thead><tr><th></th>${sel.map((r, i) => `<th><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${C4[i]};margin-right:6px"></span><a href="#f/${encodeURIComponent(r.t)}" style="text-decoration:none">${esc(r.t)}</a><div class="hint" style="font-weight:400">${esc(r.n)}</div></th>`).join("")}</tr></thead><tbody>
     ${row("Punktzahl", r => fbadge(r))}
@@ -1547,9 +1581,9 @@ async function compareHTML() {
     <h2 class="plain">Wertentwicklung, 3 Jahre (Start = 100, inkl. Dividenden)</h2>
     <div class="legend" style="margin-top:12px">${lines.map(l => `<span><i style="background:${l.color}"></i>${esc(l.name)}</span>`).join("")}</div>
     ${lines.length >= 2 ? lineChart({ title: "Vergleich", series: lines, fmt: v => v.toFixed(1), labels: true, w: 900, h: 300 }) : ""}
-    <h2 class="plain">Überschneidung der grössten Positionen</h2>
-    <p class="hint">Summe der kleineren Gewichte aller gemeinsamen Top-10-Positionen. Je höher, desto mehr kaufst du mit beiden Fonds dasselbe.</p>
-    <table class="cmp"><tbody>${pairs.join("")}</tbody></table>`;
+    <h2 class="plain">Überschneidung ${full ? "der Positionen" : "der grössten Positionen"}</h2>
+    <p class="hint">Summe der kleineren Gewichte aller gemeinsamen Positionen${full ? " – bei US-ETFs über alle Positionen (SEC-Meldung), sonst über die Top-10" : " der Top-10"}. Je höher, desto mehr kaufst du mit beiden Fonds dasselbe.</p>
+    <table class="cmp"><tbody>${pairs.join("")}</tbody></table>${details.join("")}`;
 }
 PAGES.funds = async function () {
   await Promise.all([loadFunds(), loadStocks().catch(() => null)]);
@@ -1601,6 +1635,13 @@ PAGES.fund = async function (t) {
     wireCharts();
     document.getElementById("fCmp").onclick = () => { toggleList("fcmp", t, 4); render(); };
     document.getElementById("fW").onclick = () => { toggleList("fwatch", t); render(); };
+    const fa = document.getElementById("fAll");
+    if (fa) fa.onclick = async () => {
+      fa.textContent = "Lade …"; fa.disabled = true;
+      const h = await loadHold(t), box = document.getElementById("fHold");
+      if (!h) { box.innerHTML = `<div class="empty">Die Positionsliste konnte nicht geladen werden.</div>`; return; }
+      box.innerHTML = holdHTML(t, h); wireHold(t, h);
+    };
     document.querySelectorAll("#fRange button").forEach(b => b.onclick = () => {
       document.querySelectorAll("#fRange button").forEach(x => x.classList.toggle("on", x === b));
       const tg = document.getElementById("fChart"); tg.innerHTML = lineChart({ title: "Kurs", series: [{ name: "Kurs", pts: cut(s.adj, +b.dataset.d) }], fmt: v => v.toFixed(2), peak: true, refLast: true, w: 900, h: 260 }); wireCharts(tg);
@@ -1630,11 +1671,77 @@ PAGES.fund = async function (t) {
     ${s ? `<h2 class="plain">Kursverlauf inkl. Dividenden</h2><div class="toggle" id="fRange" style="margin-top:14px">${[["1J", 365], ["3J", 1095], ["5J", 1830]].map(([l, d], i) => `<button data-d="${d}" class="${i === 1 ? "on" : ""}">${l}</button>`).join("")}</div>
       <div id="fChart">${lineChart({ title: "Kurs", series: [{ name: "Kurs", pts: cut(s.adj, 1095) }], fmt: v => v.toFixed(2), peak: true, refLast: true, w: 900, h: 260 })}</div>` : ""}
     ${div}${top}
+    ${r.hn ? `<h2 class="plain">Alle Positionen</h2>
+      <p class="hint">Vollständige Liste aus der Meldung an die US-Börsenaufsicht SEC, Stand ${dLong(r.hd)}. Fonds melden ihre Positionen nur vierteljährlich und mit Verzögerung – seither kann sich die Zusammensetzung leicht verändert haben.</p>
+      <div id="fHold"><button class="obtn gold" id="fAll">Alle ${num(r.hn)} Positionen anzeigen</button></div>`
+      : r.mk && r.mk !== "US" ? `<p class="hint" style="margin-top:22px">Für europäische und Schweizer ETFs gibt es keine frei verfügbare vollständige Positionsliste – hier stehen nur die 10 grössten Positionen. Die ganze Liste findest du im Factsheet des Anbieters.</p>` : ""}
   </div>`;
 };
 function goldChart(pts, r, fmt) {
   return lineChart({ title: "Preis", series: [{ name: "Preis", pts: cut(pts, { "3M": 92, "1J": 365, "5J": 1830 }[r]) }], fmt, peak: true, refLast: true });
 }
+
+
+/* ---------- Alle Positionen eines ETF (SEC N-PORT) ---------- */
+const HOLD = {};
+const loadHold = async t => { if (!(t in HOLD)) { try { const x = await fetch(`f/h/${encodeURIComponent(t)}.json`); HOLD[t] = x.ok ? await x.json() : null; } catch (e) { HOLD[t] = null; } } return HOLD[t]; };
+const SIZES = [["Sehr gross (über 200 Mrd. $)", 2e5, "#e0b25a"], ["Gross (10–200 Mrd. $)", 1e4, "#c9922e"], ["Mittel (2–10 Mrd. $)", 2e3, "#9a6c22"],
+  ["Klein (0,3–2 Mrd. $)", 300, "#6e4e1b"], ["Sehr klein (unter 0,3 Mrd. $)", 0, "#4a3615"]];
+const mcText = mc => mc == null ? "–" : fsize(mc * 1e6);
+function holdStats(h) {
+  const st = STOCKS ? new Map(STOCKS.rows.map(x => [x.t, x])) : new Map();
+  const b = SIZES.map(() => 0); let ohne = 0, andere = 0, vs = 0, vw = 0, gut = 0;
+  h.rows.forEach(([name, tk, w, cat, land, link]) => {
+    const r = link ? st.get(link) : null;
+    if (cat !== "Aktie" && cat !== "Vorzugsaktie") { andere += w; return; }
+    if (r && r.mc != null) { const k = SIZES.findIndex(x => r.mc >= x[1]); b[k < 0 ? SIZES.length - 1 : k] += w; } else ohne += w;
+    if (r && r.sc != null) { vs += r.sc * w; vw += w; if (r.sc >= 70) gut += w; }
+  });
+  return { b, ohne, andere, rest: Math.max(0, (h.rest || 0) / 100), v: vw ? Math.round(vs / vw) : null, vw, gut };
+}
+function holdHTML(t, h) {
+  const S = holdStats(h);
+  const parts = [...SIZES.map((x, i) => [x[0], S.b[i], x[2]]), ["Aktien ohne Börsenwert in Marktblick (z. B. ausländische)", S.ohne, "#5f5a50"],
+    ["Andere Anlagen (Anleihen, Liquidität, Derivate)", S.andere, "#3b3934"], ...(S.rest > 0.0005 ? [["Weitere kleine Positionen", S.rest, "#2c2a26"]] : [])].filter(x => x[1] > 0.0005);
+  const tot = parts.reduce((a, x) => a + x[1], 0) || 1;
+  return `<div class="hold-head"><span>Stand <b>${dLong(h.d)}</b></span><span><b>${num(h.n)}</b> Positionen</span>${h.na ? `<span>Fondsvermögen <b>${fsize(h.na)}</b></span>` : ""}<span>Quelle: SEC, Formular N-PORT</span></div>
+    <h3 style="margin:0 0 2px">Aufteilung nach Firmengrösse</h3>
+    <div class="sizebar" role="img" aria-label="Aufteilung nach Firmengrösse">${parts.map(x => `<i style="width:${x[1] / tot * 100}%;background:${x[2]}" title="${esc(x[0])}: ${fpct(x[1], 1)}"></i>`).join("")}</div>
+    <div class="sizeleg">${parts.map(x => `<span><i style="background:${x[2]}"></i>${esc(x[0])} <b>${fpct(x[1], 1)}</b></span>`).join("")}</div>
+    ${S.v != null ? `<p class="hint" style="margin:-8px 0 20px">Value-Blick über alle Positionen: gewichtete Value-Punktzahl <b>${S.v}</b> (deckt ${fpct(S.vw, 0)} des Fonds ab) · ${fpct(S.gut, 1)} des Fonds stecken in Firmen mit 70 Punkten oder mehr.</p>` : ""}
+    <div class="hold-tools"><input id="hQ" placeholder="Position suchen, z. B. Nvidia" aria-label="Position suchen"><button class="btn-small" id="hCsv">CSV herunterladen</button></div>
+    <div class="holdwrap"><table class="hold"><thead><tr><th class="num">#</th><th>Position</th><th class="num">Gewicht</th><th class="num hide-m">Wert im ETF</th><th class="num">Börsenwert</th><th class="num">Value</th><th class="hide-m">Anlage</th><th class="hide-m">Land</th></tr></thead><tbody id="hBody"></tbody></table></div>
+    <button class="btn-small" id="hMore" style="margin-top:12px">Weitere anzeigen</button>`;
+}
+function wireHold(t, h) {
+  const st = STOCKS ? new Map(STOCKS.rows.map(x => [x.t, x])) : new Map();
+  let lim = 100;
+  const draw = () => {
+    const q = (document.getElementById("hQ").value || "").trim().toLowerCase();
+    const rows = h.rows.map((x, i) => [i + 1, ...x]).filter(x => !q || (x[1] + " " + x[2] + " " + (x[6] || "")).toLowerCase().includes(q));
+    document.getElementById("hBody").innerHTML = rows.slice(0, lim).map(([i, name, tk, w, cat, land, link]) => {
+      const r = link ? st.get(link) : null;
+      return `<tr><td class="num" style="color:var(--muted)">${i}</td><td>${link ? `<a class="tk" style="font-size:15px" href="#t/${encodeURIComponent(link)}">${esc(link)}</a> ` : tk ? `<b>${esc(tk)}</b> ` : ""}<span class="nm">${esc(name)}</span></td>
+        <td class="num">${fpct(w, 2)}</td><td class="num hide-m">${h.na ? fsize(w * h.na) : "–"}</td><td class="num">${mcText(r ? r.mc : null)}</td>
+        <td class="num">${r && r.sc != null ? pillHTML(r.sc) : "–"}</td><td class="hide-m">${esc(cat)}</td><td class="hide-m">${esc(land || "–")}</td></tr>`;
+    }).join("") + (!q && h.rest > 0 && lim >= rows.length ? `<tr class="rest"><td></td><td>Weitere ${num(h.n - h.rows.length)} kleine Positionen</td><td class="num">${fpct(h.rest / 100, 2)}</td><td colspan="5"></td></tr>` : "");
+    const more = document.getElementById("hMore");
+    more.style.display = rows.length > lim ? "" : "none";
+    more.textContent = `Weitere ${Math.min(100, rows.length - lim)} von ${num(rows.length - lim)} anzeigen`;
+  };
+  document.getElementById("hQ").oninput = () => { lim = 100; draw(); };
+  document.getElementById("hMore").onclick = () => { lim += 100; draw(); };
+  document.getElementById("hCsv").onclick = () => {
+    const cell = v => v == null ? "" : typeof v === "number" ? String(Math.round(v * 1e6) / 1e6) : `"${String(v).replace(/"/g, '""')}"`;
+    const lines = [["Rang", "Position", "Ticker", "Gewicht", "Wert im ETF (USD)", "Börsenwert (Mio. USD)", "Value-Punktzahl", "Anlage", "Land"].join(";")]
+      .concat(h.rows.map(([name, tk, w, cat, land, link], i) => { const r = link ? st.get(link) : null; return [i + 1, name, link || tk, w, h.na ? Math.round(w * h.na) : null, r ? r.mc : null, r ? r.sc : null, cat, land].map(cell).join(";"); }));
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" }));
+    a.download = `marktblick_${t}_positionen_${h.d}.csv`; a.click();
+  };
+  draw();
+}
+const holdKey = x => x[5] || (x[1] ? "T:" + x[1] : "N:" + x[0].toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\b(inc|corp|corporation|co|ltd|plc|class [a-z]|holdings?)\b/g, "").trim());
 
 
 /* ---------- Research ---------- */
