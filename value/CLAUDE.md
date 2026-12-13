@@ -23,31 +23,16 @@ Antworte auf Deutsch.
                  `_schulden.csv` (Zinsen, Schulden, Cash, Umlaufvermoegen, kurzfr. Verbindlichkeiten, Kreditaufnahme je Jahr) und `_verschuldung.json` (Faelligkeiten, Zinsstruktur,
                  Covenants, Rating, Klumpen – Agent schulden-analyst);
                  `_bewertung.json` (Annahmen innerer Wert, Anleihenrendite – Agent bewertungs-analyst);
-                 `_quartale.csv` (einzelne Quartale/Halbjahre – Agent quartals-extraktor; Q4 nicht eintragen, das Dashboard leitet es ab)
+                 `_quartale.csv` (einzelne Quartale/Halbjahre – Agent quartals-extraktor; Q4 nicht eintragen, das Dashboard leitet es ab);
+                 `_kurse.csv` (Kurse zum Geschaeftsjahresende fuer den Ein-Dollar-Test – Agent bewertungs-analyst);
+                 `_kompetenz.json` (Rueckmeldung zu den Circle-of-Competence-Antworten – Agent kompetenz-pruefer);
+                 `_markt.csv` hat zusaetzlich `wechselkurs,wk_datum,wk_quelle,aktien_je_titel`
 - `charts/`    – erzeugte Charts, Wachstumstabellen und Analysen
 - `scripts/`   – `pdf_zu_text.py`, `charts.py` (PNG-Charts), `dashboard.py` (interaktive HTML-Seite),
-                 `roic.py` (ROIC-Berechnung), `owner_earnings.py` (Owner Earnings),
-                 `sec_daten.py` (Jahreszahlen von US-Firmen direkt von der SEC, ohne PDFs)
-- `sec_user_agent.txt` – eine Zeile mit Name und E-Mail fuer die SEC (wird nicht auf GitHub hochgeladen)
-
-## Marktblick
-Dieser Ordner liegt im GitHub-Repository Marktblick (Unterordner `value/`). Marktblick zeigt fuer jede
-US-Firma automatisch das Dashboard aus den SEC-Daten. Liegen hier fuer eine Firma ausser `daten/<TICKER>.csv`
-weitere Agenten-Dateien (z. B. `_bilanz.csv`, `_owner_earnings.csv`, `_geschaeftsmodell.json`), gilt sie
-als Tiefenanalyse: Marktblick nimmt dann diese Dateien statt der SEC-Daten. Nach einer Analyse die Dateien
-mit GitHub Desktop committen und pushen. `berichte/` und `text/` werden nicht hochgeladen.
-
-## Research-Berichte
-- `/report <Thema>` erstellt einen Marktblick-Research-Bericht (PDF) nach `report/BAUPLAN.md`:
-  Plan abstimmen -> `scripts/report_daten.py` (Zahlen aus der Marktblick-Website) -> report-recherche ->
-  report-analyst -> report-faktencheck -> `scripts/report_pdf.py` (PDF nach `../research/Research-Reports/`).
-- Entwuerfe liegen in `report/<JJJJ-MM-TT>-<kurzname>/` (daten.md, recherche.md, bericht.md, bericht.html).
-- Absender ist immer "Marktblick Research"; keine Texte, Logos oder Werbung anderer Anbieter uebernehmen.
+                 `roic.py` (ROIC-Berechnung), `owner_earnings.py` (Owner Earnings)
 
 ## Regeln
 - Niemals Zahlen schaetzen oder erfinden. Jede Zahl braucht eine Quelle (Datei + Seite).
-  SEC-Daten von `scripts/sec_daten.py` gelten als Quelle ("SEC 10-K eingereicht ... (XBRL)").
-- Bei US-Firmen immer zuerst `python scripts/sec_daten.py <TICKER>` ausfuehren, dann nur Luecken aus PDFs fuellen.
 - Charts immer mit `python scripts/charts.py <TICKER>` erzeugen, nicht neu schreiben.
 - ROIC immer mit `python scripts/roic.py <TICKER>` berechnen, nicht im Kopf.
 - Owner Earnings immer mit `python scripts/owner_earnings.py <TICKER>` berechnen.
@@ -57,4 +42,6 @@ mit GitHub Desktop committen und pushen. `berichte/` und `text/` werden nicht ho
 - Beim Geschaeftsmodell Fakten (mit Seite) und eigene Einschaetzungen (`"Einschaetzung"`) klar trennen.
 - `eigenkapital` und `nettogewinn` immer ohne Minderheiten und ohne Hybridkapital; Hybridkapital separat erfassen.
 - Beim inneren Wert nur Annahmen vorschlagen und begruenden – nie eine Kauf-/Verkaufsempfehlung geben.
+- Kurse nie mit Werten in einer anderen Waehrung vergleichen: immer mit datiertem Wechselkurs umrechnen.
+- Den Circle of Competence entscheidet die Nutzerin selbst; Agenten geben nur Rueckmeldung zu ihren Antworten.
 - Ergebnisse sind Analysehilfen, keine Anlageberatung.

@@ -9,8 +9,13 @@ Berechnet die Owner Earnings aus den Dateien des Agenten owner-earnings-analyst.
                    - Maintenance Capex
                    - Veraenderung Net Working Capital zum Vorjahr
 
-    Maintenance Capex: je Jahr min(Capex, D&A), davon der Durchschnitt aller Jahre;
-                       dieser Durchschnitt gilt fuer jedes Jahr.
+    Maintenance Capex (Erhaltungs-Capex) je Jahr, Methode nach Bruce Greenwald mit Untergrenze:
+                       Wachstums-Capex = (Sachanlagen / Umsatz, Durchschnitt aller Jahre) x Umsatzzuwachs
+                       Erhaltung       = Capex - Wachstums-Capex, mindestens D&A, hoechstens Capex
+                                         (investiert die Firma weniger als sie abschreibt, zaehlt trotzdem D&A:
+                                          Buffett - der Erhalt kostet wegen der Inflation eher MEHR als D&A).
+                       Ohne Sachanlagen oder Umsatz: Erhaltung = D&A.
+                       Davon der Durchschnitt aller Jahre; dieser gilt fuer jedes Jahr.
     Net Working Capital: Bilanzwerte der Positionen, die in der Cashflow-Rechnung unter
                        "Veraenderung der Vermoegenswerte und Schulden" stehen
                        (Aktiva - Passiva). Ohne Vorjahr: Wert aus der Cashflow-Rechnung.
@@ -73,6 +78,47 @@ def normale_steuerquote(ticker: str):
     return info["normal"], info["normal_art"]
 
 
+PPE_MUSTER = r"sachanlag|property, plant|property plant|\bppe\b"
+OHNE_PPE = r"nutzungsrecht|right-of-use|leasing|als finanzinvestition"
+
+
+def sachanlagen_umsatz(ticker: str, jahre: list):
+    """Sachanlagen (netto) und Umsatz je Jahr: Hauptdaten, sonst Bilanz des roic-analyst."""
+    haupt = pd.read_csv(DATEN / f"{ticker}.csv", comment="#").drop_duplicates("jahr", keep="last").set_index("jahr")
+    def spalte(sp):
+        if sp in haupt and haupt[sp].notna().any():
+            return {j: _z(haupt.at[j, sp]) if j in haupt.index else None for j in jahre}
+        return None
+    ppe, umsatz = spalte("sachanlagen"), spalte("umsatz") or {}
+    if ppe is None:
+        b = _csv(f"{ticker}_bilanz.csv")
+        if b is not None:
+            pos = b["position"].astype(str)
+            m = (b["seite"].astype(str).str.lower() == "aktiv") & pos.str.contains(PPE_MUSTER, case=False, regex=True) \
+                & ~pos.str.contains(OHNE_PPE, case=False, regex=True)
+            g = b[m].groupby("jahr")["betrag"].sum()
+            if len(g):
+                ppe = {j: float(g[j]) if j in g.index else None for j in jahre}
+    return ppe or {}, umsatz
+
+
+def erhaltungs_capex(jahre, capex, da, ppe, umsatz):
+    """Erhaltungs-Capex je Jahr (siehe Kopf der Datei). Gibt (dict je Jahr, Kapitalbindung, Methode) zurueck."""
+    q = [ppe[j] / umsatz[j] for j in jahre if ppe.get(j) and umsatz.get(j)]
+    k = statistics.mean(q) if q else None
+    erg = {}
+    for j in jahre:
+        c, d = capex.get(j), da.get(j)
+        if c is None or d is None:
+            continue
+        if k is not None and umsatz.get(j) is not None and umsatz.get(j - 1) is not None:
+            wachstum = k * max(umsatz[j] - umsatz[j - 1], 0)
+            erg[j] = max(d, min(c, c - wachstum))
+        else:
+            erg[j] = d
+    return erg, k, "Greenwald (Sachanlagen/Umsatz x Umsatzzuwachs), mindestens D&A" if k is not None else "D&A (Sachanlagen fehlen)"
+
+
 def lade_rohdaten(ticker: str):
     """Liest alle Eingaben; None, wenn die Grunddatei fehlt."""
     oe = _csv(f"{ticker}_owner_earnings.csv")
@@ -130,7 +176,8 @@ def lade_rohdaten(ticker: str):
                        "quelle": str(getattr(r, "quelle", "") or ""), "sbc": sbc})
     notiz = DATEN / f"{ticker}_owner_earnings_notizen.md"
     steuer, steuer_art = normale_steuerquote(ticker)
-    return {"jahre": jahre, "grund": grund, "sonder": sonder, "nwc": nwc, "nc": nc,
+    ppe, umsatz = sachanlagen_umsatz(ticker, sorted(set(jahre) | {min(jahre) - 1}))
+    return {"jahre": jahre, "grund": grund, "sonder": sonder, "nwc": nwc, "nc": nc, "ppe": ppe, "umsatz": umsatz,
             "steuer": steuer, "steuer_art": steuer_art,
             "notizen": notiz.read_text(encoding="utf-8") if notiz.exists() else ""}
 
@@ -145,8 +192,8 @@ def berechne(roh: dict, leasing_abziehen=True):
             return None
         return da - (g[j]["rou"] or 0) if leasing_abziehen else da
 
-    mc_jahr = {j: min(g[j]["capex"], da_verw(j)) for j in jahre
-               if g[j]["capex"] is not None and da_verw(j) is not None}
+    mc_jahr, _, _ = erhaltungs_capex(jahre, {j: g[j]["capex"] for j in jahre}, {j: da_verw(j) for j in jahre},
+                                     roh.get("ppe", {}), roh.get("umsatz", {}))
     mc_schnitt = statistics.mean(mc_jahr.values()) if mc_jahr else None
 
     # NWC je Stichtag (alle Jahre im Working-Capital-File, auch Vorjahre)
@@ -211,7 +258,9 @@ def main():
     z.columns = ["Jahr", "Nettogewinn", "- Sonder", "= bereinigt", "+ D&A", "+ Non-cash", "- Maint.Capex",
                  "- dNWC", "Owner Earnings", "je Aktie", "SBC (nicht addiert)"]
     print(f"\n=== {t}: Owner Earnings ===")
-    print(f"Maintenance Capex (Durchschnitt aller Jahre von min(Capex, D&A)): {mc:,.0f}" if mc is not None
+    _, k, methode = erhaltungs_capex(roh["jahre"], {}, {}, roh.get("ppe", {}), roh.get("umsatz", {}))
+    print(f"Maintenance Capex (Durchschnitt aller Jahre, Methode: {methode}"
+          + (f", Sachanlagen/Umsatz {k:.2f}" if k is not None else "") + f"): {mc:,.0f}" if mc is not None
           else "Maintenance Capex: nicht berechenbar")
     print(f"Geschaetzte Steuereffekte mit {roh['steuer']:.1f} % ({roh['steuer_art']})")
     print(z.round(2).to_string(index=False))

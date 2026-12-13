@@ -96,8 +96,10 @@ def daten_json(ticker: str, df: pd.DataFrame) -> str:
         "management": management_json(ticker),
         "geschaeftsmodell": geschaeftsmodell_json(ticker),
         "bewertung": bewertung_json(ticker),
+        "kompetenz": kompetenz_json(ticker),
         "verschuldung": verschuldung_json(ticker, [int(j) for j in df["jahr"]]),
         "quartale": quartale_json(ticker, df),
+        "kurse": kurse_json(ticker, [int(j) for j in df["jahr"]], str(erst.get("waehrung", ""))),
     }, ensure_ascii=False)
 
 
@@ -256,6 +258,17 @@ def verschuldung_json(ticker: str, jahre: list):
     return out if gefunden else None
 
 
+def kompetenz_json(ticker: str):
+    """Rueckmeldung des Agenten kompetenz-pruefer zu den Circle-of-Competence-Antworten; None, wenn nicht vorhanden."""
+    pfad = DATEN / f"{ticker}_kompetenz.json"
+    if not pfad.exists():
+        return None
+    try:
+        return json.loads(pfad.read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as e:
+        return {"fehler": f"Zeile {e.lineno}, Spalte {e.colno}: {e.msg}"}
+
+
 def bewertung_json(ticker: str):
     """Annahmen fuer den inneren Wert (Agent bewertungs-analyst); None, wenn nicht vorhanden."""
     pfad = DATEN / f"{ticker}_bewertung.json"
@@ -381,6 +394,30 @@ def preis_json(ticker: str):
     return {"pv": pv, "aussagen": aus, "notizen": notiz.read_text(encoding="utf-8") if notiz.exists() else ""}
 
 
+def kurse_json(ticker: str, jahre: list, waehrung: str):
+    """Historische Aktienkurse zum Geschaeftsjahresende (daten/<TICKER>_kurse.csv, Agent bewertungs-analyst),
+    je Stammaktie in Berichtswaehrung. Ohne Wechselkurs bei abweichender Waehrung: None."""
+    pfad = DATEN / f"{ticker}_kurse.csv"
+    if not pfad.exists():
+        return None
+    k = pd.read_csv(pfad, comment="#").drop_duplicates("jahr", keep="last").set_index("jahr")
+    werte, fehlt = [], []
+    for j in jahre:
+        if j not in k.index or pd.isna(k.at[j, "kurs"]):
+            werte.append(None); continue
+        kw = str(k.at[j, "waehrung"]).upper().strip() if "waehrung" in k and pd.notna(k.at[j, "waehrung"]) else waehrung.upper()
+        fx = 1.0
+        if waehrung and kw != waehrung.upper():
+            if "wechselkurs" in k and pd.notna(k.at[j, "wechselkurs"]):
+                fx = float(k.at[j, "wechselkurs"])
+            else:
+                werte.append(None); fehlt.append(int(j)); continue
+        pro = float(k.at[j, "aktien_je_titel"]) if "aktien_je_titel" in k and pd.notna(k.at[j, "aktien_je_titel"]) else 1.0
+        werte.append(float(k.at[j, "kurs"]) * fx / pro)
+    return {"werte": werte, "ohne_wechselkurs": fehlt,
+            "quelle": str(k["quelle"].dropna().iloc[-1]) if "quelle" in k and k["quelle"].notna().any() else ""}
+
+
 def markt_json(ticker: str):
     """Aktueller Kurs / Boersenwert aus daten/<TICKER>_markt.csv (letzte Zeile), falls vorhanden."""
     pfad = DATEN / f"{ticker}_markt.csv"
@@ -392,9 +429,14 @@ def markt_json(ticker: str):
     r = m.iloc[-1]
     def z(sp):
         return None if sp not in m or pd.isna(r[sp]) else float(r[sp])
-    return {"datum": str(r.get("datum", "")), "kurs": z("kurs"), "aktien": z("aktien"),
-            "boersenwert": z("boersenwert"), "waehrung": str(r.get("waehrung", "") or ""),
-            "quelle": str(r.get("quelle", "") or "")}
+    def t(sp):
+        return "" if sp not in m or pd.isna(r[sp]) else str(r[sp])
+    return {"datum": t("datum"), "kurs": z("kurs"), "aktien": z("aktien"),
+            "boersenwert": z("boersenwert"), "waehrung": t("waehrung"), "quelle": t("quelle"),
+            # 1 Einheit Kurswaehrung = wechselkurs Einheiten Berichtswaehrung (nur noetig, wenn die Waehrungen abweichen)
+            "wechselkurs": z("wechselkurs"), "wk_datum": t("wk_datum"), "wk_quelle": t("wk_quelle"),
+            # wie viele Aktien ein gehandelter Titel verkoerpert (ADR: z. B. 0.5); Vorgabe 1
+            "aktien_je_titel": z("aktien_je_titel")}
 
 
 def owner_json(ticker: str, jahre: list):
@@ -520,7 +562,9 @@ h1 { margin: 0; font-size: 28px; letter-spacing: -0.01em; }
 .kpi .value { font-size: 26px; font-weight: 650; margin-top: 4px; font-variant-numeric: tabular-nums; }
 .kpi .hint { font-size: 12px; color: var(--text-3); margin-top: 2px; }
 .kpi .hint.pos { color: var(--good); } .kpi .hint.neg { color: var(--bad); }
+.kpi .hint span.neg { color: var(--warn); }
 .q-sek, .q-hinweis { display: none; }
+body:not(.q-an) .q-hinweis { display: none !important; }
 body.q-an .tab-panel.q-faehig > .q-sek { display: block; }
 body.q-an .tab-panel.q-faehig > :not(.q-sek) { display: none !important; }
 body.q-an .q-hinweis { display: block; margin-bottom: 16px; }
@@ -681,6 +725,18 @@ footer { margin-top: 24px; color: var(--text-3); font-size: 12px; }
 #iw-tabelle td:first-child, #iw-tabelle th:first-child { text-align: left; }
 .iw-gut { background: var(--good-bg); } .iw-mittel { background: var(--warn-bg); } .iw-schlecht { background: var(--bad-bg); }
 .iw-mitte { font-weight: 700; outline: 2px solid var(--text-1); outline-offset: -2px; }
+.bc-frage .chead { align-items: flex-start; flex-wrap: nowrap; gap: 12px; }
+.bc-frage .chead > div { flex: 1; }
+.bc-frage .chead > .badge { white-space: nowrap; }
+.bc-link { margin: 4px 6px 0 0; font-size: 12px; padding: 4px 10px; }
+.bc-coc-frage { margin: 14px 0; }
+.bc-coc-frage label { display: block; margin-bottom: 6px; }
+.bc-coc-frage label .note { display: block; font-size: 12px; color: var(--text-3); font-weight: 400; }
+.bc-coc-frage textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 14px; color: var(--text-1); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+.bc-fb { margin-top: 6px; font-size: 13px; }
+.bc-aktionen { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 8px; }
+#buffett .note { font-size: 12px; color: var(--text-3); }
 #liq .note { font-size: 12px; color: var(--text-3); }
 #vs .note { font-size: 12px; color: var(--text-3); }
 #epsroe .note { font-size: 12px; color: var(--text-3); }
@@ -725,6 +781,16 @@ footer { margin-top: 24px; color: var(--text-3); font-size: 12px; }
   <div id="branche-banner"></div>
   <nav class="tabs" id="tabs" role="tablist" aria-label="Bereiche"></nav>
 
+  <section id="buffett" hidden>
+    <div class="seg-head">
+      <div><h2>Buffett-Check</h2><p>Buffetts vier Fragen: ein Geschäft, das ich verstehe – mit guten langfristigen Aussichten – geführt von ehrlichen, fähigen Leuten – zu einem vernünftigen Preis. Bei Buffett genügt ein einziges Nein.</p></div>
+    </div>
+    <div class="card callout" id="bc-urteil" style="margin-bottom:16px"></div>
+    <div class="grid" id="bc-fragen"></div>
+    <div class="card callout" id="bc-finanz" style="margin:16px 0"></div>
+    <div class="card" id="bc-coc"></div>
+  </section>
+
   <section class="kpis" id="kpis"></section>
 
   <section class="card verdict" id="urteil"></section>
@@ -767,7 +833,7 @@ footer { margin-top: 24px; color: var(--text-3); font-size: 12px; }
       </div>
       <h4 style="margin:0 0 6px;font-size:14px">Einbehaltene Gewinne je Jahr</h4>
       <div class="table-wrap"><table id="epsroe-tabelle"></table></div>
-      <div class="note" style="margin-top:6px">Rendite auf einbehaltene Gewinne = Zuwachs EPS ÷ Summe einbehaltener Gewinne je Aktie (EPS − Dividende) vom ersten bis zum vorletzten Jahr. ≥ 15 % gut, 10–15 % mittel, &lt; 10 % schwach.</div>
+      <div class="note" style="margin-top:6px">Ein-Dollar-Test (Buffett, Brief 1984) = Kursanstieg je Aktie ÷ Summe der einbehaltenen Gewinne je Aktie (EPS − Dividende) über mindestens 5 Jahre. ≥ 1.00 bestanden: Jeder einbehaltene Franken hat mindestens einen Franken Börsenwert geschaffen. Je Aktie gerechnet, damit Aktienrückkäufe nicht verfälschen; Kurse in Berichtswährung.</div>
     </div>
     <div class="card wide" id="bvps" hidden>
       <div class="chead"><div><h3>Buchwert je Aktie – wächst die Substanz?</h3>
@@ -1258,7 +1324,7 @@ footer { margin-top: 24px; color: var(--text-3); font-size: 12px; }
         <div class="calc" id="oe-calc" style="margin-top:14px"></div>
       </div>
       <div class="card">
-        <div class="chead"><div><h3>Maintenance Capex</h3><div class="note">Je Jahr min(Capex, D&amp;A) – der Durchschnitt aller Jahre gilt für jedes Jahr</div></div>
+        <div class="chead"><div><h3>Maintenance Capex</h3><div class="note" id="oe-mc-note">Erhaltungs-Capex je Jahr = Capex − Wachstums-Capex, mindestens D&amp;A – der Durchschnitt aller Jahre gilt für jedes Jahr</div></div>
           <label class="steuer-ctl" id="oe-leasing-l"><input type="checkbox" id="oe-leasing"> Leasing-Abschreibungen abziehen</label></div>
         <div class="canvas"><canvas id="c-mcapex"></canvas></div>
       </div>
@@ -1394,15 +1460,35 @@ function kopf() {
   document.title = `${D.ticker} – Dashboard`;
 }
 
+function cagrRobust(k) {
+  // CAGR mit Schutz vor sehr kleiner Basis: Liegt der Startwert bei einer Marge unter 5 % (EPS: Nettomarge),
+  // wird mit 3-Jahres-Durchschnitten am Anfang und Ende gerechnet.
+  const w = serie(k); if (!w) return null;
+  const roh = cagr(w), jahre = bereich().jahre, u = serie("umsatz");
+  const gl = w.map((v, i) => [i, v]).filter(([, v]) => v != null);
+  if (gl.length < 2 || k === "umsatz" || k.startsWith("aktien")) return { g: roh, klein: false };
+  const [i0, a] = gl[0], [, b] = gl[gl.length - 1];
+  const basisW = k.startsWith("eps") ? serie("nettogewinn") : w;
+  const marge0 = basisW && u && u[i0] ? basisW[i0] / u[i0] * 100 : null;
+  const klein = a <= 0 || (marge0 != null ? marge0 < 5 : b / a > 10);
+  if (!klein) return { g: roh, klein: false };
+  if (gl.length < 6) return { g: null, klein: true, roh, marge0, hinweis: "Startwert sehr klein – zu wenige Jahre für einen geglätteten Wert" };
+  const A = gl.slice(0, 3), B = gl.slice(-3);
+  const ma = A.reduce((s, [, v]) => s + v, 0) / 3, mb = B.reduce((s, [, v]) => s + v, 0) / 3;
+  const n = jahre[B[1][0]] - jahre[A[1][0]];
+  if (!(ma > 0 && mb > 0 && n > 0)) return { g: null, klein: true, roh, marge0, hinweis: "Startwerte nicht positiv" };
+  return { g: (Math.pow(mb / ma, 1 / n) - 1) * 100, klein: true, roh, marge0,
+    hinweis: `geglättet: Ø ${jahre[A[0][0]]}–${jahre[A[2][0]]} vs. Ø ${jahre[B[0][0]]}–${jahre[B[2][0]]}` };
+}
 function kpis() {
   const kacheln = [
     ["umsatz", "Umsatz"], ["operatives_ergebnis", "EBIT"], ["nettogewinn", "Nettogewinn"],
     ["free_cashflow", "Free Cashflow"], ["eps_verwaessert", "Gewinn je Aktie"]
   ].filter(([k]) => R[k]).map(([k, t]) => {
-    const w = serie(k), g = cagr(w);
-    return `<div class="card kpi"><div class="label">${t} · CAGR</div>
-      <div class="value">${pct(g)}</div>
-      <div class="hint">${fmt(w[0], k.startsWith("eps") ? 2 : 0)} → ${fmt(w[w.length-1], k.startsWith("eps") ? 2 : 0)}</div></div>`;
+    const w = serie(k), c = cagrRobust(k), d = k.startsWith("eps") ? 2 : 0;
+    return `<div class="card kpi"><div class="label">${t} · CAGR${c && c.klein ? " (geglättet)" : ""}</div>
+      <div class="value">${pct(c ? c.g : null)}</div>
+      <div class="hint">${fmt(w[0], d)} → ${fmt(w[w.length-1], d)}${c && c.klein ? `<br><span class="neg">⚠ sehr kleine Basis${c.marge0 != null ? ` (Marge ${fmt(c.marge0, 1)} %)` : ""} – ungeglättet ${pct(c.roh)}</span>` : ""}</div></div>`;
   });
   for (const [k, t] of [["bruttogewinn", "Gross Margin (Bruttomarge)"],
                         ["operatives_ergebnis", "Operating Margin (EBIT-Marge)"]]) {
@@ -1415,12 +1501,16 @@ function kpis() {
       <div class="value">${pct(g.ende, 1, false)}</div>
       <div class="hint">${d >= 0 ? "▲" : "▼"} ${fmt(Math.abs(d), 1)} Prozentpunkte seit ${g.jStart}</div></div>`);
   }
-  const bk = bvpsKachel(); if (bk) kacheln.splice(Math.min(5, kacheln.length), 0, bk);
   document.getElementById("kpis").innerHTML = kacheln.join("");
 }
 
 function urteil() {
-  const gu = cagr(serie("umsatz")), ge = cagr(serie("operatives_ergebnis"));
+  const cu = cagrRobust("umsatz"), ce = cagrRobust("operatives_ergebnis");
+  let gu = cu ? cu.g : null, ge = ce ? ce.g : null;
+  if (ce && ce.klein && ce.g != null) {   // beide auf dieselbe geglättete Basis stellen
+    const w = serie("umsatz"), J = bereich().jahre, gl = w.map((v, i) => [i, v]).filter(([, v]) => v != null);
+    if (gl.length >= 6) { const A = gl.slice(0, 3), B = gl.slice(-3); gu = (Math.pow(B.reduce((s, [, v]) => s + v, 0) / A.reduce((s, [, v]) => s + v, 0), 1 / (J[B[1][0]] - J[A[1][0]])) - 1) * 100; }
+  }
   let cls = "na", label = "NICHT BERECHENBAR", h = "Umsatz vs. operatives Ergebnis",
       t = "Für den Vergleich braucht es positive Werte für Umsatz und EBIT am Anfang und Ende des Zeitraums.";
   if (gu != null && ge != null) {
@@ -1432,6 +1522,11 @@ function urteil() {
       cls = "bad"; label = "! WARNSIGNAL";
       t = "Der Umsatz wächst schneller als das operative Ergebnis. Die Kosten sind stärker gestiegen bzw. die Margen gesunken – möglicher Hinweis auf fehlende Preissetzungsmacht.";
     }
+  }
+  if (ce && ce.klein) {
+    h += " (geglättet)";
+    t += ` <b>Achtung:</b> Das EBIT startete von einer sehr kleinen Basis${ce.marge0 != null ? ` (EBIT-Marge ${fmt(ce.marge0, 1)} %)` : ""} – der einfache CAGR (${pct(ce.roh)}) ist dadurch stark überzeichnet. Verglichen werden deshalb 3-Jahres-Durchschnitte (${ce.hinweis.replace("geglättet: ", "")}). Aussagekräftiger ist hier der Margenverlauf.`;
+    if (cls === "good") label = "✓ GUTES ZEICHEN – BASIS KLEIN";
   }
   document.getElementById("urteil").innerHTML =
     `<span class="badge ${cls}">${label}</span><div><h2>${h}</h2><p>${t}</p></div>`;
@@ -2185,9 +2280,17 @@ function sonderListe() {
 function oeRechnung() {
   const g = OE.grund;
   const daV = D.jahre.map((j, i) => g.da[i] == null ? null : g.da[i] - (OANP.leasing ? (g.rou[i] || 0) : 0));
-  const mcJ = D.jahre.map((j, i) => g.capex[i] != null && daV[i] != null ? Math.min(g.capex[i], daV[i]) : null);
+  // Erhaltungs-Capex nach Greenwald, mindestens D&A, höchstens Capex (wie scripts/owner_earnings.py)
+  const PPE = D.kapital && D.kapital.ppe ? D.kapital.ppe : null, UMS = R.umsatz ? R.umsatz.werte : null;
+  const kq = PPE && UMS ? D.jahre.map((j, i) => PPE[i] && UMS[i] ? PPE[i] / UMS[i] : null).filter(v => v != null) : [];
+  const kBind = kq.length ? kq.reduce((a, b) => a + b, 0) / kq.length : null;
+  const wachsCx = D.jahre.map((j, i) => kBind != null && UMS && i > 0 && UMS[i] != null && UMS[i - 1] != null && D.jahre[i - 1] === j - 1 ? kBind * Math.max(UMS[i] - UMS[i - 1], 0) : null);
+  const mcJ = D.jahre.map((j, i) => g.capex[i] == null || daV[i] == null ? null
+    : wachsCx[i] == null ? daV[i] : Math.max(daV[i], Math.min(g.capex[i], g.capex[i] - wachsCx[i])));
   const mcW = mcJ.filter(v => v != null);
   const mc = mcW.length ? mcW.reduce((a, b) => a + b, 0) / mcW.length : null;
+  const altW = D.jahre.map((j, i) => g.capex[i] != null && daV[i] != null ? Math.min(g.capex[i], daV[i]) : null).filter(v => v != null);
+  const mcAlt = altW.length ? altW.reduce((a, b) => a + b, 0) / altW.length : null;
   const nwcJ = {};
   for (const p of OE.nwc) {
     if (OANP.nwc[nKey(p)] === false) continue;
@@ -2195,7 +2298,7 @@ function oeRechnung() {
   }
   const sl = sonderListe();
   const nl = ncListe();
-  const o = { daV, mcJ, mc, mcAnzahl: mcW.length, nwcJ, sonder: sl, ncl: nl, nc: [], ni: [], sond: [], niBer: [], dnwc: [], dnwcQ: [], dnwcCf: [], oe: [], oeAktie: [], hinweise: [] };
+  const o = { daV, mcJ, mc, mcAlt, kBind, wachsCx, mcAnzahl: mcW.length, nwcJ, sonder: sl, ncl: nl, nc: [], ni: [], sond: [], niBer: [], dnwc: [], dnwcQ: [], dnwcCf: [], oe: [], oeAktie: [], hinweise: [] };
   D.jahre.forEach((j, i) => {
     const fl = [];
     const eff = sl.filter(s => s.jahr === j && s.ber);
@@ -2231,13 +2334,36 @@ function letzteAktien() {
   for (let i = a.length - 1; i >= 0; i--) if (a[i] != null) return [a[i], D.jahre[i]];
   return [null, null];
 }
-function boersenwert() {
-  // in derselben Einheit wie die Owner Earnings (Mio. oder Tsd.)
+// Währung: Kurs und Börsenwert immer in die Berichtswährung umrechnen, bevor verglichen wird
+function waehrungsFaktor() {
   if (!MARKT) return null;
+  const kw = String(MARKT.waehrung || "").toUpperCase().trim(), bw = String(D.waehrung || "").toUpperCase().trim();
+  if (MARKT.herkunft === "manuell" || !kw || !bw || kw === bw) return { fx: 1, umgerechnet: false, text: "" };
+  if (MARKT.wechselkurs > 0) return { fx: MARKT.wechselkurs, umgerechnet: true,
+    text: `1 ${kw} = ${fmt(MARKT.wechselkurs, 4)} ${bw}${MARKT.wk_datum ? ", " + MARKT.wk_datum : ""}${MARKT.wk_quelle ? ", " + MARKT.wk_quelle : ""}` };
+  return { fehlt: true, grund: `Kurs in ${kw}, Berichte in ${bw} – es fehlt ein datierter Wechselkurs in der Kursdatei (Spalten wechselkurs, wk_datum, wk_quelle).` };
+}
+function kursJeAktie() {
+  // Kurs je Stammaktie in Berichtswährung (berücksichtigt Wechselkurs und ADR-Verhältnis)
+  if (!MARKT) return null;
+  const f = waehrungsFaktor(); if (f.fehlt) return { fehlt: true, grund: f.grund };
+  const proTitel = MARKT.aktien_je_titel > 0 ? MARKT.aktien_je_titel : 1;
+  const adr = proTitel !== 1 ? `1 Titel = ${fmt(proTitel, 4)} Aktien` : "";
+  const text = [f.text, adr].filter(Boolean).join(" · ");
+  if (MARKT.kurs) return { kurs: MARKT.kurs * f.fx / proTitel, umgerechnet: f.umgerechnet || proTitel !== 1, text };
+  const [akt] = MARKT.aktien ? [MARKT.aktien] : letzteAktien();
+  if (MARKT.boersenwert && akt) return { kurs: MARKT.boersenwert * f.fx / akt, umgerechnet: f.umgerechnet, text: f.text };
+  return null;
+}
+function boersenwert() {
+  // in derselben Einheit und Währung wie die Owner Earnings (Mio. oder Tsd.)
+  if (!MARKT) return null;
+  const f = waehrungsFaktor(); if (f.fehlt) return { fehlt: true, grund: f.grund };
   const faktor = /tsd|tausend/i.test(D.einheit) ? 1000 : 1;
-  if (MARKT.boersenwert) return { wert: MARKT.boersenwert * faktor, art: "Börsenwert" };
+  if (MARKT.boersenwert) return { wert: MARKT.boersenwert * faktor * f.fx, art: "Börsenwert", fxText: f.text };
   const [akt, jahr] = MARKT.aktien ? [MARKT.aktien, null] : letzteAktien();
-  if (MARKT.kurs && akt) return { wert: MARKT.kurs * akt * faktor, art: "Kurs × Aktien", akt, jahr };
+  const proTitel = MARKT.aktien_je_titel > 0 ? MARKT.aktien_je_titel : 1;
+  if (MARKT.kurs && akt) return { wert: MARKT.kurs / proTitel * f.fx * akt * faktor, art: "Kurs × Aktien", akt, jahr, fxText: f.text };
   return null;
 }
 function oeYield() {
@@ -2256,14 +2382,15 @@ function oeYield() {
   }
   document.getElementById("markt-reset").hidden = !(MARKT && MARKT.herkunft === "manuell" && D.markt);
   let r;
-  if (!bw) r = "Trage den heutigen Aktienkurs oder Börsenwert ein – oder lass ihn von Claude Code holen.";
+  if (bw && bw.fehlt) r = `⚠ ${bw.grund} Ohne Umrechnung wäre die Rendite falsch – deshalb nicht berechnet.`;
+  else if (!bw) r = "Trage den heutigen Aktienkurs oder Börsenwert ein – oder lass ihn von Claude Code holen.";
   else {
     const multiple = y ? `Kehrwert: Börsenwert = ${fmt(100 / y, 1)} × Ø Owner Earnings` : "";
     r = `${fmt(avg)} / ${fmt(bw.wert)} ${EINHEIT}` +
-      (bw.art === "Kurs × Aktien" ? ` (Börsenwert = Kurs ${fmt(MARKT.kurs, 2)} × ${fmt(bw.akt, 0)} Mio. Aktien${bw.jahr ? " verwässert " + bw.jahr : ""})` : "") +
+      (bw.art === "Kurs × Aktien" ? ` (Börsenwert = Kurs ${fmt(MARKT.kurs, 2)}${MARKT.waehrung ? " " + MARKT.waehrung : ""} × ${fmt(bw.akt, 0)} Mio. Aktien${bw.jahr ? " verwässert " + bw.jahr : ""})` : "") +
       ` · ${multiple}` +
       ` · Stand ${MARKT.datum || "unbekannt"}${MARKT.herkunft === "datei" && MARKT.quelle ? ", Quelle: " + MARKT.quelle : MARKT.herkunft === "manuell" ? ", von dir eingetragen" : ""}` +
-      (MARKT.waehrung && D.waehrung && MARKT.waehrung !== D.waehrung ? ` · ⚠ Kurs in ${MARKT.waehrung}, Berichte in ${D.waehrung}` : "");
+      (bw.fxText ? ` · umgerechnet: ${bw.fxText}` : "");
   }
   document.getElementById("oe-yield-rechnung").textContent = r;
   buchwert();   // Kurs/Buchwert aktualisieren
@@ -2352,8 +2479,13 @@ function owner() {
   zeichne("c-mcapex", { type: "bar", data: { labels: jahre, datasets: [
     balken("Capex", cut("mcJ").map((v, i) => OE.grund.capex[start + i]), css("--s1")),
     balken(OANP.leasing ? "D&A (ohne Leasing)" : "D&A", cut("daV"), css("--s3")),
+    { ...balken("Erhaltungs-Capex je Jahr", cut("mcJ"), css("--s2")) },
     { ...linie(`Ø Maintenance Capex ${fmt(OER.mc)}`, jahre.map(() => OER.mc), css("--text-1")), type: "line", borderDash: [5, 4], pointRadius: 0, pointHoverRadius: 0, borderWidth: 1.5 }
   ] }, options: cm });
+  document.getElementById("oe-mc-note").innerHTML = OER.kBind != null
+    ? `Erhaltungs-Capex = Capex − Wachstums-Capex (Sachanlagen/Umsatz ${fmt(OER.kBind, 2)} × Umsatzzuwachs, Methode Greenwald), mindestens D&amp;A, höchstens Capex. Buffett: Der Erhalt kostet wegen der Inflation eher mehr als die Abschreibungen. Ø aller Jahre gilt für jedes Jahr.` +
+      (OER.mcAlt != null && Math.abs(OER.mcAlt - OER.mc) > 0.5 ? ` Zum Vergleich die frühere Methode min(Capex, D&amp;A): Ø ${fmt(OER.mcAlt)}.` : "")
+    : `Sachanlagen fehlen – Erhaltungs-Capex = D&amp;A (Untergrenze nach Buffett). Ø aller Jahre gilt für jedes Jahr.`;
   document.getElementById("oe-leasing").checked = OANP.leasing;
   const hatRou = OE.grund.rou.some(v => v);
   document.getElementById("oe-leasing-l").hidden = !hatRou;
@@ -2755,6 +2887,7 @@ function kapital() {
 
 // ---------- Tabs ----------
 const TABS = [   // [id, Name, Inhalt, Gruppe in der Seitenleiste]
+  ["buffett", "Buffett-Check", () => [document.getElementById("buffett")], "Überblick"],
   ["uebersicht", "Übersicht", () => [document.getElementById("kpis"), document.getElementById("urteil"), document.querySelector(".wrap > section.grid"), document.getElementById("anwendbar")], "Überblick"],
   ["gmod", "Geschäftsmodell", () => [document.getElementById("gmod")], "Überblick"],
   ["qualitaet", "Gewinnqualität", () => [document.getElementById("fcfni"), document.getElementById("epsroe"), document.getElementById("bvps")], "Qualität des Geschäfts"],
@@ -3307,7 +3440,9 @@ function prognoseErgebnis(p) {
   return ist > hi ? "uebertroffen" : "verfehlt";
 }
 
+let MGMT_RES = null, ER_RES = null, VS_URTEIL = null, LIQ_URTEIL = null;
 function management() {
+  MGMT_RES = null;
   const sek = document.getElementById("mgmt");
   if (!MG) { sek.hidden = true; return; }
   sek.hidden = false;
@@ -3418,6 +3553,7 @@ function management() {
     : score >= 0.7 ? ["good", "✓ VERTRAUENSWÜRDIGES MANAGEMENT", "Das Management hält meist, was es verspricht, geht sorgfältig mit dem Kapital um und hat Anreize, die zu den Aktionären passen."]
     : score >= 0.45 ? ["warn", "! GEMISCHT", "Teils überzeugend, teils mit Schwächen – die Prüfliste zeigt, wo genau. Diese Punkte im nächsten Bericht gezielt beobachten."]
     : ["bad", "▼ VORSICHT BEIM MANAGEMENT", "Versprechen werden oft nicht gehalten, Kapital wird wenig wertschaffend eingesetzt oder die Anreize passen nicht zu den Aktionären."];
+  MGMT_RES = { cls, lab, score };
   document.getElementById("mgmt-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div><h3>${score == null ? "Management" :
     `${fmt(bewertet.reduce((s, p) => s + p[2], 0), 1).replace(".0", "")} von ${bewertet.length} Kriterien erfüllt`}</h3><p>${satz}</p></div>`;
   const ber = [...new Set(P.map(p => p[0]))];
@@ -3640,6 +3776,7 @@ function geschaeftsmodell() {
 // ---------- EPS-Wachstum vs. Eigenkapitalrendite ----------
 const ER = { gut: 15, ok: 10, hebel: [5, 10], luecke: [2, 5], trend: [-2, -5] };
 function epsRoe() {
+  ER_RES = null;
   const karte = document.getElementById("epsroe");
   const ok = R.eps_verwaessert && R.nettogewinn && R.eigenkapital;
   karte.hidden = !ok;
@@ -3672,7 +3809,19 @@ function epsRoe() {
   const retOk = zwischen.length && zwischen.every(i => RET[i] != null);
   const sumRet = retOk ? zwischen.reduce((s, i) => s + RET[i], 0) : null;
   const dEps = a != null ? EPS[b] - EPS[a] : null;
-  const rRet = sumRet != null && sumRet > 0 ? dEps / sumRet * 100 : null;
+  // Buffetts Ein-Dollar-Test (Brief 1984): Hat jeder einbehaltene Franken mindestens einen Franken Börsenwert geschaffen?
+  // Je Aktie gerechnet, damit Rückkäufe nicht verfälschen: Kursanstieg ÷ Summe der einbehaltenen Gewinne je Aktie (Jahre a+1 … b).
+  const PK = D.kurse ? D.kurse.werte : Array(N).fill(null);
+  const kIdx = [...Array(N).keys()].filter(i => i >= start && PK[i] != null && EPS[i] != null);
+  const ka = kIdx.length >= 2 ? kIdx[0] : null, kb = kIdx.length >= 2 ? kIdx[kIdx.length - 1] : null;
+  const kJahre = ka != null ? J[kb] - J[ka] : 0;
+  const halteJ = ka != null ? [...Array(kb - ka).keys()].map(k => ka + 1 + k) : [];
+  const hOk = halteJ.length && halteJ.every(i => RET[i] != null);
+  const sumRetK = hOk ? halteJ.reduce((s, i) => s + RET[i], 0) : null;
+  const dKurs = ka != null ? PK[kb] - PK[ka] : null;
+  const dollar = sumRetK != null && sumRetK > 0 ? dKurs / sumRetK : null;
+  const kgvA = ka != null && EPS[ka] > 0 ? PK[ka] / EPS[ka] : null, kgvB = kb != null && EPS[kb] > 0 ? PK[kb] / EPS[kb] : null;
+  const rRet = dollar;   // Hauptkennzahl des Urteils
   const cg = (x, y) => x > 0 && y > 0 && n > 0 ? (Math.pow(y / x, 1 / n) - 1) * 100 : null;
   const gEps = a != null ? cg(EPS[a], EPS[b]) : null;
   const gNi = a != null ? cg(NI[a], NI[b]) : null;
@@ -3696,10 +3845,13 @@ function epsRoe() {
   const stufe3 = (v, gut, mittelW, hoeherBesser = true) => v == null ? null
     : hoeherBesser ? (v >= gut ? 1 : v >= mittelW ? 0.5 : 0) : (v <= gut ? 1 : v <= mittelW ? 0.5 : 0);
   const P = [
-    ["Rendite auf einbehaltene Gewinne", stufe3(rRet, ER.gut, ER.ok),
-      rRet == null ? (dpsQuelle ? (sumRet != null && sumRet <= 0 ? "Es wurde nichts einbehalten (alles ausgeschüttet) – Test nicht anwendbar." : "Für einzelne Jahre fehlen EPS oder Dividende.")
-        : "Dividende je Aktie fehlt – den bericht-extraktor erneut laufen lassen.")
-        : `EPS ${fmt(EPS[a], 2)} → ${fmt(EPS[b], 2)} (+${fmt(dEps, 2)}) bei ${fmt(sumRet, 2)} einbehaltenem Gewinn je Aktie ${J[a]}–${J[b - 1]} · Ziel ≥ ${ER.gut} %`],
+    ["Ein-Dollar-Test nach Buffett", dollar == null ? null : dollar >= 1 ? 1 : dollar >= 0.5 ? 0.5 : 0,
+      !D.kurse ? "Historische Jahresend-Kurse fehlen – den bewertungs-analyst laufen lassen."
+        : D.kurse.ohne_wechselkurs && D.kurse.ohne_wechselkurs.length && dollar == null ? `Kurse in anderer Währung ohne Wechselkurs (${D.kurse.ohne_wechselkurs.join(", ")}).`
+        : !dpsQuelle ? "Dividende je Aktie fehlt – den bericht-extraktor erneut laufen lassen."
+        : sumRetK != null && sumRetK <= 0 ? "Es wurde nichts einbehalten (alles ausgeschüttet) – Test nicht anwendbar."
+        : dollar == null ? "Für einzelne Jahre fehlen Kurs, EPS oder Dividende."
+        : `Kurs ${fmt(PK[ka], 2)} → ${fmt(PK[kb], 2)} (${dKurs >= 0 ? "+" : "−"}${fmt(Math.abs(dKurs), 2)}) bei ${fmt(sumRetK, 2)} einbehaltenem Gewinn je Aktie ${J[ka] + 1}–${J[kb]} · Ziel ≥ 1.00${kJahre < 5 ? " · ⚠ unter 5 Jahren – Kurse schwanken kurzfristig mit der Stimmung" : ""}`],
     ["ROE stabil oder steigend", roeTrend == null ? null : roeTrend >= ER.trend[0] ? 1 : roeTrend >= ER.trend[1] ? 0.5 : 0,
       roeTrend == null ? "Zu wenige Jahre." : `Ø ROE der letzten ${k3} Jahre ${roeTrend >= 0 ? "+" : "−"}${fmt(Math.abs(roeTrend), 1)} Pp. gegenüber den ersten ${k3}`],
     ["EPS-Wachstum durch ROE gedeckt", luecke == null ? null : luecke <= ER.luecke[0] ? 1 : luecke <= ER.luecke[1] ? 0.5 : 0,
@@ -3712,26 +3864,31 @@ function epsRoe() {
   const WG = { CHF: ["Franken", "Rappen"], EUR: ["Euro", "Cent"], USD: ["Dollar", "Cent"], GBP: ["Pfund", "Pence"] }[D.waehrung] || [D.waehrung, "Hundertstel"];
   const tief = a != null && a > 0 && folge(a) && EPS[a - 1] > 0 && EPS[a] < EPS[a - 1] * 0.9;
   let cls, lab, satz;
-  const haupt = rRet != null ? rRet : roeAvg;
+  const haupt = rRet != null ? rRet : roeAvg;   // Ein-Dollar-Test, sonst Ø ROE
   if (negEK) [cls, lab, satz] = ["na", "NICHT AUSSAGEKRÄFTIG", "Das Eigenkapital ist im Zeitraum null oder negativ (z. B. nach hohen Aktienrückkäufen). Der ROE ist dann nicht interpretierbar – stattdessen den ROIC verwenden."];
   else if (haupt == null || a == null) [cls, lab, satz] = ["na", "NICHT BERECHENBAR", "Es braucht EPS, Nettogewinn und Eigenkapital für mindestens zwei Jahre."];
-  else if (haupt >= ER.gut) [cls, lab, satz] = ["good", "✓ WACHSTUM IST PROFITABEL", rRet != null
-    ? `Jeder einbehaltene ${WG[0]} hat rund ${fmt(rRet, 0)} ${WG[1]} zusätzlichen Gewinn je Aktie pro Jahr gebracht. Das Management legt das Geld der Aktionäre gut an – das Einbehalten lohnt sich.`
-    : `Der Ø ROE liegt bei ${pct(roeAvg, 1, false)}. Den Test auf einbehaltene Gewinne kann das Dashboard erst mit der Dividende je Aktie rechnen.`];
-  else if (haupt >= ER.ok) [cls, lab, satz] = ["warn", "! MITTELMÄSSIG", rRet != null
-    ? `Jeder einbehaltene ${WG[0]} hat rund ${fmt(rRet, 0)} ${WG[1]} zusätzlichen Gewinn je Aktie gebracht – ordentlich, aber nicht herausragend. Das EPS-Wachstum ist teilweise einfach die Folge von mehr eingesetztem Kapital.`
-    : `Der Ø ROE liegt bei ${pct(roeAvg, 1, false)} – ordentlich, aber kein Beleg für besonders profitables Wachstum.`];
-  else [cls, lab, satz] = ["bad", "▼ WACHSTUM ZU TEUER ERKAUFT", rRet != null
-    ? `Jeder einbehaltene ${WG[0]} hat nur rund ${fmt(rRet, 0)} ${WG[1]} zusätzlichen Gewinn je Aktie gebracht. Das EPS steigt vor allem, weil mehr Kapital im Unternehmen steckt – die Aktionäre wären mit einer Ausschüttung besser gefahren.`
-    : `Der Ø ROE liegt nur bei ${pct(roeAvg, 1, false)} – steigende Gewinne je Aktie sind hier wenig wert.`];
+  else if (rRet != null) {
+    const je = `Jeder einbehaltene ${WG[0]} hat ${J[ka]}–${J[kb]} rund ${fmt(rRet, 2)} ${WG[0]} Börsenwert je Aktie geschaffen`;
+    if (rRet >= 1.5) [cls, lab, satz] = ["good", "✓ EIN-DOLLAR-TEST KLAR BESTANDEN", `${je}. Das Einbehalten hat sich für die Aktionäre deutlich gelohnt – genau, was Buffett verlangt.`];
+    else if (rRet >= 1) [cls, lab, satz] = ["good", "✓ EIN-DOLLAR-TEST BESTANDEN", `${je}. Das Einbehalten hat mindestens so viel Wert geschaffen, wie eine Ausschüttung gebracht hätte.`];
+    else if (rRet >= 0.5) [cls, lab, satz] = ["warn", "! EIN-DOLLAR-TEST KNAPP VERFEHLT", `${je} – weniger als einen. Eine Ausschüttung wäre für die Aktionäre besser gewesen.`];
+    else [cls, lab, satz] = ["bad", "▼ EIN-DOLLAR-TEST NICHT BESTANDEN", `${je}. Das einbehaltene Geld hat an der Börse kaum Wert geschaffen – Buffett würde das Management hier kritisch sehen.`];
+    if (kgvA != null && kgvB != null && Math.abs(kgvB / kgvA - 1) > 0.3)
+      satz += ` Achtung: Das Kurs-Gewinn-Verhältnis hat sich von ${fmt(kgvA, 1)} auf ${fmt(kgvB, 1)} ${kgvB > kgvA ? "erhöht – ein Teil des Ergebnisses ist bessere Stimmung, nicht Leistung" : "verringert – das Ergebnis ist eher zu streng, weil die Börse die Aktie heute tiefer bewertet"}.`;
+    if (kJahre < 5) satz += ` Der Zeitraum ist kürzer als 5 Jahre – Buffett misst über mindestens 5 Jahre, weil Kurse kurzfristig schwanken.`;
+  }
+  else if (haupt >= ER.gut) [cls, lab, satz] = ["good", "✓ HOHE EIGENKAPITALRENDITE", `Der Ø ROE liegt bei ${pct(roeAvg, 1, false)}. Den Ein-Dollar-Test kann das Dashboard erst mit historischen Kursen und der Dividende je Aktie rechnen.`];
+  else if (haupt >= ER.ok) [cls, lab, satz] = ["warn", "! MITTELMÄSSIG", `Der Ø ROE liegt bei ${pct(roeAvg, 1, false)} – ordentlich, aber kein Beleg für besonders profitables Wachstum. Den Ein-Dollar-Test kann das Dashboard erst mit historischen Kursen rechnen.`];
+  else [cls, lab, satz] = ["bad", "▼ TIEFE EIGENKAPITALRENDITE", `Der Ø ROE liegt nur bei ${pct(roeAvg, 1, false)} – steigende Gewinne je Aktie sind hier wenig wert.`];
   if (cls !== "na") {
     if (roeTrend != null && roeTrend < ER.trend[1]) { satz += ` Achtung: Der ROE ist gesunken (${fmt(roeTrend, 1)} Pp.) – das Wachstum braucht immer mehr Eigenkapital.`; if (cls === "good") { cls = "warn"; lab = "! PROFITABEL, ABER ROE SINKT"; } }
     if (tief) satz += ` Vorsicht: ${J[a]} war ein schwaches Jahr (EPS ${fmt(EPS[a], 2)} nach ${fmt(EPS[a - 1], 2)}) – ein Teil des Zuwachses ist Erholung, nicht Rendite auf neues Kapital. Zum Vergleich einen längeren Zeitraum wählen.`;
     if (luecke != null && luecke > ER.luecke[1] && !tief) satz += ` Das EPS wächst deutlich schneller, als der ROE allein erlaubt – das Wachstum kommt auch aus ${rkAnteil != null && rkAnteil > 1 ? "Aktienrückkäufen" : "anderen Quellen"} oder mehr Schulden.`;
     if (hebel != null && hebel > ER.hebel[1]) satz += ` Der ROE liegt weit über dem ROIC: Ein Teil der Eigenkapitalrendite stammt aus Fremdkapital.`;
   }
+  ER_RES = { dollar: rRet, cls, lab, kJahre, roeAvg, roicAvg };
   document.getElementById("epsroe-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div>
-    <h3>${rRet != null ? `Rendite auf einbehaltene Gewinne ${J[a]}–${J[b]}: ${fmt(rRet, 1)} %` : "EPS-Wachstum vs. Eigenkapitalrendite"}</h3><p>${satz}</p></div>`;
+    <h3>${rRet != null ? `Ein-Dollar-Test ${J[ka]}–${J[kb]}: ${fmt(rRet, 2)} ${WG[0]} Börsenwert je einbehaltenem ${WG[0]}` : "EPS-Wachstum vs. Eigenkapitalrendite"}</h3><p>${satz}</p></div>`;
 
   const z = (t, wv, s) => `<div class="zeile">${t}<b>${wv}</b>${s ? `<span style="font-size:12px;color:var(--text-3)">${s}</span>` : ""}</div>`;
   document.getElementById("epsroe-kpis").innerHTML =
@@ -3761,11 +3918,11 @@ function epsRoe() {
   // --- Tabelle
   let kum = 0;
   const zeilen = [...Array(N).keys()].filter(i => i >= start).map(i => {
-    const kumTxt = i >= (a ?? Infinity) && i < (b ?? -1) && RET[i] != null ? fmt(kum += RET[i], 2) : "";
-    return `<tr><td>${J[i]}</td><td>${fmt(EPS[i], 2)}</td><td>${fmt(DPS[i], 2)}</td><td>${fmt(RET[i], 2)}</td><td>${kumTxt}</td>
+    const kumTxt = ka != null && i > ka && i <= kb && RET[i] != null ? fmt(kum += RET[i], 2) : "";
+    return `<tr><td>${J[i]}</td><td>${fmt(PK[i], 2)}</td><td>${fmt(EPS[i], 2)}</td><td>${fmt(DPS[i], 2)}</td><td>${fmt(RET[i], 2)}</td><td>${kumTxt}</td>
       <td>${pct(ROE[i], 1, false)}</td><td>${fmt(BVPS[i], 2)}</td><td>${RK[i] == null ? "–" : fmt(Math.abs(RK[i]))}</td></tr>`;
   }).join("");
-  document.getElementById("epsroe-tabelle").innerHTML = `<thead><tr><th>Jahr</th><th>EPS</th><th>Dividende je Aktie</th><th>Einbehalten je Aktie</th>
+  document.getElementById("epsroe-tabelle").innerHTML = `<thead><tr><th>Jahr</th><th>Kurs Jahresende</th><th>EPS</th><th>Dividende je Aktie</th><th>Einbehalten je Aktie</th>
     <th>Kumuliert einbehalten</th><th>ROE</th><th>Eigenkapital je Aktie</th><th>Aktienrückkäufe (${EINHEIT})</th></tr></thead><tbody>${zeilen}</tbody>`;
 }
 
@@ -3817,7 +3974,7 @@ function deStufe(v) {
 }
 
 function verschuldung() {
-  VS_RES = null;
+  VS_RES = null; VS_URTEIL = null;
   const sek = document.getElementById("vs");
   const S = VS && VS.reihen ? VS.reihen : {};
   const Q = VS && VS.qualitativ && !VS.qualitativ.fehler ? VS.qualitativ : {};
@@ -3961,6 +4118,7 @@ function verschuldung() {
   if (hy && hy.anteil != null) satz += hy.anteil >= 5
     ? ` <b>Hybridkapital:</b> ${fmt(hy.betrag)} ${EINHEIT} (${fmt(hy.anteil, 0)} % des ausgewiesenen Eigenkapitals) zählen hier ${hy.hf === 1 ? "voll" : "zur Hälfte"} als Schulden – Debt to Equity ${fmt(hy.deVor, 2)} → ${fmt(hy.deNach, 2)} (${hy.jahr}).`
     : ` Hybridkapital ist vorhanden, aber klein (${fmt(hy.anteil, 1)} % des Eigenkapitals).`;
+  VS_URTEIL = { cls, lab, satz };
   document.getElementById("vs-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div><h3>Verschuldung ${jahre[0]}–${jahre[jahre.length - 1]}</h3><p>${satz}</p></div>`;
 
   const fx = (v, d = 1) => v == null ? "–" : !isFinite(v) ? "∞" : fmt(v, d) + "×";
@@ -4130,8 +4288,35 @@ function bvpsKachel() {
   const b = bvpsReihe(); if (!b) return "";
   const w = b.werte.slice(bereich().start), g = cagr(w);
   const gl = gueltig(w); if (!gl) return "";
-  return `<div class="card kpi"><div class="label">Buchwert je Aktie · CAGR</div><div class="value">${pct(g)}</div>
+  return `<div class="card kpi" id="kpi-bvps"><div class="label">Buchwert je Aktie · CAGR</div><div class="value">${pct(g)}</div>
     <div class="hint">${fmt(gl.start, 2)} → ${fmt(gl.ende, 2)}</div></div>`;
+}
+function bvpsEinstufung() {
+  // Ist der Buchwert bei diesem Geschäft ein sinnvoller Massstab? (Buffett, Brief 2018/2019)
+  const t = brancheTyp(), N = D.jahre.length, { start } = bereich();
+  const EK = R.eigenkapital ? R.eigenkapital.werte : [];
+  if (EK.some((e, i) => i >= start && e != null && e <= 0)) return { stufe: "wenig", cls: "bad", label: "wenig aussagekräftig", grund: "Eigenkapital null oder negativ" };
+  if (["bank", "versicherung", "immobilien", "holding"].includes(t)) return { stufe: "aussagekraeftig", cls: "good", label: "aussagekräftig", grund: "der Wert steckt hier in der Bilanz (" + (BRANCHEN[t] ? BRANCHEN[t][1] : t) + ")" };
+  const mit = arr => { const x = arr.filter(v => v != null && isFinite(v)); return x.length ? x.reduce((a, b) => a + b, 0) / x.length : null; };
+  const U = R.umsatz ? R.umsatz.werte : [];
+  const ppeU = D.kapital && D.kapital.ppe ? mit(D.kapital.ppe.map((v, i) => i >= start && v != null && U[i] ? v / U[i] : null)) : null;
+  let gwEK = null; if (typeof ROR !== "undefined" && ROR && ROR.gw) for (let i = N - 1; i >= start; i--) if (ROR.gw[i] != null && EK[i] > 0) { gwEK = ROR.gw[i] / EK[i]; break; }
+  const AK = (R.aktien_jahresende || R.aktien_verwaessert || { werte: [] }).werte;
+  const ak = AK.map((v, i) => [i, v]).filter(([i, v]) => i >= start && v > 0);
+  const akG = ak.length >= 2 ? (Math.pow(ak[ak.length - 1][1] / ak[0][1], 1 / (D.jahre[ak[ak.length - 1][0]] - D.jahre[ak[0][0]])) - 1) * 100 : null;
+  const NI = R.nettogewinn ? R.nettogewinn.werte : [];
+  const roe = mit(NI.map((n, i) => i >= start && n != null && EK[i] > 0 ? n / EK[i] * 100 : null));
+  const plus = [], minus = [];
+  if (ppeU != null && ppeU > 0.5) plus.push(`kapitalintensiv (Sachanlagen ${fmt(ppeU * 100, 0)} % des Umsatzes)`);
+  if (ppeU != null && ppeU < 0.2) minus.push(`kapitalarm (Sachanlagen nur ${fmt(ppeU * 100, 0)} % des Umsatzes)`);
+  if (gwEK != null && gwEK > 0.5) minus.push(`Goodwill = ${fmt(gwEK * 100, 0)} % des Eigenkapitals`);
+  if (akG != null && akG < -1.5) minus.push(`viele Aktienrückkäufe (Aktienzahl ${pct(akG, 1)} p.a.)`);
+  if (roe != null && roe > 30) minus.push(`sehr hoher ROE (Ø ${fmt(roe, 0)} %) – der Wert liegt weit über dem Buchwert`);
+  const sc = plus.length - minus.length;
+  const st = sc >= 1 ? "aussagekraeftig" : sc === 0 ? "eingeschraenkt" : "wenig";
+  return { stufe: st, cls: { aussagekraeftig: "good", eingeschraenkt: "warn", wenig: "bad" }[st],
+    label: { aussagekraeftig: "aussagekräftig", eingeschraenkt: "eingeschränkt aussagekräftig", wenig: "wenig aussagekräftig" }[st],
+    grund: [...plus, ...minus].join(", ") || "keine besonderen Merkmale" };
 }
 function buchwert() {
   const karte = document.getElementById("bvps");
@@ -4161,6 +4346,10 @@ function buchwert() {
   const gEps = eps && a != null && eps[a] > 0 && eps[e] > 0 ? (Math.pow(eps[e] / eps[a], 1 / n) - 1) * 100 : null;
   const bewertet = gMit != null ? gMit : g;
 
+  const EIN = bvpsEinstufung();
+  // Kachel in der Übersicht nur, wenn der Buchwert bei diesem Geschäft aussagekräftig ist
+  const alt = document.getElementById("kpi-bvps"); if (alt) alt.remove();
+  if (EIN.stufe === "aussagekraeftig") { const k = bvpsKachel(); if (k) document.getElementById("kpis").insertAdjacentHTML("beforeend", k); }
   let cls, lab, satz;
   if (neg) [cls, lab, satz] = ["na", "NICHT AUSSAGEKRÄFTIG", "Das Eigenkapital ist im Zeitraum null oder negativ (oft nach hohen Aktienrückkäufen). Der Buchwert taugt hier nicht als Massstab – besser Owner Earnings und ROIC betrachten."];
   else if (bewertet == null) [cls, lab, satz] = ["na", "NICHT BERECHENBAR", "Es braucht Eigenkapital und Aktienanzahl für mindestens zwei Jahre."];
@@ -4174,19 +4363,22 @@ function buchwert() {
     satz += gEps > g && a > 0 && eps[a - 1] > 0 && eps[a] < eps[a - 1] * 0.9 ? ` Das EPS wächst deutlich schneller (${pct(gEps, 1)} p.a.), aber ${J[a]} war ein schwaches Gewinnjahr – der Vergleich ist überzeichnet.`
       : gEps > g ? ` Das EPS wächst deutlich schneller (${pct(gEps, 1)} p.a.) – typisch bei hohen Ausschüttungen oder Rückkäufen über dem Buchwert.`
       : ` Das EPS wächst deutlich langsamer (${pct(gEps, 1)} p.a.) – der Buchwert steigt, ohne dass die Ertragskraft mitzieht. Das spricht für sinkende Renditen auf das zusätzliche Kapital.`;
+  const einTxt = `<p><span class="badge ${EIN.cls}">Buchwert hier ${EIN.label}</span> ${esc(EIN.grund)}.${EIN.stufe === "wenig" ? " Buffett hat den Buchwert 2018/2019 selbst als Massstab aufgegeben: Bei Geschäften, deren Wert in Marken, Software oder Netzwerken steckt, oder bei vielen Aktienrückkäufen sagt er wenig über den Wert aus – massgebend sind dann Owner Earnings, ROIC und innerer Wert." : EIN.stufe === "eingeschraenkt" ? " Nur zusammen mit Owner Earnings und ROIC lesen." : ""}</p>`;
+  if (EIN.stufe === "wenig" && cls !== "na") { cls = "na"; lab = "WENIG AUSSAGEKRÄFTIG"; }
   document.getElementById("bvps-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div>
-    <h3>${g == null ? "Buchwert je Aktie" : `Buchwert je Aktie ${J[a]}–${J[e]}: ${pct(g, 1)} pro Jahr${gMit != null ? ` · inkl. Dividenden ${pct(gMit, 1)}` : ""}`}</h3><p>${satz}</p></div>`;
+    <h3>${g == null ? "Buchwert je Aktie" : `Buchwert je Aktie ${J[a]}–${J[e]}: ${pct(g, 1)} pro Jahr${gMit != null ? ` · inkl. Dividenden ${pct(gMit, 1)}` : ""}`}</h3>${einTxt}<p>${satz}</p></div>`;
 
   // Kurs-Buchwert-Verhältnis, falls Kurs bekannt
   const mk = typeof MARKT !== "undefined" && MARKT ? MARKT : null;
   const iL = idx.length ? idx[idx.length - 1] : null;
-  const kbv = mk && iL != null && BV[iL] > 0 ? (mk.kurs ? mk.kurs / BV[iL] : mk.boersenwert && R.eigenkapital.werte[iL] > 0 ? mk.boersenwert / R.eigenkapital.werte[iL] : null) : null;
+  const KJ = kursJeAktie();
+  const kbv = KJ && !KJ.fehlt && iL != null && BV[iL] > 0 ? KJ.kurs / BV[iL] : null;
   const z = (t, w, s) => `<div class="zeile">${t}<b>${w}</b>${s ? `<span style="font-size:12px;color:var(--text-3)">${s}</span>` : ""}</div>`;
   document.getElementById("bvps-kpis").innerHTML =
     z("Buchwert je Aktie", a == null ? "–" : `${fmt(BV[a], 2)} → ${fmt(BV[e], 2)}`, a == null ? "" : `${J[a]} → ${J[e]} · ${D.waehrung}`) +
     z("Wachstum pro Jahr", pct(g, 1), a == null ? "" : `(${fmt(BV[e], 2)} / ${fmt(BV[a], 2)})^(1/${n}) − 1`) +
     z("Inkl. Dividenden", pct(gMit, 1), gMit == null ? (DPS.some(v => v != null) ? "Dividende fehlt in einzelnen Jahren" : "Dividende je Aktie fehlt") : `+ ${fmt(kum, 2)} ausgeschüttet je Aktie (ohne Wiederanlage)`) +
-    z("Kurs / Buchwert", kbv == null ? "–" : fmt(kbv, 2) + "×", kbv == null ? "Kurs im Tab Owner Earnings eintragen" : `Kurs ${mk.datum ? "vom " + esc(mk.datum) : ""}`);
+    z("Kurs / Buchwert", kbv == null ? "–" : fmt(kbv, 2) + "×", kbv == null ? (KJ && KJ.fehlt ? "Währung: Wechselkurs fehlt" : "Kurs im Tab Owner Earnings eintragen") : `Kurs ${mk.datum ? "vom " + esc(mk.datum) : ""}${KJ.umgerechnet ? " · umgerechnet" : ""}`);
 
   const c = basis(v => fmt(v, 2));
   zeichne("c-bvps", { type: "bar", data: { labels: jahre, datasets: [
@@ -4306,6 +4498,7 @@ function roeBereinigt() {
 
 // ---------- Liquidität ----------
 function liquiditaet() {
+  LIQ_URTEIL = null;
   const sek = document.getElementById("liq");
   const S = VS && VS.reihen ? VS.reihen : {};
   const Q = VS && VS.qualitativ && !VS.qualitativ.fehler ? VS.qualitativ : {};
@@ -4391,7 +4584,10 @@ function liquiditaet() {
   const bef = [["Cash Ratio", stCR[2]], ["Cash / kurzfristige Finanzschulden", stFSK[2]], ["Current Ratio", stCUR[2]], ["Quick Ratio", stQR[2]],
     ["OCF / Nettogewinn", stOCF[2]], ["Reichweite bei Mittelabfluss", stR ? stR[2] : null], ["Fremdfinanzierungsbedarf", stFF ? stFF[2] : null],
     ["Stresstest Zinsdeckung", stS ? Math.min(stS[2], 2) : null]].filter(b => b[1] != null);
-  const maxS = bef.reduce((m, b) => Math.max(m, b[1]), 0), sumS = bef.reduce((a, b) => a + b[1], 0);
+  // Gewichtung: Cash, Current und Quick Ratio sind Graham-Kennzahlen – sie lösen allein kein Warnurteil aus
+  const INFO = ["Cash Ratio", "Current Ratio", "Quick Ratio"];
+  bef.forEach(b => { if (INFO.includes(b[0])) b[1] = Math.min(b[1], 1); });
+  const maxS = bef.reduce((m, b) => Math.max(m, b[1]), 0), sumS = bef.filter(b => !INFO.includes(b[0])).reduce((a, b) => a + b[1], 0);
   const ndL = (() => { const i = lastI(ND); return i == null ? null : ND[i]; })();
   let cls, lab, satz;
   if (istFinanzTyp(brancheTyp())) [cls, lab, satz] = ["na", "NICHT ANWENDBAR", "Bei Banken und Versicherungen gelten eigene Liquiditätskennzahlen (z. B. LCR, NSFR)."];
@@ -4403,6 +4599,7 @@ function liquiditaet() {
   const auff = bef.filter(b => b[1] >= 2).map(b => b[0]), beob = bef.filter(b => b[1] === 1).map(b => b[0]);
   if (cls !== "na" || bef.length) { if (auff.length) satz += ` Auffällig: ${auff.join(", ")}.`; if (beob.length) satz += ` Im Auge behalten: ${beob.join(", ")}.`; }
   if (curL != null && curL < 1 && cfStark) satz += " Die Current Ratio unter 1 ist hier kein Alarmzeichen: Kunden zahlen schneller, als das Unternehmen seine Lieferanten bezahlt – oft ein Zeichen von Marktmacht.";
+  LIQ_URTEIL = { cls, lab };
   document.getElementById("liq-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div><h3>Liquidität ${jahre[0]}–${jahre[jahre.length - 1]}</h3><p>${satz}</p></div>`;
 
   const fz = (v, d = 2) => v == null ? "–" : !isFinite(v) ? "∞" : fmt(v, d);
@@ -4482,33 +4679,43 @@ function branchenHinweis() {
 
 // ---------- Innerer Wert ----------
 const BW = D.bewertung && !D.bewertung.fehler ? D.bewertung : null;
-const IWKEY = "iw-" + D.ticker;
+const IWKEY = "iw2-" + D.ticker;   // neue Version der Einstellungen (alte Werte werden nicht übernommen)
 function iwStandard() {
   const sz = BW && BW.szenarien ? BW.szenarien : {};
   const g = (k, f, d) => sz[k] && sz[k][f] != null ? +sz[k][f] : d;
+  const sa = BW && BW.normalisierung && BW.normalisierung.startwert ? String(BW.normalisierung.startwert).toLowerCase() : null;
   return {
     normJahre: BW && BW.normalisierung && BW.normalisierung.jahre ? +BW.normalisierung.jahre : 5,
+    startArt: sa === "aktuell" || sa === "schnitt" ? sa : null,          // null = automatisch (Zykliker: Schnitt)
     jahre1: BW && BW.jahre_phase1 ? +BW.jahre_phase1 : 10,
+    verlauf: "abnehmend",
     pess: { g1: g("pessimistisch", "g1", null), g2: g("pessimistisch", "g2", 1) },
     basis: { g1: g("basis", "g1", null), g2: g("basis", "g2", 2) },
     opt: { g1: g("optimistisch", "g1", null), g2: g("optimistisch", "g2", 2.5) },
     anleihe: BW && BW.anleihenrendite && BW.anleihenrendite.wert != null ? +BW.anleihenrendite.wert : null,
-    untergrenze: 4, raten: "8, 9, 10", marge: 30, margeBuffett: 50,
+    untergrenze: 4, zuschlag: 2, raten: "8, 9, 10",
+    margeGutB: 20, margeVorsB: 30, margeGutM: 15, margeVorsM: 25,
+    nettocash: true, trotzdem: false,
   };
 }
 let IWANP = (() => { const st = iwStandard(); try { const x = JSON.parse(localStorage.getItem(IWKEY) || "null"); return x ? { ...st, ...x } : st; } catch (e) { return st; } })();
 const speichereIw = () => { try { localStorage.setItem(IWKEY, JSON.stringify(IWANP)); } catch (e) {} };
+let IW_RES = null;   // für den Buffett-Check
 
-function dcf(oe0, g1, g2, r, n) {
-  // Wert je Aktie: n Jahre Wachstum g1, danach ewig g2; r = Abzinsung (alles in %)
+function dcf(oe0, g1, g2, r, n, verlauf = "abnehmend") {
+  // Wert je Aktie: n Jahre Wachstum (konstant g1 oder gleichmässig von g1 auf g2 sinkend), danach ewig g2; alles in %
   if (oe0 == null || r == null || !(r > g2)) return null;
   const R1 = 1 + r / 100; let pv = 0, oe = oe0;
-  for (let t = 1; t <= n; t++) { oe *= 1 + g1 / 100; pv += oe / Math.pow(R1, t); }
+  for (let t = 1; t <= n; t++) {
+    const g = verlauf === "konstant" || n === 1 ? g1 : g1 + (g2 - g1) * (t - 1) / (n - 1);
+    oe *= 1 + g / 100; pv += oe / Math.pow(R1, t);
+  }
   const tv = oe * (1 + g2 / 100) / ((r - g2) / 100), pvTv = tv / Math.pow(R1, n);
   return { wert: pv + pvTv, tvAnteil: pvTv / (pv + pvTv) * 100 };
 }
 
 function innererWert() {
+  IW_RES = null;
   const sek = document.getElementById("iw");
   const hatOe = typeof OER !== "undefined" && OER && OER.oe && OER.oe.some(v => v != null);
   const ok = hatOe || R.free_cashflow;
@@ -4519,24 +4726,45 @@ function innererWert() {
   const faktor = /tsd|tausend/i.test(D.einheit) ? 0.001 : 1;
   const basisReihe = hatOe ? OER.oe : R.free_cashflow.werte;
   const basisName = hatOe ? "Owner Earnings" : "Free Cashflow";
-  // Aktien heute
+  const t = brancheTyp();
+
+  // --- Aktien heute
   const aktR = R.aktien_jahresende || R.aktien_verwaessert;
   let aktien = MARKT && MARKT.aktien ? MARKT.aktien : null, aktQ = "Kursdatei";
   if (!aktien && aktR) for (let i = N - 1; i >= 0; i--) if (aktR.werte[i] != null) { aktien = aktR.werte[i]; aktQ = (R.aktien_jahresende ? "Aktien am Jahresende " : "Ø verwässerte Aktien ") + J[i]; break; }
-  // Normalisierte Owner Earnings: Ø der letzten n Jahre
-  const vorhanden = basisReihe.map((v, i) => [i, v]).filter(([, v]) => v != null);
-  const letzte = vorhanden.slice(-Math.max(1, A.normJahre));
-  const oeAvg = letzte.length ? letzte.reduce((a, [, v]) => a + v, 0) / letzte.length : null;
-  const oe0 = oeAvg != null && aktien ? oeAvg * faktor / aktien : null;
-  // Kurs je Aktie
-  const kurs = MARKT ? (MARKT.kurs || (MARKT.boersenwert && aktien ? MARKT.boersenwert / aktien : null)) : null;
-  const wFehl = MARKT && MARKT.waehrung && D.waehrung && MARKT.waehrung !== D.waehrung;
 
-  // Historisches und mögliches Wachstum
+  // --- Zyklik (für Startwert und Bewertbarkeit)
+  const U = R.umsatz ? R.umsatz.werte.slice(start) : [];
+  const yU = U.map((v, i) => i === 0 || v == null || U[i - 1] == null || !U[i - 1] ? null : (v / U[i - 1] - 1) * 100).filter(v => v != null);
+  const om = R.operatives_ergebnis && R.umsatz ? R.operatives_ergebnis.werte.slice(start).map((e, i) => e != null && U[i] ? e / U[i] * 100 : null).filter(v => v != null) : [];
+  const zyk = t === "zyklisch" || (yU.length >= 3 && (Math.min(...yU) <= -10 || (om.length && Math.max(...om) - Math.min(...om) > 8)));
+  const rueck = yU.filter(v => v < 0).length;
+
+  // --- Startwert: Ø der letzten n Jahre (Zykliker) oder aktueller Stand (stetige Firmen)
+  const vorhanden = basisReihe.map((v, i) => [i, v]).filter(([, v]) => v != null);
+  const startArt = A.startArt || (zyk ? "schnitt" : "aktuell");
+  const letzte = vorhanden.slice(-Math.max(1, A.normJahre));
+  const schnitt = letzte.length ? letzte.reduce((a, [, v]) => a + v, 0) / letzte.length : null;
+  const akt = vorhanden.length ? vorhanden[vorhanden.length - 1] : null;
+  const drei = vorhanden.slice(-3), schnitt3 = drei.length ? drei.reduce((a, [, v]) => a + v, 0) / drei.length : null;
+  const startWert = startArt === "aktuell" ? (akt ? akt[1] : null) : schnitt;
+  const ausreisser = startArt === "aktuell" && akt && schnitt3 && Math.abs(akt[1] / schnitt3 - 1) > 0.2;
+  const oe0 = startWert != null && aktien ? startWert * faktor / aktien : null;
+
+  // --- Nettocash je Aktie (nur Überschuss-Cash; Schulden sind über die Zinsen bereits in den Owner Earnings)
+  const NDr = typeof VS_RES !== "undefined" && VS_RES && VS_RES.ND ? VS_RES.ND : R.nettofinanzschulden ? R.nettofinanzschulden.werte : null;
+  let ndL = null, ndJ = null; if (NDr) for (let i = N - 1; i >= 0; i--) if (NDr[i] != null) { ndL = NDr[i]; ndJ = J[i]; break; }
+  const cashPS = A.nettocash && ndL != null && ndL < 0 && aktien ? -ndL * faktor / aktien : 0;
+
+  // --- Kurs in Berichtswährung
+  const K = kursJeAktie();
+  const kurs = K && !K.fehlt ? K.kurs : null;
+
+  // --- Bisheriges und mögliches Wachstum
   const vz = vorhanden.filter(([i]) => i >= start);
   let gHist = null;
   if (vz.length >= 6) { const a = vz.slice(0, 3), b = vz.slice(-3), ma = a.reduce((s, [, v]) => s + v, 0) / 3, mb = b.reduce((s, [, v]) => s + v, 0) / 3;
-    const dj = (J[b[1][0]] - J[a[1][0]]); if (ma > 0 && mb > 0 && dj > 0) gHist = (Math.pow(mb / ma, 1 / dj) - 1) * 100; }
+    const dj = J[b[1][0]] - J[a[1][0]]; if (ma > 0 && mb > 0 && dj > 0) gHist = (Math.pow(mb / ma, 1 / dj) - 1) * 100; }
   else if (vz.length >= 2 && vz[0][1] > 0 && vz[vz.length - 1][1] > 0) gHist = (Math.pow(vz[vz.length - 1][1] / vz[0][1], 1 / (J[vz[vz.length - 1][0]] - J[vz[0][0]])) - 1) * 100;
   let gMoegl = null, rr = null, roicAvg = null;
   if (typeof ROR !== "undefined" && ROR) {
@@ -4546,134 +4774,157 @@ function innererWert() {
     const rw = ROR.roic.slice(start).filter(v => v != null); roicAvg = rw.length ? rw.reduce((a, b) => a + b, 0) / rw.length : null;
     if (rr != null && roicAvg != null) gMoegl = Math.max(rr, 0) / 100 * roicAvg;
   }
-  // Vorgaben, falls weder Agent noch Nutzerin Werte gesetzt haben
   const clip = (v, a, b) => Math.min(Math.max(v, a), b);
-  const gB0 = clip(Math.min(gHist ?? 5, gMoegl ?? 99), 0, 12);
   const sz = { pess: { ...A.pess }, basis: { ...A.basis }, opt: { ...A.opt } };
-  if (sz.basis.g1 == null) sz.basis.g1 = +gB0.toFixed(1);
+  if (sz.basis.g1 == null) sz.basis.g1 = +clip(Math.min(gHist ?? 5, gMoegl ?? 99), 0, 12).toFixed(1);
   if (sz.pess.g1 == null) sz.pess.g1 = +Math.max(sz.basis.g1 - 3, -2).toFixed(1);
   if (sz.opt.g1 == null) sz.opt.g1 = +(sz.basis.g1 + 3).toFixed(1);
-
-  // Abzinsungssätze
-  const rBuffett = A.anleihe != null ? Math.max(A.anleihe, A.untergrenze) : null;
-  const fest = String(A.raten).split(/[,;\s]+/).map(x => parseFloat(x.replace(",", "."))).filter(x => !isNaN(x) && x > 0 && x < 30).slice(0, 6);
-  const zeilen = [...(rBuffett != null ? [["Buffett", rBuffett, A.anleihe < A.untergrenze ? `US-Treasury ${pct(A.anleihe, 2, false)} → Untergrenze ${pct(A.untergrenze, 1, false)}` : `US-Treasury 10 J ${pct(A.anleihe, 2, false)}`]] : []),
-    ...fest.map(r => ["Mindestrendite", r, ""])];
   const SZN = [["pess", "Pessimistisch"], ["basis", "Basis"], ["opt", "Optimistisch"]];
-  const res = zeilen.map(([art, r, info]) => ({ art, r, info, w: SZN.map(([k]) => {
-    const g2 = Math.min(sz[k].g2, r - 1); return { ...dcf(oe0, sz[k].g1, g2, r, A.jahre1), g2gekappt: g2 < sz[k].g2 }; }) }));
-  const haupt = res[0] || null;
-  const mBasis = haupt && haupt.w[1].wert != null && kurs ? (1 - kurs / haupt.w[1].wert) * 100 : null;
 
   // --- Bewertbarkeit
-  const t = brancheTyp();
-  const U = R.umsatz ? R.umsatz.werte.slice(start) : [];
-  const yU = U.map((v, i) => i === 0 || v == null || U[i - 1] == null || !U[i - 1] ? null : (v / U[i - 1] - 1) * 100).filter(v => v != null);
-  const om = R.operatives_ergebnis && R.umsatz ? R.operatives_ergebnis.werte.slice(start).map((e, i) => e != null && U[i] ? e / U[i] * 100 : null).filter(v => v != null) : [];
-  const zyk = yU.length >= 3 && (Math.min(...yU) <= -10 || (om.length && Math.max(...om) - Math.min(...om) > 8));
+  const rGrund = A.anleihe != null ? Math.max(A.anleihe, A.untergrenze) : null;
+  const tvTest = rGrund != null && oe0 > 0 ? dcf(oe0, sz.basis.g1, Math.min(sz.basis.g2, rGrund - 1), rGrund, A.jahre1, A.verlauf) : null;
   const oePos = vz.length ? vz.filter(([, v]) => v > 0).length / vz.length : null;
   const moat = typeof GM !== "undefined" && GM && GM.moat ? String(GM.moat.gesamt || "").toLowerCase() : null;
   const chk = [
     ["Positive " + basisName, oePos == null ? null : oePos === 1 ? 1 : oePos >= 0.8 ? 0.5 : 0, oePos == null ? "keine Daten" : `${Math.round(oePos * vz.length)} von ${vz.length} Jahren positiv`],
-    ["Stabiles Geschäft (nicht zyklisch)", yU.length < 3 ? null : zyk ? 0 : 1, zyk ? "Umsatz oder Marge schwanken stark – Durchschnitt über den Zyklus verwenden" : "Umsatz und Marge verlaufen ruhig"],
+    ["Beständige Geschichte (Buffett)", yU.length < 3 ? null : zyk ? 0 : rueck <= 1 ? 1 : 0.5, yU.length < 3 ? "zu wenige Jahre" : zyk ? "Umsatz oder Marge schwanken stark – Startwert als Durchschnitt über den Zyklus" : `${rueck} von ${yU.length} Jahren mit Umsatzrückgang`],
     ["Wettbewerbsvorteil (Moat)", moat == null ? null : moat === "breit" ? 1 : moat === "schmal" ? 0.5 : 0, moat == null ? "geschaeftsmodell-analyst noch nicht gelaufen" : "Moat " + moat],
-    ["Branche passt zum Modell", !t ? null : istFinanzTyp(t) || t === "fruehphase" ? 0 : ["immobilien", "holding", "rohstoff", "industrie_mit_finanzsparte", "zyklisch"].includes(t) ? 0.5 : 1, t ? (BRANCHEN[t] ? BRANCHEN[t][1] : t === "zyklisch" ? "zyklisch (laut Agent) – Owner Earnings über einen ganzen Zyklus mitteln" : t) : "nicht eingestuft"],
-    ["Wenig Annahmen in der Endphase", haupt && haupt.w[1].tvAnteil != null ? (haupt.w[1].tvAnteil <= 60 ? 1 : haupt.w[1].tvAnteil <= 75 ? 0.5 : 0) : null, haupt && haupt.w[1].tvAnteil != null ? `${fmt(haupt.w[1].tvAnteil, 0)} % des Werts entfallen auf die Zeit nach Jahr ${A.jahre1}` : "–"],
+    ["Branche passt zum Modell", !t ? null : istFinanzTyp(t) || t === "fruehphase" ? 0 : ["immobilien", "holding", "rohstoff", "industrie_mit_finanzsparte", "zyklisch"].includes(t) ? 0.5 : 1, t ? (BRANCHEN[t] ? BRANCHEN[t][1] : t === "zyklisch" ? "zyklisch (laut Agent)" : t) : "nicht eingestuft"],
+    ["Wenig Annahmen in der Endphase", tvTest ? (tvTest.tvAnteil <= 60 ? 1 : tvTest.tvAnteil <= 75 ? 0.5 : 0) : null, tvTest ? `${fmt(tvTest.tvAnteil, 0)} % des Werts entfallen auf die Zeit nach Jahr ${A.jahre1}` : "–"],
   ];
   const bew = chk.filter(c => c[1] != null), score = bew.length ? bew.reduce((a, c) => a + c[1], 0) / bew.length : null;
   const hart = chk[0][1] === 0 || chk[3][1] === 0;
-  const bCls = hart ? "bad" : score == null ? "na" : score >= 0.75 ? "good" : "warn";
-  const bLab = hart ? "KAUM BEWERTBAR" : score == null ? "UNKLAR" : score >= 0.75 ? "GUT BEWERTBAR" : "MIT VORSICHT BEWERTBAR";
-  document.getElementById("iw-bewertbar").innerHTML = `<div class="chead"><div><h3>Ist die Firma überhaupt bewertbar?</h3><div class="note">Buffett bewertet nur Geschäfte, deren Zukunft er einigermassen vorhersehen kann.</div></div></div>
-    <p><span class="badge ${bCls}">${bLab}</span></p>` + chk.map(([n, v, x]) => `<div class="pruef-zeile ${v === 1 ? "ja" : ""}"><b>${v == null ? "–" : v === 1 ? "✓" : v === 0.5 ? "½" : "✗"} ${n}</b><span>${esc(x)}</span></div>`).join("");
+  const bStufe = hart ? "kaum" : score == null ? "vorsicht" : score >= 0.75 ? "gut" : "vorsicht";
+  const bCls = { gut: "good", vorsicht: "warn", kaum: "bad" }[bStufe];
+  const bLab = { gut: "GUT BEWERTBAR", vorsicht: "MIT VORSICHT BEWERTBAR", kaum: "KAUM BEWERTBAR" }[bStufe];
+  const rechnen = bStufe !== "kaum" || A.trotzdem;
+  document.getElementById("iw-bewertbar").innerHTML = `<div class="chead"><div><h3>Ist die Firma überhaupt bewertbar?</h3><div class="note">Buffett bewertet nur Geschäfte, deren Zukunft er einigermassen vorhersehen kann. Die Stufe bestimmt Zinsaufschlag und verlangte Sicherheitsmarge.</div></div></div>
+    <p><span class="badge ${bCls}">${bLab}</span> ${bStufe === "gut" ? `→ Abzinsung mit der US-Anleihe, Marge ${A.margeGutB} %` : bStufe === "vorsicht" ? `→ US-Anleihe + ${fmt(A.zuschlag, 1)} Prozentpunkte, Marge ${A.margeVorsB} %` : "→ keine Bewertung (zu unsicher)"}</p>` +
+    chk.map(([n, v, x]) => `<div class="pruef-zeile ${v === 1 ? "ja" : ""}"><b>${v == null ? "–" : v === 1 ? "✓" : v === 0.5 ? "½" : "✗"} ${n}</b><span>${esc(x)}</span></div>`).join("") +
+    (bStufe === "kaum" ? `<label class="steuer-ctl" style="margin-top:10px"><input type="checkbox" id="iw-trotzdem" ${A.trotzdem ? "checked" : ""}> Trotzdem rechnen (nur zur Information, mit Aufschlag und Marge wie «mit Vorsicht»)</label>` : "");
+  const tz = document.getElementById("iw-trotzdem"); if (tz) tz.onchange = () => { IWANP.trotzdem = tz.checked; speichereIw(); innererWert(); };
+
+  // --- Abzinsungen: Buffett (Anleihe + Aufschlag) und Vergleich mit dem Aktienmarkt
+  const vorsicht = bStufe !== "gut";
+  const rB = rGrund == null ? null : rGrund + (vorsicht ? A.zuschlag : 0);
+  const mB = vorsicht ? A.margeVorsB : A.margeGutB, mM = vorsicht ? A.margeVorsM : A.margeGutM;
+  const fest = String(A.raten).split(/[,;\s]+/).map(x => parseFloat(x.replace(",", "."))).filter(x => !isNaN(x) && x > 0 && x < 30).slice(0, 6);
+  const zeilen = !rechnen ? [] : [
+    ...(rB != null ? [{ art: "Buffett", r: rB, marge: mB, info: `US-Anleihe ${pct(A.anleihe, 2, false)}${A.anleihe < A.untergrenze ? ` → Untergrenze ${pct(A.untergrenze, 1, false)}` : ""}${vorsicht ? ` + ${fmt(A.zuschlag, 1)} Pp. Aufschlag` : ""}` }] : []),
+    ...fest.map(r => ({ art: "Aktienmarkt", r, marge: mM, info: "Vergleich: lohnt sie sich gegenüber dem Gesamtmarkt?" }))];
+  const res = zeilen.map(z => ({ ...z, w: SZN.map(([k]) => { const g2 = Math.min(sz[k].g2, z.r - 1);
+    const d = dcf(oe0, sz[k].g1, g2, z.r, A.jahre1, A.verlauf); return d ? { ...d, wert: d.wert + cashPS, g2gekappt: g2 < sz[k].g2 } : { wert: null }; }) }));
+  const haupt = res.find(z => z.art === "Buffett") || null;
+  const markt1 = res.find(z => z.art === "Aktienmarkt") || null;
+  const margeV = (w) => kurs && w ? (1 - kurs / w) * 100 : null;
+  const mBasis = haupt ? margeV(haupt.w[1].wert) : null;
 
   // --- Urteil
-  const istB = z => z && z.art === "Buffett";
-  const verlangtZ = z => istB(z) ? (A.margeBuffett ?? 50) : A.marge;
-  const verlangt = verlangtZ(haupt);
   let cls, lab, satz;
   if (oe0 == null) [cls, lab, satz] = ["na", "NICHT BERECHENBAR", `Es fehlen ${basisName} oder die Aktienanzahl.`];
-  else if (oe0 <= 0) [cls, lab, satz] = ["bad", "KEINE POSITIVEN " + basisName.toUpperCase(), "Das Unternehmen hat im Durchschnitt keine positiven Geldflüsse an die Eigentümer erzeugt – ein Ertragswert lässt sich so nicht sinnvoll rechnen."];
-  else if (!haupt || haupt.w[1].wert == null) [cls, lab, satz] = ["na", "ABZINSUNG FEHLT", "Bitte eine Anleihenrendite oder eine Mindestrendite eintragen."];
-  else if (kurs == null) [cls, lab, satz] = ["na", "KURS FEHLT", `Innerer Wert (Basis, ${haupt.art} ${pct(haupt.r, 1, false)}): ${fmt(haupt.w[1].wert, 2)} je Aktie. Für die Sicherheitsmarge den Kurs im Tab Owner Earnings eintragen oder in Claude Code den bewertungs-analyst laufen lassen.`];
+  else if (oe0 <= 0) [cls, lab, satz] = ["bad", "KEINE POSITIVEN " + basisName.toUpperCase(), "Das Unternehmen hat keine positiven Geldflüsse an die Eigentümer erzeugt – ein Ertragswert lässt sich so nicht sinnvoll rechnen."];
+  else if (!rechnen) [cls, lab, satz] = ["na", "KEINE BEWERTUNG", "Die Firma ist kaum bewertbar (siehe unten). Buffett würde hier keinen inneren Wert schätzen, sondern sie in den Korb «zu schwierig» legen."];
+  else if (!haupt || haupt.w[1].wert == null) [cls, lab, satz] = ["na", "ANLEIHENRENDITE FEHLT", "Bitte die Rendite der 10-jährigen US-Staatsanleihe eintragen oder den bewertungs-analyst laufen lassen."];
+  else if (K && K.fehlt) [cls, lab, satz] = ["na", "WÄHRUNG NICHT VERGLEICHBAR", `Innerer Wert (Basis): ${fmt(haupt.w[1].wert, 2)} ${esc(D.waehrung)} je Aktie. ${K.grund} Ohne datierten Wechselkurs werden Sicherheitsmarge und Reverse DCF nicht berechnet.`];
+  else if (kurs == null) [cls, lab, satz] = ["na", "KURS FEHLT", `Innerer Wert (Basis): ${fmt(haupt.w[1].wert, 2)} je Aktie. Für die Sicherheitsmarge den Kurs im Tab Owner Earnings eintragen oder den bewertungs-analyst laufen lassen.`];
   else {
     const p = haupt.w[0].wert, o = haupt.w[2].wert;
-    if (mBasis >= verlangt) [cls, lab] = ["good", "✓ SICHERHEITSMARGE VORHANDEN"];
-    else if (mBasis >= 0) [cls, lab] = ["warn", "! UNTER DEM WERT, ABER WENIG MARGE"];
+    if (mBasis >= mB) [cls, lab] = ["good", "✓ SICHERHEITSMARGE VORHANDEN"];
+    else if (mBasis >= 0) [cls, lab] = ["warn", "! UNTER DEM WERT, ABER ZU WENIG MARGE"];
     else [cls, lab] = ["bad", "▼ KURS ÜBER DEM INNEREN WERT"];
-    satz = `Kurs ${fmt(kurs, 2)} vs. innerer Wert ${fmt(haupt.w[1].wert, 2)} (Basis, ${haupt.art} ${pct(haupt.r, 1, false)}) – Sicherheitsmarge ${mBasis >= 0 ? "" : "−"}${fmt(Math.abs(mBasis), 0)} % (verlangt: ${fmt(verlangt, 0)} %). ` +
-      `Bandbreite ${fmt(p, 2)} (pessimistisch) bis ${fmt(o, 2)} (optimistisch).` + (p != null && kurs <= p ? " Der Kurs liegt sogar unter dem pessimistischen Wert." : o != null && kurs >= o ? " Der Kurs liegt sogar über dem optimistischen Wert – der Markt erwartet mehr, als die Annahmen hergeben." : "");
-    if (istB(haupt)) { const v9 = res.find(z => !istB(z)); satz += ` Die Rendite der US-Staatsanleihe enthält keine Risikoprämie, deshalb fällt der Wert hoch aus – Buffett gleicht das mit einer grossen Sicherheitsmarge aus (hier ${fmt(verlangt, 0)} %).` + (v9 && v9.w[1].wert != null ? ` Zum Vergleich mit ${pct(v9.r, 1, false)} Mindestrendite: ${fmt(v9.w[1].wert, 2)}.` : ""); }
-    if (bCls !== "good") satz += ` Achtung: Die Firma ist nur ${bLab === "KAUM BEWERTBAR" ? "kaum" : "mit Vorsicht"} bewertbar – die Zahlen sind unsicherer, als sie aussehen.`;
+    satz = `Kurs ${fmt(kurs, 2)} vs. innerer Wert ${fmt(haupt.w[1].wert, 2)} (Basis, abgezinst mit ${pct(haupt.r, 1, false)}) – Sicherheitsmarge ${mBasis >= 0 ? "" : "−"}${fmt(Math.abs(mBasis), 0)} % (verlangt: ${fmt(mB, 0)} %). ` +
+      `Bandbreite ${fmt(p, 2)} (pessimistisch) bis ${fmt(o, 2)} (optimistisch).` + (p != null && kurs <= p ? " Der Kurs liegt sogar unter dem pessimistischen Wert." : o != null && kurs >= o ? " Der Kurs liegt sogar über dem optimistischen Wert." : "");
+    if (markt1 && markt1.w[1].wert != null) { const m8 = margeV(markt1.w[1].wert);
+      satz += m8 >= mM ? ` Auch gegenüber dem Aktienmarkt (${pct(markt1.r, 0, false)}) ist die Aktie attraktiv (Marge ${fmt(m8, 0)} %).`
+        : m8 >= 0 ? ` Gegenüber dem Aktienmarkt (${pct(markt1.r, 0, false)}) bleibt nur wenig Marge (${fmt(m8, 0)} %).`
+        : ` Gegenüber dem Aktienmarkt (${pct(markt1.r, 0, false)}) ist sie nicht günstig – besser als Anleihen, aber nicht unbedingt besser als ein Indexfonds.`; }
+    if (bStufe === "kaum") satz += " Achtung: Die Firma ist eigentlich kaum bewertbar – diese Zahlen sind nur zur Information.";
   }
-  if (wFehl) satz += ` ⚠ Kurs in ${esc(MARKT.waehrung)}, Berichte in ${esc(D.waehrung)} – Werte nicht vergleichbar.`;
+  if (cashPS && rechnen && haupt && haupt.w[1].wert != null) satz += ` Inklusive Nettocash von ${fmt(cashPS, 2)} je Aktie (${ndJ}).`;
+  if (K && K.umgerechnet) satz += ` Kurs umgerechnet: ${K.text}.`;
   document.getElementById("iw-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div><h3>Innerer Wert je Aktie (Buffett-Stil, ${basisName})</h3><p>${satz}</p></div>`;
+  IW_RES = { cls, lab, bStufe, marge: mBasis, verlangt: mB, wert: haupt ? haupt.w[1].wert : null, kurs, rechnen };
 
   // --- Annahmen (Formular)
   const inp = (id, v, step = 0.5, w = 64) => `<input type="number" id="${id}" value="${v ?? ""}" step="${step}" style="width:${w}px">`;
+  const sel = (id, v, opts) => `<select id="${id}">${opts.map(([k, n]) => `<option value="${k}"${k === v ? " selected" : ""}>${n}</option>`).join("")}</select>`;
   const bwq = BW && BW.anleihenrendite ? BW.anleihenrendite : null;
   document.getElementById("iw-annahmen").innerHTML = `
     <div class="iw-form">
       <div><h4>Ausgangswert</h4>
-        <label class="steuer-ctl">Ø der letzten ${inp("iw-norm", A.normJahre, 1, 54)} Jahre ${basisName}</label>
-        <p class="note">${oeAvg == null ? "–" : `Ø ${fmt(oeAvg)} ${EINHEIT} / ${fmt(aktien, 1)} Mio. Aktien (${esc(aktQ)}) = <b>${fmt(oe0, 2)} je Aktie</b>`}${hatOe ? "" : " · ⚠ Owner Earnings fehlen – Free Cashflow als Ersatz"}</p>
-        <label class="steuer-ctl">Phase 1 dauert ${inp("iw-n", A.jahre1, 1, 54)} Jahre</label></div>
+        <label class="steuer-ctl">Start ${sel("iw-startart", A.startArt || "auto", [["auto", `automatisch (${zyk ? "Durchschnitt – zyklisch" : "aktuell – stetig"})`], ["aktuell", "aktueller Stand (letztes Jahr)"], ["schnitt", "Durchschnitt mehrerer Jahre"]])}</label>
+        ${startArt === "schnitt" ? `<label class="steuer-ctl">Ø der letzten ${inp("iw-norm", A.normJahre, 1, 54)} Jahre</label>` : ""}
+        <p class="note">${startWert == null ? "–" : `${startArt === "aktuell" ? `${basisName} ${J[akt[0]]}` : `Ø ${basisName} ${J[letzte[0][0]]}–${J[letzte[letzte.length - 1][0]]}`}: ${fmt(startWert)} ${EINHEIT} / ${fmt(aktien, 1)} Mio. Aktien (${esc(aktQ)}) = <b>${fmt(oe0, 2)} je Aktie</b>`}
+          ${ausreisser ? ` · ⚠ weicht über 20 % vom 3-Jahres-Schnitt (${fmt(schnitt3)}) ab – Ausreisserjahr?` : ""}${hatOe ? "" : " · ⚠ Owner Earnings fehlen – Free Cashflow als Ersatz"}
+          <br>Stetige Firmen: aktueller Stand, sonst wird Wachstum doppelt bestraft. Zykliker: Durchschnitt über den Zyklus.</p>
+        <label class="steuer-ctl"><input type="checkbox" id="iw-cash" ${A.nettocash ? "checked" : ""}> Nettocash dazuzählen ${ndL == null ? "(keine Daten)" : ndL < 0 ? `(${fmt(-ndL)} ${EINHEIT}, ${ndJ})` : "(keines – Nettoschulden sind über die Zinsen schon berücksichtigt)"}</label></div>
       <div><h4>Wachstum pro Jahr</h4>
-        <table class="mgmt-tab iw-sz"><thead><tr><th></th><th>Phase 1 (g1)</th><th>danach (g2)</th></tr></thead><tbody>
+        <label class="steuer-ctl">Verlauf in Phase 1 ${sel("iw-verlauf", A.verlauf, [["abnehmend", "abnehmend: g1 sinkt gleichmässig auf g2"], ["konstant", "konstant g1, danach g2"]])}</label>
+        <label class="steuer-ctl">Phase 1 dauert ${inp("iw-n", A.jahre1, 1, 54)} Jahre</label>
+        <table class="mgmt-tab iw-sz"><thead><tr><th></th><th>Start (g1)</th><th>danach (g2)</th></tr></thead><tbody>
         ${SZN.map(([k, n]) => `<tr><td>${n}</td><td>${inp("iw-" + k + "-g1", sz[k].g1)} %</td><td>${inp("iw-" + k + "-g2", sz[k].g2)} %</td></tr>`).join("")}</tbody></table>
         <p class="note">Bisher: ${basisName} ${gHist == null ? "–" : pct(gHist, 1)} p.a. · möglich aus ROIC × Reinvestition: ${gMoegl == null ? "–" : pct(gMoegl, 1)}${rr != null ? ` (Ø ROIC ${pct(roicAvg, 1, false)} × ${fmt(rr, 0)} %)` : ""}.
+          ${A.verlauf === "abnehmend" ? `Beispiel Basis: Jahr 1 ${pct(sz.basis.g1, 1, false)}, Jahr ${Math.ceil(A.jahre1 / 2)} ${pct(sz.basis.g1 + (sz.basis.g2 - sz.basis.g1) * (Math.ceil(A.jahre1 / 2) - 1) / Math.max(A.jahre1 - 1, 1), 1, false)}, Jahr ${A.jahre1} ${pct(sz.basis.g2, 1, false)} – die Owner Earnings steigen trotzdem jedes Jahr, nur langsamer.` : ""}
           g2 sollte das langfristige Wirtschaftswachstum (2–3 %) nicht übersteigen.</p></div>
-      <div><h4>Abzinsung</h4>
-        <label class="steuer-ctl">Buffett: Rendite 10-jährige US-Staatsanleihe ${inp("iw-anleihe", A.anleihe, 0.05, 70)} %</label>
+      <div><h4>Abzinsung (Buffett)</h4>
+        <label class="steuer-ctl">Rendite 10-jährige US-Staatsanleihe ${inp("iw-anleihe", A.anleihe, 0.05, 70)} %</label>
         <p class="note">${bwq ? `${esc(bwq.laufzeit || "10 Jahre")} ${esc(bwq.land || "USA")} · ${esc(bwq.datum || "")} · ${esc(bwq.quelle || "")}` : "Wie Buffett: Rendite 10-jähriger US-Treasuries – vom bewertungs-analyst holen lassen oder selbst eintragen."}
-          ${bwq && bwq.lokal && bwq.lokal.wert != null ? ` · Zum Vergleich ${esc(bwq.lokal.land || "lokal")}: ${pct(bwq.lokal.wert, 2, false)}` : ""}
-          ${D.waehrung && D.waehrung !== "USD" ? ` Hinweis: Die Berichte sind in ${esc(D.waehrung)}; der US-Zins ist meist höher als der ${esc(D.waehrung)}-Zins – die Bewertung wird dadurch vorsichtiger.` : ""}</p>
-        <label class="steuer-ctl">Untergrenze ${inp("iw-unter", A.untergrenze, 0.5, 60)} %</label>
-        <p class="note">Falls die US-Zinsen sehr tief fallen: Buffett warnte davor, Tiefstzinsen in Bewertungen zu übernehmen – deshalb eine Untergrenze.</p>
-        <label class="steuer-ctl">Feste Mindestrenditen <input type="text" id="iw-raten" value="${esc(A.raten)}" style="width:110px"> %</label>
-        <p class="note">Mehrere Werte mit Komma trennen, z. B. 8, 9, 10.</p>
-        <label class="steuer-ctl">Verlangte Sicherheitsmarge: Buffett ${inp("iw-margeb", A.margeBuffett ?? 50, 5, 56)} % · Mindestrendite ${inp("iw-marge", A.marge, 5, 56)} %</label></div>
+          ${bwq && bwq.lokal && bwq.lokal.wert != null ? ` · Zum Vergleich ${esc(bwq.lokal.land || "lokal")}: ${pct(bwq.lokal.wert, 2, false)}` : ""}</p>
+        <label class="steuer-ctl">Untergrenze ${inp("iw-unter", A.untergrenze, 0.5, 56)} % · Aufschlag «mit Vorsicht» ${inp("iw-zuschlag", A.zuschlag, 0.5, 56)} Pp.</label>
+        <label class="steuer-ctl">Verlangte Marge: gut bewertbar ${inp("iw-mgb", A.margeGutB, 5, 52)} % · mit Vorsicht ${inp("iw-mvb", A.margeVorsB, 5, 52)} %</label>
+        <h4 style="margin-top:12px">Vergleich mit dem Aktienmarkt</h4>
+        <label class="steuer-ctl">Mindestrenditen <input type="text" id="iw-raten" value="${esc(A.raten)}" style="width:100px"> %</label>
+        <label class="steuer-ctl">Verlangte Marge: gut ${inp("iw-mgm", A.margeGutM, 5, 52)} % · mit Vorsicht ${inp("iw-mvm", A.margeVorsM, 5, 52)} %</label>
+        <p class="note">Die Anleihe enthält keine Risikoprämie – deshalb höhere Margen als bei 8–10 %, wo die Risikoprämie schon im Zinssatz steckt.</p></div>
     </div>
     <div style="margin-top:10px"><button class="btn" id="iw-reset">Vorschläge wiederherstellen</button></div>`;
-  const setze = (id, f) => { const el = document.getElementById(id); if (el) el.onchange = () => { f(el.value); speichereIw(); innererWert(); }; };
+  const setze = (id, f) => { const el = document.getElementById(id); if (el) el.onchange = () => { f(el.type === "checkbox" ? el.checked : el.value); speichereIw(); innererWert(); }; };
   const zahl = v => { const x = parseFloat(String(v).replace(",", ".")); return isNaN(x) ? null : x; };
+  setze("iw-startart", v => IWANP.startArt = v === "auto" ? null : v);
   setze("iw-norm", v => IWANP.normJahre = Math.max(1, Math.round(zahl(v) || 5)));
+  setze("iw-cash", v => IWANP.nettocash = v);
+  setze("iw-verlauf", v => IWANP.verlauf = v);
   setze("iw-n", v => IWANP.jahre1 = Math.min(Math.max(Math.round(zahl(v) || 10), 1), 30));
   SZN.forEach(([k]) => { setze(`iw-${k}-g1`, v => IWANP[k] = { ...IWANP[k], g1: zahl(v) }); setze(`iw-${k}-g2`, v => IWANP[k] = { ...IWANP[k], g2: zahl(v) ?? 2 }); });
   setze("iw-anleihe", v => IWANP.anleihe = zahl(v));
   setze("iw-unter", v => IWANP.untergrenze = zahl(v) ?? 0);
+  setze("iw-zuschlag", v => IWANP.zuschlag = zahl(v) ?? 0);
   setze("iw-raten", v => IWANP.raten = v);
-  setze("iw-marge", v => IWANP.marge = zahl(v) ?? 30);
-  setze("iw-margeb", v => IWANP.margeBuffett = zahl(v) ?? 50);
+  setze("iw-mgb", v => IWANP.margeGutB = zahl(v) ?? 20); setze("iw-mvb", v => IWANP.margeVorsB = zahl(v) ?? 30);
+  setze("iw-mgm", v => IWANP.margeGutM = zahl(v) ?? 15); setze("iw-mvm", v => IWANP.margeVorsM = zahl(v) ?? 25);
   document.getElementById("iw-reset").onclick = () => { IWANP = iwStandard(); try { localStorage.removeItem(IWKEY); } catch (e) {} innererWert(); };
 
   // --- Ergebnistabelle
-  const zelle = (w, vl) => { if (w.wert == null) return "<td>–</td>"; const m = kurs ? (1 - kurs / w.wert) * 100 : null;
+  const zelle = (w, vl) => { if (w.wert == null) return "<td>–</td>"; const m = margeV(w.wert);
     const c = m == null ? "na" : m >= vl ? "good" : m >= 0 ? "warn" : "bad";
     return `<td><b>${fmt(w.wert, 2)}</b>${m == null ? "" : `<br><span class="badge ${c}">${m >= 0 ? "Marge " + fmt(m, 0) + " %" : "Kurs " + fmt(-m, 0) + " % darüber"}</span>`}${w.g2gekappt ? '<br><span class="note">g2 gekappt</span>' : ""}</td>`; };
-  document.getElementById("iw-tabelle").innerHTML = `<thead><tr><th>Abzinsung</th>${SZN.map(([k, n]) => `<th>${n}<br><span class="note">g1 ${pct(sz[k].g1, 1, false)} · g2 ${pct(sz[k].g2, 1, false)}</span></th>`).join("")}</tr></thead><tbody>` +
-    res.map((z, i) => `<tr${i === 0 && z.art === "Buffett" ? ' class="diese"' : ""}><td><b>${z.art} ${pct(z.r, 1, false)}</b>${z.info ? `<br><span class="note">${z.info}</span>` : ""}</td>${z.w.map(w => zelle(w, verlangtZ(z))).join("")}</tr>`).join("") + "</tbody>";
-  document.getElementById("iw-kurs").innerHTML = kurs == null ? "Kein Kurs hinterlegt." : `Kurs heute: <b>${fmt(kurs, 2)} ${esc(MARKT.waehrung || D.waehrung)}</b> (${esc(MARKT.datum || "Datum unbekannt")}) · Marge = 1 − Kurs / innerer Wert · grün ab ${fmt(A.margeBuffett ?? 50, 0)} % (Buffett) bzw. ${fmt(A.marge, 0)} % (Mindestrendite)`;
+  document.getElementById("iw-tabelle").innerHTML = !res.length ? `<tbody><tr><td class="note">Keine Bewertung.</td></tr></tbody>` :
+    `<thead><tr><th>Abzinsung</th>${SZN.map(([k, n]) => `<th>${n}<br><span class="note">g1 ${pct(sz[k].g1, 1, false)} → g2 ${pct(sz[k].g2, 1, false)}</span></th>`).join("")}</tr></thead><tbody>` +
+    res.map((z, i) => `${z.art === "Aktienmarkt" && (i === 0 || res[i - 1].art !== "Aktienmarkt") ? `<tr><td colspan="4" class="note" style="padding-top:12px"><b>Vergleich mit dem Aktienmarkt</b> – lohnt sich die Aktie auch gegenüber einem Indexfonds?</td></tr>` : ""}
+      <tr${z.art === "Buffett" ? ' class="diese"' : ""}><td><b>${z.art === "Buffett" ? "Buffett" : "Mindestrendite"} ${pct(z.r, 1, false)}</b><br><span class="note">${z.info} · Marge ab ${fmt(z.marge, 0)} %</span></td>${z.w.map(w => zelle(w, z.marge)).join("")}</tr>`).join("") + "</tbody>";
+  document.getElementById("iw-kurs").innerHTML = K && K.fehlt ? `⚠ ${K.grund}` : kurs == null ? "Kein Kurs hinterlegt." :
+    `Kurs heute: <b>${fmt(kurs, 2)} ${esc(D.waehrung)}</b>${K.umgerechnet ? ` (${K.text})` : ""} (${esc(MARKT.datum || "Datum unbekannt")}) · Marge = 1 − Kurs / innerer Wert${cashPS ? ` · Werte inkl. Nettocash ${fmt(cashPS, 2)} je Aktie` : ""}`;
   if (res.length) {
     const cb = basis(v => fmt(v, 0));
     cb.indexAxis = "y";
     cb.scales = { x: { ...cb.scales.y, ticks: { ...cb.scales.y.ticks } }, y: { ...cb.scales.x } };
     cb.plugins.tooltip.callbacks.label = c => Array.isArray(c.raw) ? ` ${fmt(c.raw[0], 2)} – ${fmt(c.raw[1], 2)} (Basis ${fmt(res[c.dataIndex].w[1].wert, 2)})` : ` Kurs ${fmt(kurs, 2)}`;
-    zeichne("c-iw-band", { type: "bar", data: { labels: res.map(z => `${z.art} ${pct(z.r, 1, false)}`), datasets: [
-      { label: "Bandbreite innerer Wert (pessimistisch – optimistisch)", data: res.map(z => z.w[0].wert != null && z.w[2].wert != null ? [z.w[0].wert, z.w[2].wert] : null), backgroundColor: css("--s1"), borderRadius: 4, maxBarThickness: 26 },
+    zeichne("c-iw-band", { type: "bar", data: { labels: res.map(z => `${z.art === "Buffett" ? "Buffett" : "Markt"} ${pct(z.r, 1, false)}`), datasets: [
+      { label: "Bandbreite innerer Wert (pessimistisch – optimistisch)", data: res.map(z => z.w[0].wert != null && z.w[2].wert != null ? [z.w[0].wert, z.w[2].wert] : null), backgroundColor: res.map(z => z.art === "Buffett" ? css("--s1") : css("--s-grau")), borderRadius: 4, maxBarThickness: 26 },
       ...(kurs ? [{ type: "line", label: "Kurs heute", data: res.map(() => null), borderColor: css("--s8") }] : [])
     ] }, options: cb, plugins: kurs ? [{ id: "kurslinie", afterDraw: ch => { const x = ch.scales.x.getPixelForValue(kurs), a = ch.chartArea, c = ch.ctx;
       c.save(); c.strokeStyle = css("--s8"); c.lineWidth = 2; c.setLineDash([5, 4]); c.beginPath(); c.moveTo(x, a.top); c.lineTo(x, a.bottom); c.stroke(); c.restore(); } }] : [] });
   }
 
-  // --- Reverse DCF
+  // --- Reverse DCF (mit dem Buffett-Satz)
   const rH = haupt ? haupt.r : null, g2B = haupt ? Math.min(sz.basis.g2, rH - 1) : null;
   let gImpl = null;
   if (kurs && oe0 > 0 && rH != null) {
-    let lo = -30, hi = 60; const f = g => dcf(oe0, g, g2B, rH, A.jahre1).wert - kurs;
+    let lo = -30, hi = 60; const f = g => dcf(oe0, g, g2B, rH, A.jahre1, A.verlauf).wert + cashPS - kurs;
     if (f(lo) < 0 && f(hi) > 0) { for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (f(m) > 0) hi = m; else lo = m; } gImpl = (lo + hi) / 2; }
   }
-  const vgl = [["bisher (" + basisName + ")", gHist], ["möglich aus ROIC × Reinvestition", gMoegl], ["Annahme Basis", sz.basis.g1]].filter(x => x[1] != null);
+  const vgl = [["bisher (" + basisName + ")", gHist], ["möglich aus ROIC × Reinvestition", gMoegl], ["Annahme Basis (Start)", sz.basis.g1]].filter(x => x[1] != null);
   let rTxt = "";
   if (gImpl != null) {
     const ref = Math.max(gHist ?? -99, gMoegl ?? -99);
@@ -4681,31 +4932,33 @@ function innererWert() {
       : ref > -99 && gImpl <= ref + 1 ? "! Der Kurs setzt ungefähr das bisherige bzw. mögliche Wachstum voraus – fair, aber ohne Puffer."
       : "▼ Der Kurs setzt mehr Wachstum voraus, als das Unternehmen bisher erreicht hat und mit seiner Kapitalrendite erreichen kann – der Markt ist sehr optimistisch.";
   }
-  document.getElementById("iw-reverse").innerHTML = `<div class="chead"><div><h3>Was ist im Kurs schon eingepreist?</h3><div class="note">Umgekehrte Rechnung (Reverse DCF): Welches Wachstum braucht es in Phase 1, damit der heutige Kurs gerechtfertigt ist?</div></div></div>
-    ${gImpl == null ? `<p class="note">${kurs ? "Nicht lösbar mit diesen Annahmen (z. B. negative " + basisName + ")." : "Braucht den heutigen Kurs."}</p>` :
-    `<div class="calc" style="margin-bottom:10px"><div class="zeile">Eingepreistes Wachstum<b>${pct(gImpl, 1)} p.a.</b><span style="font-size:12px;color:var(--text-3)">${A.jahre1} Jahre, danach ${pct(g2B, 1, false)}, abgezinst mit ${pct(rH, 1, false)}</span></div>
+  IW_RES.gImpl = gImpl; IW_RES.reverseTxt = rTxt;
+  document.getElementById("iw-reverse").innerHTML = `<div class="chead"><div><h3>Was ist im Kurs schon eingepreist?</h3><div class="note">Umgekehrte Rechnung (Reverse DCF): Mit welchem Startwachstum (g1, ${A.verlauf === "abnehmend" ? "danach abnehmend" : "konstant"}) ist der heutige Kurs gerechtfertigt?</div></div></div>
+    ${gImpl == null ? `<p class="note">${K && K.fehlt ? "Nicht berechnet: Kurs und Werte sind in verschiedenen Währungen und es fehlt ein Wechselkurs." : !rechnen ? "Keine Bewertung (kaum bewertbar)." : kurs ? "Nicht lösbar mit diesen Annahmen (z. B. negative " + basisName + ")." : "Braucht den heutigen Kurs."}</p>` :
+    `<div class="calc" style="margin-bottom:10px"><div class="zeile">Eingepreistes Startwachstum<b>${pct(gImpl, 1)} p.a.</b><span style="font-size:12px;color:var(--text-3)">${A.jahre1} Jahre${A.verlauf === "abnehmend" ? ` abnehmend auf ${pct(g2B, 1, false)}` : `, danach ${pct(g2B, 1, false)}`}, abgezinst mit ${pct(rH, 1, false)}</span></div>
       ${vgl.map(([n, v]) => `<div class="zeile">${n}<b>${pct(v, 1)} p.a.</b></div>`).join("")}</div><p>${rTxt}</p>`}`;
 
   // --- Gegenproben
   const oeY = kurs && oe0 ? oe0 / kurs * 100 : null;
   const bvps = typeof bvpsReihe === "function" ? bvpsReihe() : null;
+  const bvKl = typeof bvpsEinstufung === "function" ? bvpsEinstufung() : null;
   let bvL = null; if (bvps) for (let i = N - 1; i >= 0; i--) if (bvps.werte[i] != null) { bvL = bvps.werte[i]; break; }
   const ekw = R.eigenkapital ? R.eigenkapital.werte : [], niw = R.nettogewinn ? R.nettogewinn.werte : [];
   const roeW = [...Array(N).keys()].filter(i => i >= start && ekw[i] > 0 && niw[i] != null).map(i => niw[i] / ekw[i] * 100);
   const roe = roeW.length ? roeW.reduce((a, b) => a + b, 0) / roeW.length : null;
   const wBV = bvL != null && roe != null && rH ? bvL * roe / rH : null;
   document.getElementById("iw-gegen").innerHTML = `<div class="chead"><div><h3>Gegenproben</h3><div class="note">Andere Blickwinkel – stimmen sie grob mit dem Modell überein?</div></div></div>
-    <div class="pruef-zeile"><b>${basisName}-Rendite vs. Anleihe</b><span>${oeY == null ? "braucht den Kurs" : `${pct(oeY, 1, false)} Rendite auf den Kurs (plus Wachstum) vs. ${A.anleihe != null ? pct(A.anleihe, 2, false) : "–"} Rendite der US-Staatsanleihe (ohne Wachstum). ${A.anleihe != null ? (oeY > A.anleihe ? "Die Aktie verzinst sich schon heute besser als die Anleihe – Buffetts «Aktie als Anleihe» mit wachsendem Kupon." : "Die Aktie verzinst sich heute schlechter als die Anleihe – das muss das Wachstum erst aufholen.") : ""}`}</span></div>
-    <div class="pruef-zeile"><b>Buchwert × ROE / Abzinsung</b><span>${wBV == null ? "braucht Buchwert, ROE und Abzinsung" : `${fmt(bvL, 2)} × ${pct(roe, 1, false)} / ${pct(rH, 1, false)} = <b>${fmt(wBV, 2)}</b> je Aktie (ohne Wachstum). ${haupt && haupt.w[0].wert != null ? (wBV < haupt.w[0].wert ? "Liegt unter der Bandbreite – das Modell rechnet mit Wachstum." : wBV > haupt.w[2].wert ? "Liegt über der Bandbreite – die Annahmen sind eher vorsichtig." : "Liegt in der Bandbreite des Modells.") : ""}`}</span></div>
+    <div class="pruef-zeile"><b>${basisName}-Rendite vs. Anleihe</b><span>${oeY == null ? "braucht den Kurs (in Berichtswährung)" : `${pct(oeY, 1, false)} Rendite auf den Kurs (plus Wachstum) vs. ${A.anleihe != null ? pct(A.anleihe, 2, false) : "–"} Rendite der US-Staatsanleihe (ohne Wachstum). ${A.anleihe != null ? (oeY > A.anleihe ? "Die Aktie verzinst sich schon heute besser als die Anleihe – Buffetts «Aktie als Anleihe» mit wachsendem Kupon." : "Die Aktie verzinst sich heute schlechter als die Anleihe – das muss das Wachstum erst aufholen.") : ""}`}</span></div>
+    <div class="pruef-zeile"><b>Buchwert × ROE / Abzinsung</b><span>${bvKl && bvKl.stufe === "wenig" ? `Hier nicht sinnvoll: Der Buchwert ist bei diesem Geschäft wenig aussagekräftig (${esc(bvKl.grund)}).` : wBV == null ? "braucht Buchwert, ROE und Abzinsung" : `${fmt(bvL, 2)} × ${pct(roe, 1, false)} / ${pct(rH, 1, false)} = <b>${fmt(wBV, 2)}</b> je Aktie (ohne Wachstum). ${haupt && haupt.w[0].wert != null ? (wBV < haupt.w[0].wert ? "Liegt unter der Bandbreite – das Modell rechnet mit Wachstum." : wBV > haupt.w[2].wert ? "Liegt über der Bandbreite – die Annahmen sind eher vorsichtig." : "Liegt in der Bandbreite des Modells.") : ""}`}</span></div>
     <div class="pruef-zeile"><b>Anteil der Endphase</b><span>${haupt && haupt.w[1].tvAnteil != null ? `${fmt(haupt.w[1].tvAnteil, 0)} % des Basiswerts stammen aus der Zeit nach Jahr ${A.jahre1}. Je höher, desto mehr hängt alles an der Annahme, dass das Geschäft sehr lange besteht.` : "–"}</span></div>`;
 
   // --- Sensitivität (Basis-Szenario)
   if (haupt && oe0 > 0) {
     const gs = [-4, -2, 0, 2, 4].map(d => +(sz.basis.g1 + d).toFixed(1)), rs = [-2, -1, 0, 1, 2].map(d => +(rH + d).toFixed(2)).filter(r => r > 0.5);
     document.getElementById("iw-sens").innerHTML = `<thead><tr><th>g1 \\ Abzinsung</th>${rs.map(r => `<th>${pct(r, 1, false)}</th>`).join("")}</tr></thead><tbody>` +
-      gs.map(g => `<tr><td><b>${pct(g, 1, false)}</b></td>${rs.map(r => { const v = dcf(oe0, g, Math.min(sz.basis.g2, r - 1), r, A.jahre1); if (!v) return "<td>–</td>";
-        const m = kurs ? (1 - kurs / v.wert) * 100 : null; const c = m == null ? "" : m >= verlangt ? "iw-gut" : m >= 0 ? "iw-mittel" : "iw-schlecht";
-        return `<td class="${c}${g === sz.basis.g1 && r === rH ? " iw-mitte" : ""}">${fmt(v.wert, 0)}</td>`; }).join("")}</tr>`).join("") + "</tbody>";
+      gs.map(g => `<tr><td><b>${pct(g, 1, false)}</b></td>${rs.map(r => { const v = dcf(oe0, g, Math.min(sz.basis.g2, r - 1), r, A.jahre1, A.verlauf); if (!v) return "<td>–</td>";
+        const w = v.wert + cashPS, m = margeV(w); const c = m == null ? "" : m >= mB ? "iw-gut" : m >= 0 ? "iw-mittel" : "iw-schlecht";
+        return `<td class="${c}${g === sz.basis.g1 && r === rH ? " iw-mitte" : ""}">${fmt(w, 0)}</td>`; }).join("")}</tr>`).join("") + "</tbody>";
   } else document.getElementById("iw-sens").innerHTML = "";
 
   // --- Begründung des Agenten
@@ -4713,12 +4966,13 @@ function innererWert() {
   document.getElementById("iw-agent-karte").hidden = !BW;
   if (BW) document.getElementById("iw-agent").innerHTML =
     (BW.begruendung_allgemein ? `<p>${esc(BW.begruendung_allgemein)}</p>` : "") +
+    (BW.normalisierung && BW.normalisierung.begruendung ? `<div class="pruef-zeile"><b>Startwert: ${esc(BW.normalisierung.startwert || "")}${BW.normalisierung.jahre ? ` (${BW.normalisierung.jahre} Jahre)` : ""}</b><span>${esc(BW.normalisierung.begruendung)}</span></div>` : "") +
     (sb ? SZN.map(([k, n]) => { const x = sb[{ pess: "pessimistisch", basis: "basis", opt: "optimistisch" }[k]]; return x ? `<div class="pruef-zeile"><b>${n}: g1 ${pct(x.g1, 1, false)}, g2 ${pct(x.g2, 1, false)}</b><span>${esc(x.begruendung || "")}</span></div>` : ""; }).join("") : "") +
     (BW.risiken && BW.risiken.length ? `<h4 style="margin:12px 0 6px;font-size:14px">Was die Annahmen zunichtemachen könnte</h4><ul>${BW.risiken.map(x => `<li>${esc(typeof x === "string" ? x : x.beschreibung)}</li>`).join("")}</ul>` : "") +
     `<p class="note">Stand ${esc(BW.stand || "–")} · Vorschläge des bewertungs-analyst – du kannst jede Annahme oben ändern.</p>`;
   document.getElementById("iw-hinweis").innerHTML = D.bewertung && D.bewertung.fehler
     ? `<div class="banner" style="margin-bottom:16px">Die Datei <code>daten/${esc(D.ticker)}_bewertung.json</code> ist fehlerhaft: ${esc(D.bewertung.fehler)}</div>`
-    : !BW ? `<div class="banner" style="margin-bottom:16px">Die Annahmen sind automatische Vorschläge aus deinen Daten. Begründete Vorschläge, aktuellen Kurs und Anleihenrendite liefert in Claude Code: <code>Nutze den bewertungs-analyst für ${esc(D.ticker)}</code>.</div>` : "";
+    : !BW ? `<div class="banner" style="margin-bottom:16px">Die Annahmen sind automatische Vorschläge aus deinen Daten. Begründete Vorschläge, aktuellen Kurs, Wechselkurs und Anleihenrendite liefert in Claude Code: <code>Nutze den bewertungs-analyst für ${esc(D.ticker)}</code>.</div>` : "";
 }
 
 // ---------- Quartals- / Halbjahresansicht ----------
@@ -4898,7 +5152,145 @@ function quartale() {
   }
 }
 
-function alles() { kopf(); kpis(); urteil(); kennzahlChart(); gmChart(); fcfVsNi(); yoyChart(); margenChart(); indexChart(); qualitaetChart(); tabelle(); roic(); epsRoe(); verschuldung(); liquiditaet(); buchwert(); roiic(); kapitalbedarf(); preis(); management(); kapital(); konkurrenz(); owner(); roeBereinigt(); innererWert(); segmente(); geschaeftsmodell(); branchenHinweis(); quartale(); tabsSichtbarkeit(); }
+// ---------- Buffett-Check: die vier Fragen + Circle of Competence ----------
+const COC_FRAGEN = [
+  ["Wie verdient die Firma Geld?", "In zwei Sätzen, so dass es ein Kind versteht: Was wird verkauft, an wen, und womit wird verdient?"],
+  ["Wer kauft – und warum gerade bei dieser Firma?", "Was hätte der Kunde, wenn er zur Konkurrenz ginge? Was macht diese Firma besser oder unersetzlich?"],
+  ["Was passiert bei 10 % höheren Preisen?", "Bleiben die Kunden? Warum (Wechselkosten, Marke, fehlende Alternativen) – oder warum nicht?"],
+  ["Verkauft die Firma in 10 Jahren noch im Wesentlichen dasselbe?", "Warum bist du dir sicher? Was müsste dafür gleich bleiben?"],
+  ["Was könnte das Geschäft zerstören?", "Technologie, neue Konkurrenz, Regulierung, Ersatzprodukte – was ist die grösste Gefahr?"],
+  ["Woran würdest du merken, dass du dich geirrt hast?", "Welche Zahl oder Entwicklung wäre ein Warnsignal (z. B. sinkende Bruttomarge, Kundenverluste)?"],
+  ["Würdest du die Aktie behalten, wenn die Börse 10 Jahre geschlossen wäre?", "Buffett: «Kaufe nur, was du gerne hältst, wenn die Börse 10 Jahre schliesst.» Warum ja oder nein?"],
+  ["Welches sind die drei wichtigsten Zahlen dieses Geschäfts – und warum?", "Z. B. Bruttomarge, wiederkehrende Umsätze, Auslastung, Kundenzahl – was treibt den Gewinn?"],
+];
+const KD = D.kompetenz && !D.kompetenz.fehler ? D.kompetenz : null;
+const COCKEY = "coc-" + D.ticker;
+let COC = (() => {
+  try { const x = JSON.parse(localStorage.getItem(COCKEY) || "null"); if (x) return x; } catch (e) {}
+  const a = KD && Array.isArray(KD.antworten) ? KD.antworten : [];
+  return { antworten: COC_FRAGEN.map((_, i) => a[i] || ""), versteht: false };
+})();
+const speichereCoc = () => { try { localStorage.setItem(COCKEY, JSON.stringify(COC)); } catch (e) {} };
+
+function buffettCheck() {
+  const sek = document.getElementById("buffett");
+  sek.hidden = false;
+  const { start } = bereich();
+  const t = brancheTyp();
+  const st = { ja: ["good", "✓ JA"], teilweise: ["warn", "½ TEILWEISE"], nein: ["bad", "✗ NEIN"], offen: ["na", "– OFFEN"] };
+  const zeile = (ok, titel, text) => `<div class="pruef-zeile ${ok === 1 ? "ja" : ""}"><b>${ok == null ? "–" : ok === 1 ? "✓" : ok === 0.5 ? "½" : "✗"} ${titel}</b><span>${text}</span></div>`;
+  const link = (id, n) => `<button class="btn bc-link" onclick="zeigeTab('${id}', true)">→ ${n}</button>`;
+
+  // 1. Verstehe ich das Geschäft?
+  const beantwortet = COC.antworten.filter(a => String(a || "").trim().length >= 20).length;
+  const fbG = KD ? String(KD.gesamt || "").toLowerCase() : null;
+  let s1 = "offen";
+  if (COC.versteht) s1 = fbG === "nicht_verstanden" || beantwortet < 6 ? "teilweise" : "ja";
+  else if (beantwortet === COC_FRAGEN.length && fbG === "verstanden") s1 = "teilweise";
+  const ev1 = [
+    zeile(beantwortet === COC_FRAGEN.length ? 1 : beantwortet >= 4 ? 0.5 : 0, `${beantwortet} von ${COC_FRAGEN.length} Fragen beantwortet`, "Antworten unten im Abschnitt «Circle of Competence»."),
+    zeile(fbG == null ? null : fbG === "verstanden" ? 1 : fbG === "teilweise" ? 0.5 : 0, "Prüfung durch den Agenten",
+      fbG == null ? "Noch nicht geprüft – Antworten kopieren und in Claude Code prüfen lassen." : `${esc(KD.fazit || fbG)} (${esc(KD.stand || "")})`),
+    zeile(COC.versteht ? 1 : null, "Deine Entscheidung", COC.versteht ? "Du hast bestätigt: Ich verstehe dieses Geschäft." : "Noch nicht bestätigt."),
+  ];
+
+  // 2. Gute langfristige Aussichten?
+  const moat = typeof GM !== "undefined" && GM && GM.moat ? String(GM.moat.gesamt || "").toLowerCase() : null;
+  const roW = typeof ROR !== "undefined" && ROR ? ROR.roic.slice(start).filter(v => v != null) : [];
+  const roic = roW.length ? roW.reduce((a, b) => a + b, 0) / roW.length : null;
+  const hoch = typeof GM !== "undefined" && GM && GM.risiken ? GM.risiken.filter(r => String(r.stufe).toLowerCase() === "hoch").length : null;
+  const U = R.umsatz ? R.umsatz.werte.slice(start) : [];
+  const yU = U.map((v, i) => i && v != null && U[i - 1] ? v / U[i - 1] - 1 : null).filter(v => v != null);
+  const rueck = yU.length ? yU.filter(v => v < 0).length : null;
+  const k2 = [
+    ["Wettbewerbsvorteil (Moat)", moat == null ? null : moat === "breit" ? 1 : moat === "schmal" ? 0.5 : 0, moat == null ? "geschaeftsmodell-analyst fehlt" : "Moat " + moat, "gmod"],
+    ["Hohe Kapitalrendite (Ø ROIC)", roic == null ? null : roic >= 15 ? 1 : roic >= 10 ? 0.5 : 0, roic == null ? "roic-analyst fehlt" : `${pct(roic, 1, false)} – Buffett sucht dauerhaft hohe Renditen ohne Schuldenhebel`, "roic"],
+    ["Preissetzungsmacht", typeof PREIS_RES === "undefined" || !PREIS_RES ? null : PREIS_RES.cls === "good" ? 1 : PREIS_RES.cls === "bad" ? 0 : 0.5, typeof PREIS_RES === "undefined" || !PREIS_RES ? "keine Daten" : PREIS_RES.kurz, "preis"],
+    ["Geringes Disruptionsrisiko", hoch == null ? null : hoch === 0 ? 1 : hoch === 1 ? 0.5 : 0, hoch == null ? "geschaeftsmodell-analyst fehlt" : `${hoch} Risiko/Risiken als «hoch» eingestuft`, "gmod"],
+    ["Beständige Geschichte", rueck == null ? null : rueck <= 1 ? 1 : rueck <= 3 ? 0.5 : 0, rueck == null ? "–" : `${rueck} von ${yU.length} Jahren mit Umsatzrückgang`, "uebersicht"],
+  ];
+  const b2 = k2.filter(k => k[1] != null), gut2 = b2.filter(k => k[1] === 1).length, schl2 = b2.filter(k => k[1] === 0).length;
+  const s2 = b2.length < 2 ? "offen" : schl2 >= 2 ? "nein" : gut2 >= 3 && schl2 === 0 ? "ja" : "teilweise";
+
+  // 3. Ehrliches, fähiges Management?
+  const mR = typeof MGMT_RES !== "undefined" && MGMT_RES && MGMT_RES.score != null ? MGMT_RES : null;
+  const dl = typeof ER_RES !== "undefined" && ER_RES && ER_RES.dollar != null ? ER_RES.dollar : null;
+  let s3 = !mR ? (dl == null ? "offen" : dl >= 1 ? "teilweise" : "nein") : mR.cls === "good" ? "ja" : mR.cls === "warn" ? "teilweise" : "nein";
+  if (mR && dl != null && dl < 0.5) s3 = s3 === "ja" ? "teilweise" : "nein";
+  const k3 = [
+    ["Management-Prüfliste", mR ? (mR.cls === "good" ? 1 : mR.cls === "warn" ? 0.5 : 0) : null, mR ? mR.lab.replace(/^[✓▼!]\s*/, "") : "management-analyst fehlt (/management " + esc(D.ticker) + ")", "mgmt"],
+    ["Ein-Dollar-Test (Kapitalallokation)", dl == null ? null : dl >= 1 ? 1 : dl >= 0.5 ? 0.5 : 0, dl == null ? "braucht historische Kurse und Dividenden" : `${fmt(dl, 2)} Börsenwert je einbehaltenem ${D.waehrung === "USD" ? "Dollar" : D.waehrung === "EUR" ? "Euro" : "Franken"}`, "qualitaet"],
+  ];
+
+  // 4. Vernünftiger Preis?
+  const iw = typeof IW_RES !== "undefined" && IW_RES ? IW_RES : null;
+  const s4 = !iw || !iw.rechnen || iw.cls === "na" ? "offen" : iw.cls === "good" ? "ja" : iw.cls === "warn" ? "teilweise" : "nein";
+  const k4 = [
+    ["Sicherheitsmarge", !iw || iw.marge == null ? null : iw.marge >= iw.verlangt ? 1 : iw.marge >= 0 ? 0.5 : 0,
+      !iw ? "Tab Innerer Wert" : !iw.rechnen ? "keine Bewertung (kaum bewertbar)" : iw.marge == null ? iw.lab : `${fmt(iw.marge, 0)} % (verlangt ${fmt(iw.verlangt, 0)} %)`, "iw"],
+    ["Eingepreistes Wachstum (Reverse DCF)", !iw || iw.gImpl == null ? null : /^✓/.test(iw.reverseTxt) ? 1 : /^!/.test(iw.reverseTxt) ? 0.5 : 0,
+      !iw || iw.gImpl == null ? "–" : `${pct(iw.gImpl, 1)} p.a. ${iw.reverseTxt.replace(/^[✓!▼]\s*/, "– ")}`, "iw"],
+  ];
+
+  // K.o.: Finanzkraft
+  const vs = typeof VS_URTEIL !== "undefined" ? VS_URTEIL : null, lq = typeof LIQ_URTEIL !== "undefined" ? LIQ_URTEIL : null;
+  const ko = (vs && vs.cls === "bad") || (lq && lq.cls === "bad");
+  const finanzWarn = (vs && vs.cls === "warn") || (lq && lq.cls === "warn");
+
+  // Gesamturteil
+  const S = [s1, s2, s3, s4];
+  const namen = ["Verständnis", "langfristige Aussichten", "Management", "Preis"];
+  let cls, lab, satz;
+  if (istFinanzTyp(t)) [cls, lab, satz] = ["na", "NICHT ANWENDBAR", "Banken und Versicherungen brauchen eigene Kennzahlen (siehe Übersicht)."];
+  else if (ko) [cls, lab, satz] = ["bad", "▼ K.O.: FINANZIERUNG RISKANT", `Buffett meidet Firmen, die in einer Krise von Banken abhängig werden könnten: ${[vs && vs.cls === "bad" ? "Verschuldung" : "", lq && lq.cls === "bad" ? "Liquidität" : ""].filter(Boolean).join(" und ")} im kritischen Bereich.`];
+  else if (S.includes("nein")) [cls, lab, satz] = ["bad", "▼ NICHT BUFFETT-TAUGLICH", `Bei Buffett genügt ein einziges Nein: ${S.map((x, i) => x === "nein" ? namen[i] : null).filter(Boolean).join(", ")}.`];
+  else if (S.every(x => x === "ja")) [cls, lab, satz] = ["good", "✓ ALLE VIER FRAGEN MIT JA", "Ein verständliches Geschäft mit guten Aussichten, vertrauenswürdigem Management und einem vernünftigen Preis. Jetzt zählt nur noch deine eigene Überzeugung."];
+  else [cls, lab, satz] = ["warn", "! NOCH NICHT ENTSCHIEDEN", `Offen oder nur teilweise erfüllt: ${S.map((x, i) => x !== "ja" ? namen[i] : null).filter(Boolean).join(", ")}.`];
+  if (finanzWarn && !ko) satz += " Finanzkraft: einzelne Punkte genauer prüfen (Tabs Verschuldung/Liquidität).";
+  BUFFETT_RES = { cls, lab, S };
+  document.getElementById("bc-urteil").innerHTML = `<span class="badge ${cls}">${lab}</span><div><h3>Würde Buffett diese Aktie kaufen?</h3><p>${satz}</p></div>`;
+
+  const karte = (nr, titel, frage, s, ev, links) => `<div class="card bc-frage"><div class="chead"><div><h3>${nr}. ${titel}</h3><div class="note">${frage}</div></div>
+    <span class="badge ${st[s][0]}">${st[s][1]}</span></div>${ev}<div style="margin-top:8px">${links}</div></div>`;
+  document.getElementById("bc-fragen").innerHTML =
+    karte(1, "Verstehe ich das Geschäft?", "Nicht wie es hergestellt wird, sondern wie es Geld verdient und ob das in 10 Jahren noch so ist.", s1, ev1.join(""), `<button class="btn bc-link" onclick="document.getElementById('bc-coc').scrollIntoView({behavior:'smooth'})">→ Zu den Fragen</button>`) +
+    karte(2, "Gute langfristige Aussichten?", "Dauerhafter Wettbewerbsvorteil, hohe Kapitalrendite, Preissetzungsmacht.", s2, k2.map(k => zeile(k[1], k[0], esc(k[2]))).join(""), link("gmod", "Geschäftsmodell") + link("roic", "ROIC") + link("preis", "Preissetzungsmacht")) +
+    karte(3, "Ehrliches und fähiges Management?", "Hält es Versprechen, legt es das Geld der Aktionäre gut an?", s3, k3.map(k => zeile(k[1], k[0], esc(k[2]))).join(""), link("mgmt", "Management") + link("qualitaet", "Ein-Dollar-Test")) +
+    karte(4, "Vernünftiger Preis?", "Genug Sicherheitsmarge zum inneren Wert?", s4, k4.map(k => zeile(k[1], k[0], esc(k[2]))).join(""), link("iw", "Innerer Wert"));
+  document.getElementById("bc-finanz").innerHTML = `<span class="badge ${ko ? "bad" : finanzWarn ? "warn" : vs || lq ? "good" : "na"}">${ko ? "K.O." : finanzWarn ? "PRÜFEN" : vs || lq ? "SOLIDE" : "OFFEN"}</span>
+    <div><h3>Finanzkraft (K.o.-Kriterium)</h3><p>Verschuldung: ${vs ? vs.lab : "keine Daten"} · Liquidität: ${lq ? lq.lab : "keine Daten"}. Buffett: «Wir wollen nie auf die Güte von Fremden angewiesen sein.» ${link("vs", "Verschuldung")} ${link("liq", "Liquidität")}</p></div>`;
+
+  // Circle of Competence
+  const fb = KD && Array.isArray(KD.fragen) ? KD.fragen : [];
+  const fbB = b => ({ gut: ["good", "✓ gut"], luecke: ["warn", "! Lücke"], widerspruch: ["bad", "✗ Widerspruch"] })[String(b || "").toLowerCase()] || null;
+  document.getElementById("bc-coc").innerHTML = `<div class="chead"><div><h3>Circle of Competence – verstehe ich dieses Geschäft?</h3>
+      <div class="note">Beantworte die Fragen mit eigenen Worten. Es geht nicht um Technik oder Herstellung, sondern darum, wie die Firma Geld verdient und ob das so bleibt. Deine Antworten bleiben in diesem Browser gespeichert.</div></div></div>
+    ${COC_FRAGEN.map(([f, h], i) => { const r = fb.find(x => +x.nr === i + 1); const b = r ? fbB(r.bewertung) : null;
+      return `<div class="bc-coc-frage"><label for="coc-${i}"><b>${i + 1}. ${f}</b><span class="note">${h}</span></label>
+        <textarea id="coc-${i}" rows="3">${esc(COC.antworten[i] || "")}</textarea>
+        ${r ? `<div class="bc-fb">${b ? `<span class="badge ${b[0]}">${b[1]}</span>` : ""} ${esc(r.kommentar || "")}${r.quelle ? ` <span class="gm-quelle">${esc(r.quelle)}</span>` : ""}</div>` : ""}</div>`; }).join("")}
+    ${KD && KD.fehlende_punkte && KD.fehlende_punkte.length ? `<div class="callout" style="margin:12px 0"><span class="badge warn">WAS NOCH FEHLT</span><div><ul>${KD.fehlende_punkte.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>` : ""}
+    <div class="bc-aktionen">
+      <button class="btn" id="coc-export">Für Claude Code kopieren</button>
+      <label class="steuer-ctl"><input type="checkbox" id="coc-versteht" ${COC.versteht ? "checked" : ""}> <b>Ich verstehe dieses Geschäft</b> – ich kann erklären, wie es Geld verdient, und bin mir einigermassen sicher, wie es in 10 Jahren aussieht.</label>
+    </div>
+    <textarea class="export" id="coc-export-text" hidden readonly></textarea>
+    <p class="note">Ablauf: Antworten schreiben → «Für Claude Code kopieren» → in Claude Code einfügen. Der Agent kompetenz-pruefer vergleicht deine Antworten mit den Berichten und schreibt eine Rückmeldung; danach das Dashboard neu erzeugen. Die Entscheidung mit dem Häkchen triffst du selbst.</p>`;
+  COC_FRAGEN.forEach((_, i) => { document.getElementById("coc-" + i).oninput = e => { COC.antworten[i] = e.target.value; speichereCoc(); }; });
+  document.getElementById("coc-versteht").onchange = e => { COC.versteht = e.target.checked; speichereCoc(); buffettCheck(); };
+  document.getElementById("coc-export").onclick = () => {
+    const txt = [`Nutze den kompetenz-pruefer für ${D.ticker} und prüfe meine Circle-of-Competence-Antworten.`, "",
+      ...COC_FRAGEN.flatMap(([f], i) => [`Frage ${i + 1}: ${f}`, `Meine Antwort: ${String(COC.antworten[i] || "").trim() || "(keine Antwort)"}`, ""])].join("\n");
+    const feld = document.getElementById("coc-export-text"); feld.value = txt; feld.hidden = false; feld.select();
+    const knopf = document.getElementById("coc-export");
+    const ok = () => { knopf.textContent = "✓ Kopiert"; setTimeout(() => knopf.textContent = "Für Claude Code kopieren", 2000); };
+    try { navigator.clipboard.writeText(txt).then(ok, () => { document.execCommand("copy"); ok(); }); }
+    catch (e) { try { document.execCommand("copy"); ok(); } catch (e2) {} }
+  };
+}
+let BUFFETT_RES = null;
+
+function alles() { kopf(); kpis(); urteil(); kennzahlChart(); gmChart(); fcfVsNi(); yoyChart(); margenChart(); indexChart(); qualitaetChart(); tabelle(); roic(); epsRoe(); verschuldung(); liquiditaet(); buchwert(); roiic(); kapitalbedarf(); preis(); management(); kapital(); konkurrenz(); owner(); roeBereinigt(); innererWert(); segmente(); geschaeftsmodell(); branchenHinweis(); buffettCheck(); quartale(); tabsSichtbarkeit(); }
 
 // ---------- Bedienung ----------
 const sel = document.getElementById("kennzahl");

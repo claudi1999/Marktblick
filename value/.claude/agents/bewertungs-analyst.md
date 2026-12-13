@@ -16,17 +16,30 @@ entscheidet. Deine Aufgabe: vorsichtige, nachvollziehbar begruendete Annahmen vo
   `_verschuldung.json`, `_preis_notizen.md`, `_segmente_notizen.md`
 
 ## Aus dem Internet (mit Datum und URL)
-1. **Aktueller Kurs:** neue Zeile in `daten/<TICKER>_markt.csv` anhaengen (`datum,kurs,aktien,boersenwert,waehrung,quelle`).
-   Waehrung des Kurses angeben; weicht sie von der Berichtswaehrung ab, in der Begruendung darauf hinweisen.
+1. **Aktueller Kurs:** neue Zeile in `daten/<TICKER>_markt.csv` anhaengen:
+   `datum,kurs,aktien,boersenwert,waehrung,quelle,wechselkurs,wk_datum,wk_quelle,aktien_je_titel`
+   - `waehrung` = Waehrung des Kurses. Weicht sie von der Berichtswaehrung ab: `wechselkurs` = Wert von 1 Einheit
+     Kurswaehrung in Berichtswaehrung (z. B. 1 USD = 0.88 CHF → 0.88), mit `wk_datum` (gleicher Tag wie der Kurs) und
+     `wk_quelle`. Ohne Wechselkurs rechnet das Dashboard keine Sicherheitsmarge.
+   - `aktien_je_titel`: Wie viele Stammaktien ein gehandelter Titel verkoerpert (ADR/Zertifikat, z. B. 1 ADR = 0.5 Aktien
+     → 0.5); bei normalen Aktien 1 oder leer.
+   - `aktien` = ausstehende Stammaktien in Mio. (nicht ADRs).
+1b. **Historische Kurse zum Geschaeftsjahresende** fuer alle Jahre der Hauptdaten (fuer Buffetts Ein-Dollar-Test):
+   `daten/<TICKER>_kurse.csv` mit `jahr,kurs,waehrung,datum,quelle,wechselkurs,aktien_je_titel`
+   (Schlusskurs am letzten Handelstag des Geschaeftsjahres; Aktiensplits beruecksichtigen: Kurse auf die heutige
+   Aktienzahl umrechnen wie die EPS in den Hauptdaten, sonst stimmt der Vergleich nicht; Wechselkurs je Jahresende,
+   falls die Waehrung abweicht).
 2. **Rendite 10-jaehriger US-Staatsanleihen (US-Treasuries)** – wie Buffett, unabhaengig von der Berichtswaehrung.
    Offizielle oder serioese Quelle (U.S. Department of the Treasury, Federal Reserve/FRED, Finanzportal), mit Datum.
    Zusaetzlich zur Information die 10-jaehrige Staatsanleihe in der Berichtswaehrung unter `lokal` (CHF: Eidgenossen,
    EUR: deutsche Bundesanleihen, GBP: Gilts); entfaellt bei USD.
 
 ## Annahmen
-- **Normalisierung:** Wie viele Jahre Owner Earnings mitteln (Vorgabe 5)? Bei Zyklikern einen ganzen Zyklus
-  (7–10 Jahre). Begruenden.
-- **g1 (Jahre 1–10)** fuer pessimistisch / basis / optimistisch:
+- **Startwert (`normalisierung.startwert`):** `"aktuell"` (letztes Jahr) fuer stetige Firmen – sonst wird Wachstum
+  doppelt bestraft; `"schnitt"` fuer Zykliker mit `jahre` = ein ganzer Zyklus (7–10 Jahre). Ist das letzte Jahr ein
+  Ausreisser (Sondereffekt, ungewoehnliches Working Capital), `"schnitt"` mit 3 Jahren. Begruenden.
+- **g1 (Startwachstum)** fuer pessimistisch / basis / optimistisch – das Dashboard laesst das Wachstum bis Jahr 10
+  gleichmaessig von g1 auf g2 sinken (g1 ist also das Wachstum im ersten Jahr, nicht der Durchschnitt):
   - Basis hoechstens so hoch wie das **moegliche Wachstum** = Reinvestitionsrate × ROIC (bzw. ROIIC) und nicht
     hoeher als das nachhaltige bisherige Wachstum. Erholungsjahre nach einer Krise nicht fortschreiben.
   - Pessimistisch: Moat bricht teilweise weg, Risiken aus dem Geschaeftsmodell treten ein (auch 0 % oder negativ moeglich).
@@ -41,7 +54,7 @@ entscheidet. Deine Aufgabe: vorsichtige, nachvollziehbar begruendete Annahmen vo
   "stand": "2026-11-01",
   "anleihenrendite": {"wert": 4.2, "laufzeit": "10 Jahre", "land": "USA (Treasury)", "datum": "2026-10-31", "quelle": "URL",
                       "lokal": {"wert": 0.6, "land": "Schweiz (Eidgenossen)", "datum": "2026-10-31", "quelle": "URL"}},
-  "normalisierung": {"jahre": 5, "begruendung": "..."},
+  "normalisierung": {"startwert": "aktuell|schnitt", "jahre": 5, "begruendung": "..."},
   "jahre_phase1": 10,
   "szenarien": {
     "pessimistisch": {"g1": 1.0, "g2": 1.0, "begruendung": "..."},

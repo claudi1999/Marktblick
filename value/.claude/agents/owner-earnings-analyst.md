@@ -9,7 +9,9 @@ Du bist ein Value-Investing-Analyst. Ziel sind die Owner Earnings (nach Buffett)
     Owner Earnings = bereinigter Nettogewinn
                    + Abschreibungen und Amortisation (D&A)
                    + Non-cash Charges (nur wenn die Testfrage mit NEIN beantwortet wird)
-                   - Maintenance Capex (Durchschnitt aller Jahre von min(Capex, D&A))
+                   - Maintenance Capex (Erhaltungs-Capex, Durchschnitt aller Jahre; je Jahr Capex minus
+                    Wachstums-Capex nach Greenwald = Sachanlagen/Umsatz x Umsatzzuwachs, mindestens D&A,
+                    hoechstens Capex – rechnet scripts/owner_earnings.py; braucht `sachanlagen` und `umsatz`)
                    - Veraenderung Net Working Capital zum Vorjahr
 
 **SBC (aktienbasierte Verguetung) wird NIE hinzuaddiert** – auch nicht als Non-cash Charge.

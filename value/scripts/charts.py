@@ -240,6 +240,17 @@ def umsatz_vs_ebit(ticker: str, df: pd.DataFrame):
                 "moeglicher Hinweis auf fehlende Preissetzungsmacht.")
 
     m_start, m_ende = tab["EBIT-Marge %"].iloc[0], tab["EBIT-Marge %"].iloc[-1]
+    # Kleine Basis: Startet das EBIT bei einer Marge unter 5 %, ist der CAGR aussagelos hoch
+    # -> zusaetzlich mit 3-Jahres-Durchschnitten am Anfang und Ende rechnen.
+    if m_start < 5 and len(d) >= 6:
+        a, b = d.iloc[:3], d.iloc[-3:]
+        n = d.index[-2] - d.index[1]
+        gu3 = (b["umsatz"].mean() / a["umsatz"].mean()) ** (1 / n) - 1
+        e0, e1 = a["operatives_ergebnis"].mean(), b["operatives_ergebnis"].mean()
+        ge3 = (e1 / e0) ** (1 / n) - 1 if e0 > 0 and e1 > 0 else None
+        text += (f" ACHTUNG: Das EBIT startet bei einer Marge von nur {m_start:.1f} % - der CAGR ist dadurch "
+                 f"stark ueberzeichnet. Geglaettet (3-Jahres-Durchschnitte): Umsatz {gu3*100:+.1f} %, EBIT "
+                 + (f"{ge3*100:+.1f} %" if ge3 is not None else "n/a") + ". Aussagekraeftiger ist der Margenverlauf.")
     zeile_cagr = (f"Umsatz-CAGR {g_umsatz*100:+.1f} %  |  EBIT-CAGR "
                   f"{g_ebit*100:+.1f} %" if g_umsatz is not None and g_ebit is not None
                   else "CAGR n/a")
@@ -300,7 +311,7 @@ def umsatz_vs_ebit(ticker: str, df: pd.DataFrame):
 
 
 def main():
-    ticker = [a.upper() for a in sys.argv[1:]] or [p.stem for p in sorted(DATEN.glob("*.csv"))]
+    ticker = [a.upper() for a in sys.argv[1:]] or [p.stem for p in sorted(DATEN.glob("*.csv")) if "_" not in p.stem]
     if not ticker:
         print("Keine Daten in daten/. Zuerst den Agenten die Zahlen extrahieren lassen.")
     for t in ticker:
