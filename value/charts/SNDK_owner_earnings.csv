@@ -1,0 +1,5 @@
+jahr,nettogewinn,sondereinfluesse,nettogewinn_bereinigt,d_und_a,non_cash,sbc_nicht_addiert,capex,maintenance_capex_jahr,maintenance_capex,nwc,delta_nwc,delta_nwc_quelle,delta_nwc_cashflow,owner_earnings,oe_je_aktie,hinweise
+2023,-2143.0,-671.0,-1472.0,448.0,0.0,165.0,219.0,219.0,174.25,,-166.0,Cashflow,-166.0,-1032.25,-7.11896551724138,NWC-Veraenderung aus Cashflow-Rechnung (kein Vorjahr in der Bilanz)
+2024,-672.0,25.280000000000005,-697.28,224.0,0.0,149.0,166.0,166.0,174.25,1601.0,-20.0,Cashflow,-20.0,-627.53,-4.3277931034482755,Steuereffekt geschaetzt (21 %); NWC-Veraenderung aus Cashflow-Rechnung (kein Vorjahr in der Bilanz)
+2025,-1641.0,-1856.0700000000002,215.07000000000016,163.0,3.0,182.0,204.0,163.0,174.25,1783.0,182.0,Bilanz,156.0,24.820000000000164,0.17117241379310458,Steuereffekt geschaetzt (21 %)
+2026,11433.0,500.86,10932.14,149.0,7.0,232.0,177.0,149.0,174.25,2718.0,935.0,Bilanz,1029.0,9978.89,64.37993548387097,Steuereffekt geschaetzt (21 %)

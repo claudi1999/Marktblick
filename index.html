@@ -1524,7 +1524,7 @@ function cmpBar() {
   if (!bar) { bar = document.createElement("div"); bar.id = "cmpBar"; bar.className = "cmp-bar"; document.body.appendChild(bar); }
   bar.innerHTML = `<span>${c.length} von 4 zum Vergleich: ${c.map(esc).join(", ")}</span><button id="cmpGo">Vergleichen →</button><button id="cmpClr" style="background:none;color:#16140f;border:1px solid #16140f">Leeren</button>`;
   bar.querySelector("#cmpGo").onclick = () => { FS.view = "compare"; location.hash = "#funds"; render(); };
-  bar.querySelector("#cmpClr").onclick = () => { store.set("fcmp", []); bar.remove(); if (document.getElementById("ffTable")) fundsTable(); };
+  bar.querySelector("#cmpClr").onclick = () => { store.set("fcmp", []); bar.remove(); if (FS.view === "compare" && location.hash.startsWith("#funds")) render(); else if (document.getElementById("ffTable")) fundsTable(); };
 }
 function fundsCSV() {
   const rows = fundsFilter(FUNDS.rows);
@@ -1566,7 +1566,7 @@ async function compareHTML() {
   }
   setTimeout(() => document.querySelectorAll("[data-ov]").forEach(a => a.onclick = e => { e.preventDefault(); const d = document.getElementById(a.dataset.ov); d.hidden = !d.hidden; a.textContent = d.hidden ? "Liste anzeigen" : "Liste ausblenden"; }), 0);
   setTimeout(() => wireCharts(), 0);
-  return `<table class="cmp"><thead><tr><th></th>${sel.map((r, i) => `<th><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${C4[i]};margin-right:6px"></span><a href="#f/${encodeURIComponent(r.t)}" style="text-decoration:none">${esc(r.t)}</a><div class="hint" style="font-weight:400">${esc(r.n)}</div></th>`).join("")}</tr></thead><tbody>
+  return `<table class="cmp"><thead><tr><th></th>${sel.map((r, i) => `<th><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${C4[i]};margin-right:6px"></span><a href="#f/${encodeURIComponent(r.t)}" style="text-decoration:none">${esc(r.t)}</a><div class="hint" style="font-weight:400">${esc(r.n)}</div><a href="#" class="lnk" data-rm="${esc(r.t)}" style="font-size:13px;font-weight:400">× entfernen</a></th>`).join("")}</tr></thead><tbody>
     ${row("Punktzahl", r => fbadge(r))}
     ${FPIL.map(p => row(`${p[1]} (max. ${p[2]})`, r => r.p && r.p[p[0]] != null ? r.p[p[0]] : "–")).join("")}
     ${row("Gebühr", r => r.ter == null ? "–" : r.ter.toFixed(2) + "%")}
@@ -1591,9 +1591,15 @@ PAGES.funds = async function () {
   const counts = {}; FUNDS.rows.forEach(r => (r.th || []).forEach(t => counts[t] = (counts[t] || 0) + 1));
   const groups = {}; FUNDS.themes.forEach(([g, n]) => (groups[g] = groups[g] || []).push(n));
   const tabs = `<div class="ff-tabs" id="ffTabs">${[["discover", "Entdecken"], ["compare", `Vergleichen (${fcmp().length})`], ["watch", `Watchlist (${fwatch().length})`]].map(([v, l]) => `<button data-v="${v}" class="${FS.view === v ? "on" : ""}">${l}</button>`).join("")}</div>`;
-  setTimeout(() => {
+  // Knöpfe erst verdrahten, wenn die Seite fertig aufgebaut ist (der Vergleich lädt vorher noch Daten)
+  const wire = () => setTimeout(() => {
     document.querySelectorAll("#ffTabs button").forEach(b => b.onclick = () => { FS.view = b.dataset.v; FS.page = 0; render(); });
-    if (FS.view === "compare") { cmpBar(); return; }
+    if (FS.view === "compare") {
+      cmpBar();
+      const rs = document.getElementById("cmpReset"); if (rs) rs.onclick = () => { store.set("fcmp", []); render(); };
+      document.querySelectorAll("[data-rm]").forEach(b => b.onclick = e => { e.preventDefault(); toggleList("fcmp", b.dataset.rm, 4); render(); });
+      return;
+    }
     const q = document.getElementById("ffQ"); if (q) { q.value = FS.q; q.oninput = () => { FS.q = q.value; FS.page = 0; fundsTable(); }; }
     document.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { FS.theme = FS.theme === b.dataset.th ? null : b.dataset.th; FS.page = 0; if (["Dividende", "Dividendenwachstum"].includes(FS.theme)) FS.sort = "D"; render.keepScroll = true; render().then(() => { render.keepScroll = false; document.getElementById("ffTable")?.scrollIntoView({ block: "start" }); }); });
     document.querySelectorAll("[data-mk]").forEach(b => b.onclick = () => { FS.mk = b.dataset.mk; FS.page = 0; document.querySelectorAll("[data-mk]").forEach(x => x.classList.toggle("on", x === b)); fundsTable(); });
@@ -1604,7 +1610,13 @@ PAGES.funds = async function () {
     fundsTable();
   }, 0);
   const gen = FUNDS.generated ? new Date(FUNDS.generated).toLocaleDateString("de-CH", { day: "numeric", month: "short" }) : "";
-  if (FS.view === "compare") return `<div class="page" style="max-width:1240px"><p class="eyebrow">Funds</p>${tabs}<h1>Fonds vergleichen</h1>${await compareHTML()}</div>`;
+  if (FS.view === "compare") {
+    const body = await compareHTML();
+    wire();
+    return `<div class="page" style="max-width:1240px"><p class="eyebrow">Funds</p>${tabs}<h1>Fonds vergleichen</h1>
+      ${fcmp().length ? `<button class="btn-small" id="cmpReset" style="margin:-6px 0 22px">× Vergleich leeren</button>` : ""}${body}</div>`;
+  }
+  wire();
   const listControls = `
     <div class="ff-bar"><b style="color:var(--text)">${FS.view === "watch" ? "Deine Watchlist" : FS.theme ? esc(FS.theme) : "Alle Fonds"}</b>${FS.theme || FS.q ? `<button class="lnk" id="ffClr">× Auswahl aufheben</button>` : ""}
       <label style="margin-left:6px"><input type="checkbox" id="ffLev" ${FS.lev ? "checked" : ""}> gehebelte und inverse einbeziehen</label><span style="margin-left:auto" class="count" id="ffCount"></span></div>

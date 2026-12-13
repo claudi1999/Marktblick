@@ -1,0 +1,95 @@
+jahr,seite,position,betrag,klassifikation,sicherheit,begruendung,quelle
+2026,aktiv,Cash and cash equivalents,4762,nicht_operativ,hoch,Zahlungsmittel; Zinsertrag in Interest income (Finanzergebnis),SNDK_AR_2026 S. 59
+2026,aktiv,"Accounts receivable, net",4708,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SNDK_AR_2026 S. 59
+2026,aktiv,Inventories,2698,operativ,hoch,Vorraete,SNDK_AR_2026 S. 59
+2026,aktiv,Income tax receivable,22,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2026 S. 59
+2026,aktiv,Other current assets – SDSS-Kaufpreisforderung kurzfristig,37,nicht_operativ,hoch,Aufzinsung als Interest income (Anhang SDSS-Verkauf),SNDK_AR_2026 S. 59 und S. 88
+2026,aktiv,Other current assets – uebrige (u. a. Flash-Ventures-Vorauszahlungen 133; FX-Hedges 6),553,operativ,mittel,Vorauszahlungen werden mit Waferkaeufen verrechnet; FX-Hedges fliessen in Cost of revenue,SNDK_AR_2026 S. 59; S. 85; S. 80
+2026,aktiv,Marketable equity securities (Nanya),1777,nicht_operativ,hoch,Wertpapier; Kursgewinne in Gain on equity securities (Finanzergebnis),SNDK_AR_2026 S. 59 und S. 81
+2026,aktiv,"Property, plant and equipment, net",674,operativ,hoch,Sachanlagen,SNDK_AR_2026 S. 59
+2026,aktiv,Notes receivable Flash Ventures,577,nicht_operativ,mittel,Darlehen an JV (21+13+543); Zinsertrag ausserhalb EBIT,SNDK_AR_2026 S. 59 und S. 86
+2026,aktiv,Investments in Flash Ventures,101,operativ,mittel,"At-Equity-Ergebnis zwar im Finanzergebnis, aber JV liefert Wafer zu Kosten plus kleinem Aufschlag; Nutzen steckt in Cost of revenue (Anhang 102, Rundung -1 auf Bilanzwert 678)",SNDK_AR_2026 S. 59 und S. 86
+2026,aktiv,Goodwill,4994,operativ_goodwill,hoch,Geschaeftswert (Herkunft WDC-SanDisk-Uebernahme 2016 nicht im 10-K belegt),SNDK_AR_2026 S. 59
+2026,aktiv,"Income tax receivable, non-current",169,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2026 S. 59
+2026,aktiv,Deferred tax assets,66,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2026 S. 59
+2026,aktiv,Other non-current assets – SDSS-Kaufpreisforderung langfristig,102,nicht_operativ,hoch,Aufzinsung als Interest income,SNDK_AR_2026 S. 59 und S. 88
+2026,aktiv,Other non-current assets – 20%-Beteiligung SDSS (at Equity),167,nicht_operativ,hoch,At-Equity-Ergebnis in Other income (expense) ausserhalb EBIT,SNDK_AR_2026 S. 59 und S. 88
+2026,aktiv,Other non-current assets – Flash-Ventures-Vorauszahlungen,707,operativ,hoch,Vorauszahlung auf Gebaeudeabschreibung; Verrechnung mit Waferkaeufen (Cost of revenue),SNDK_AR_2026 S. 59 und S. 85
+2026,aktiv,Other non-current assets – Nutzungsrechte Operating Leases,193,operativ,hoch,Nutzungsrechte aus Leasing,SNDK_AR_2026 S. 59 und S. 92
+2026,aktiv,Other non-current assets – Rest,200,operativ,niedrig,Restgroesse ohne Aufgliederung im Anhang; ueberwiegend operativ angenommen,SNDK_AR_2026 S. 59
+2026,passiv,Accounts payable,516,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SNDK_AR_2026 S. 59
+2026,passiv,Accounts payable to related parties,460,operativ,hoch,Lieferverbindlichkeiten u. a. ggue. Flash Ventures (Waferkaeufe),SNDK_AR_2026 S. 59 und S. 86
+2026,passiv,Accrued expenses – ohne Leasing,289,operativ,mittel,Abgrenzungen inkl. Gewaehrleistung kurzfristig (23) und FX-Hedges (2),SNDK_AR_2026 S. 59; S. 79; S. 92
+2026,passiv,Accrued expenses – kurzfristige Leasingverbindlichkeit,24,nicht_operativ,hoch,Leasingverbindlichkeit (Finanzierung),SNDK_AR_2026 S. 59 und S. 92
+2026,passiv,Accrued compensation,657,operativ,hoch,Personalverbindlichkeiten,SNDK_AR_2026 S. 59
+2026,passiv,Refund liabilities,1500,operativ,mittel,Sicherheitsleistungen von Kunden aus Liefervertraegen (NBMs); keine Verzinsung angegeben,SNDK_AR_2026 S. 59 und S. 76
+2026,passiv,Contract liabilities,849,operativ,hoch,Erhaltene Anzahlungen/Vertragsverbindlichkeiten,SNDK_AR_2026 S. 59
+2026,passiv,"Income tax payable, current",1286,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2026 S. 59
+2026,passiv,Current portion of long-term debt,0,nicht_operativ,hoch,Finanzschulden,SNDK_AR_2026 S. 59
+2026,passiv,Non-current contract liabilities,393,operativ,hoch,Erhaltene Anzahlungen langfristig,SNDK_AR_2026 S. 59
+2026,passiv,Deferred tax liabilities,161,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2026 S. 59
+2026,passiv,"Income tax payable, non-current",258,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2026 S. 59
+2026,passiv,Long-term debt,0,nicht_operativ,hoch,Finanzschulden (2026 vollstaendig getilgt),SNDK_AR_2026 S. 59
+2026,passiv,Other liabilities – langfristige Leasingverbindlichkeit,177,nicht_operativ,hoch,Leasingverbindlichkeit,SNDK_AR_2026 S. 59 und S. 79
+2026,passiv,Other liabilities – Steuer-Freistellung ggue. WDC,128,nicht_operativ,hoch,Ertragsteuerbezogene Verpflichtung aus Tax Matters Agreement,SNDK_AR_2026 S. 59 und S. 79
+2026,passiv,Other liabilities – uebrige langfristige,73,operativ,mittel,Inkl. langfristige Gewaehrleistung (25),SNDK_AR_2026 S. 59 und S. 79
+2026,passiv,Total shareholders' equity,15736,eigenkapital,hoch,Eigenkapital (keine Minderheiten),SNDK_AR_2026 S. 59
+2025,aktiv,Cash and cash equivalents,1481,nicht_operativ,hoch,Zahlungsmittel; Zinsertrag im Finanzergebnis,SNDK_AR_2026 S. 59
+2025,aktiv,"Accounts receivable, net",1068,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SNDK_AR_2026 S. 59
+2025,aktiv,Inventories,2079,operativ,hoch,Vorraete,SNDK_AR_2026 S. 59
+2025,aktiv,Income tax receivable,66,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2026 S. 59
+2025,aktiv,Other current assets – SDSS-Kaufpreisforderung kurzfristig,37,nicht_operativ,hoch,Aufzinsung als Interest income,SNDK_AR_2026 S. 59 und S. 88
+2025,aktiv,Other current assets – uebrige (u. a. Flash-Ventures-Vorauszahlungen 131; FX-Hedges 17),355,operativ,mittel,Vorauszahlungen werden mit Waferkaeufen verrechnet; FX-Hedges fliessen in Cost of revenue,SNDK_AR_2026 S. 59 und S. 85; SNDK_AR_2025 S. 82
+2025,aktiv,"Property, plant and equipment, net",619,operativ,hoch,Sachanlagen,SNDK_AR_2026 S. 59
+2025,aktiv,Notes receivable Flash Ventures,359,nicht_operativ,mittel,Darlehen an JV (7+36+316); Zinsertrag ausserhalb EBIT,SNDK_AR_2026 S. 59 und S. 86
+2025,aktiv,Investments in Flash Ventures,295,operativ,mittel,At-Equity-Ergebnis im Finanzergebnis; Nutzen (Wafer zu Kosten) steckt aber in Cost of revenue,SNDK_AR_2026 S. 59 und S. 86
+2025,aktiv,Goodwill,4999,operativ_goodwill,hoch,Geschaeftswert nach Impairment 1.830 Mio. in 2025,SNDK_AR_2026 S. 59
+2025,aktiv,"Income tax receivable, non-current",80,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2026 S. 59
+2025,aktiv,Deferred tax assets,58,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2026 S. 59
+2025,aktiv,Other non-current assets – SDSS-Kaufpreisforderung langfristig,131,nicht_operativ,hoch,Aufzinsung als Interest income,SNDK_AR_2026 S. 59 und S. 88
+2025,aktiv,Other non-current assets – 20%-Beteiligung SDSS (at Equity),161,nicht_operativ,hoch,At-Equity-Ergebnis in Other income (expense),SNDK_AR_2026 S. 59; SNDK_AR_2025 S. 89
+2025,aktiv,Other non-current assets – Flash-Ventures-Vorauszahlungen,815,operativ,hoch,Verrechnung mit Waferkaeufen (Cost of revenue),SNDK_AR_2026 S. 59 und S. 85
+2025,aktiv,Other non-current assets – Nutzungsrechte Operating Leases,214,operativ,hoch,Nutzungsrechte aus Leasing,SNDK_AR_2026 S. 59 und S. 92
+2025,aktiv,Other non-current assets – Rest,168,operativ,niedrig,Restgroesse ohne Aufgliederung; ueberwiegend operativ angenommen,SNDK_AR_2026 S. 59
+2025,passiv,Accounts payable,366,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SNDK_AR_2026 S. 59
+2025,passiv,Accounts payable to related parties,400,operativ,hoch,Lieferverbindlichkeiten ggue. Flash Ventures/Kioxia,SNDK_AR_2026 S. 59
+2025,passiv,Accrued expenses – ohne Leasing,248,operativ,mittel,Abgrenzungen inkl. Gewaehrleistung kurzfristig (22) und FX-Hedges (22),SNDK_AR_2026 S. 59; S. 79; S. 92
+2025,passiv,Accrued expenses – kurzfristige Leasingverbindlichkeit,26,nicht_operativ,hoch,Leasingverbindlichkeit,SNDK_AR_2026 S. 59 und S. 92
+2025,passiv,Accrued compensation,173,operativ,hoch,Personalverbindlichkeiten,SNDK_AR_2026 S. 59
+2025,passiv,Refund liabilities,126,operativ,mittel,Sicherheitsleistungen von Kunden aus Liefervertraegen,SNDK_AR_2026 S. 59 und S. 76
+2025,passiv,Contract liabilities,25,operativ,hoch,Vertragsverbindlichkeiten,SNDK_AR_2026 S. 59
+2025,passiv,"Income tax payable, current",43,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2026 S. 59
+2025,passiv,Current portion of long-term debt,20,nicht_operativ,hoch,Finanzschulden,SNDK_AR_2026 S. 59
+2025,passiv,Deferred tax liabilities,17,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2026 S. 59
+2025,passiv,"Income tax payable, non-current",131,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2026 S. 59
+2025,passiv,Long-term debt,1829,nicht_operativ,hoch,Finanzschulden (Term Loan),SNDK_AR_2026 S. 59
+2025,passiv,Other liabilities – langfristige Leasingverbindlichkeit,193,nicht_operativ,hoch,Leasingverbindlichkeit,SNDK_AR_2026 S. 59 und S. 79
+2025,passiv,Other liabilities – Steuer-Freistellung ggue. WDC,110,nicht_operativ,hoch,Ertragsteuerbezogene Verpflichtung,SNDK_AR_2026 S. 59 und S. 79
+2025,passiv,Other liabilities – uebrige langfristige,62,operativ,mittel,Inkl. langfristige Gewaehrleistung (22),SNDK_AR_2026 S. 59 und S. 79
+2025,passiv,Total shareholders' equity,9216,eigenkapital,hoch,Eigenkapital,SNDK_AR_2026 S. 59
+2024,aktiv,Cash and cash equivalents,328,nicht_operativ,hoch,Zahlungsmittel,SNDK_AR_2025 S. 62
+2024,aktiv,"Accounts receivable, net",935,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SNDK_AR_2025 S. 62
+2024,aktiv,Inventories,1955,operativ,hoch,Vorraete,SNDK_AR_2025 S. 62
+2024,aktiv,Income tax receivable,7,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2025 S. 62
+2024,aktiv,Other current assets,221,operativ,niedrig,Keine Aufgliederung fuer 2024; ueberwiegend Vorauszahlungen/Hedges angenommen,SNDK_AR_2025 S. 62
+2024,aktiv,Notes due from Western Digital Corporation,102,nicht_operativ,hoch,Konzerndarlehen; Zinsertrag in Interest income,SNDK_AR_2025 S. 62 und S. 91
+2024,aktiv,"Property, plant and equipment, net",791,operativ,hoch,Sachanlagen,SNDK_AR_2025 S. 62
+2024,aktiv,Notes receivable Flash Ventures,491,nicht_operativ,mittel,Darlehen an JV (1+5+485); Zinsertrag ausserhalb EBIT,SNDK_AR_2025 S. 62 und S. 87
+2024,aktiv,Investments in Flash Ventures,510,operativ,mittel,At-Equity-Ergebnis im Finanzergebnis; Nutzen (Wafer zu Kosten) steckt in Cost of revenue,SNDK_AR_2025 S. 62 und S. 87
+2024,aktiv,Goodwill,7207,operativ_goodwill,hoch,Geschaeftswert (vor Impairment 2025),SNDK_AR_2025 S. 62
+2024,aktiv,Deferred tax assets,96,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2025 S. 62
+2024,aktiv,"Income tax receivable, non-current",11,nicht_operativ,hoch,Ertragsteuerforderung,SNDK_AR_2025 S. 62
+2024,aktiv,Other non-current assets – Nutzungsrechte Operating Leases,179,operativ,hoch,Nutzungsrechte aus Leasing,SNDK_AR_2025 S. 62 und S. 92
+2024,aktiv,Other non-current assets – Rest,673,operativ,niedrig,Keine Aufgliederung; ueberwiegend Flash-Ventures-Vorauszahlungen angenommen,SNDK_AR_2025 S. 62
+2024,passiv,Accounts payable,357,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SNDK_AR_2025 S. 62
+2024,passiv,Accounts payable to related parties,313,operativ,hoch,Lieferverbindlichkeiten ggue. Flash Ventures/Kioxia,SNDK_AR_2025 S. 62
+2024,passiv,Accrued expenses – ohne Leasing,413,operativ,mittel,Abgrenzungen inkl. Gewaehrleistung (27) sowie damals enthaltene Refund-/Vertragsverbindlichkeiten,SNDK_AR_2025 S. 62; S. 81; S. 92
+2024,passiv,Accrued expenses – kurzfristige Leasingverbindlichkeit,11,nicht_operativ,hoch,Leasingverbindlichkeit,SNDK_AR_2025 S. 62 und S. 92
+2024,passiv,Accrued compensation,195,operativ,hoch,Personalverbindlichkeiten,SNDK_AR_2025 S. 62
+2024,passiv,Income tax payables,20,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2025 S. 62
+2024,passiv,Notes due to Western Digital Corporation,814,nicht_operativ,hoch,Konzerndarlehen; Zinsaufwand in Interest expense,SNDK_AR_2025 S. 62 und S. 91
+2024,passiv,Deferred tax liabilities,15,nicht_operativ,hoch,Latente Steuern,SNDK_AR_2025 S. 62
+2024,passiv,Other liabilities – langfristige Leasingverbindlichkeit,171,nicht_operativ,hoch,Leasingverbindlichkeit,SNDK_AR_2025 S. 62 und S. 81
+2024,passiv,Other liabilities – Non-current net tax payable,56,nicht_operativ,hoch,Ertragsteuerverbindlichkeit,SNDK_AR_2025 S. 62 und S. 81
+2024,passiv,Other liabilities – uebrige langfristige,59,operativ,mittel,Inkl. langfristige Gewaehrleistung (21),SNDK_AR_2025 S. 62 und S. 81
+2024,passiv,Total shareholders' equity (Net investment from WDC),11082,eigenkapital,hoch,Eigenkapital vor Abspaltung,SNDK_AR_2025 S. 62

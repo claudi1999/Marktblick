@@ -1,0 +1,4 @@
+jahr,ziel,kaufpreis,goodwill,wertminderung,wertminderung_jahr,quelle
+2026,"Nanya Technology (strategische Minderheitsbeteiligung ca. 3,9 %, Privatplatzierung mit DRAM-Liefervertrag; keine Uebernahme)",970,,0,,"SNDK_AR_2026.txt S. 93 (Note: Kaufpreis 970 Mio., 15 % Abschlag auf 30-Tage-Kurs, 3 Jahre Lock-up), S. 49 und S. 55: Buchgewinn 807 Mio., Marktwert 1.777 Mio. per 03.07.2026"
+,"Historischer Goodwill aus Akquisitionen von WDC, dem Flash-Geschaeft zugeordnet (Kaufpreise im Bericht nicht genannt)",,7207,1830,2025,"SNDK_AR_2025.txt S. 78-79 (Note 5: Goodwill 7.207 per 28.06.2024, Wertminderung 1.830 in Q3 GJ2025 kurz nach Abspaltung; Restbuchwert 4.999); S. 48"
+,"Historischer Goodwill aus Akquisitionen von WDC (Wertminderung noch unter WDC)",,,671,2023,"SNDK_AR_2025.txt S. 65 (KFR: Goodwill impairment 671 in GJ2023) und S. 79"

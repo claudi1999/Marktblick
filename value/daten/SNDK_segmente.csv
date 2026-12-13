@@ -1,0 +1,13 @@
+jahr,segment,art,umsatz,ebit,ebit_bereinigt,quelle
+2023,Datacenter (Endmarkt; frueher Cloud),segment,500,,,SNDK_AR_2025 S. 76 (Note 3; damals Cloud); kein Segment-EBIT (1 Segment)
+2023,Edge (Endmarkt; frueher Client),segment,3637,,,SNDK_AR_2025 S. 76 (Note 3; damals Client); kein Segment-EBIT (1 Segment)
+2023,Consumer (Endmarkt),segment,1949,,,SNDK_AR_2025 S. 76 (Note 3); kein Segment-EBIT (1 Segment)
+2024,Datacenter (Endmarkt; frueher Cloud),segment,325,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2024,Edge (Endmarkt; frueher Client),segment,4069,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2024,Consumer (Endmarkt),segment,2269,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2025,Datacenter (Endmarkt; frueher Cloud),segment,960,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2025,Edge (Endmarkt; frueher Client),segment,4127,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2025,Consumer (Endmarkt),segment,2268,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2026,Datacenter (Endmarkt; frueher Cloud),segment,5153,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2026,Edge (Endmarkt; frueher Client),segment,12160,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
+2026,Consumer (Endmarkt),segment,2935,,,SNDK_AR_2026 S. 75 (Note 3); kein Segment-EBIT (1 Segment)
