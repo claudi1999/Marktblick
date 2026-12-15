@@ -1,6 +1,97 @@
 {
 "2026-12-15": [
 {
+"title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+"summary": "Investors are worried about future AI spending, but one analyst sees Broadcom being sustained by two major customers",
+"link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T15:28+00:00"
+},
+{
+"title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+"summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+"link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+"source": "CNBC",
+"time": "2026-12-15T15:23+00:00"
+},
+{
+"title": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+"summary": "The chip giant gave Amazon 364 days to pay for deliveries of its graphics processing units, according to a published report.",
+"link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T15:22+00:00"
+},
+{
+"title": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+"summary": "Sales of “Magic: The Gathering” keep growing, helped by nostalgia and rarities. But some game-shop owners worry that the good times may not last.",
+"link": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T15:10+00:00"
+},
+{
+"title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+"summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
+"link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+"source": "CNBC",
+"time": "2026-12-15T15:00+00:00"
+},
+{
+"title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
+"summary": "The year is not even over, and already some Wall Street strategists are pulling back their 2027 outlooks.",
+"link": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
+"source": "CNBC",
+"time": "2026-12-15T14:58+00:00"
+},
+{
+"title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+"summary": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
+"link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T14:54+00:00"
+},
+{
+"title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+"summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence.",
+"link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T14:48+00:00"
+},
+{
+"title": "The economy isn't doing Main Street many favors",
+"summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+"link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+"source": "CNBC",
+"time": "2026-12-15T14:45+00:00"
+},
+{
+"title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+"summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+"link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+"source": "CNBC",
+"time": "2026-12-15T14:43+00:00"
+},
+{
+"title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
+"summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
+"link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+"source": "CNBC",
+"time": "2026-12-15T14:41+00:00"
+},
+{
+"title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+"summary": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+"link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-15T14:38+00:00"
+},
+{
+"title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+"summary": "Eli Lilly stock should rise as it rolls out several weight-loss and diabetes products across different markets, per Morgan Stanley.",
+"link": "https://www.cnbc.com/2026/12/15/this-glp-1-maker-has-room-to-run-morgan-stanley-says.html",
+"source": "CNBC",
+"time": "2026-12-15T14:37+00:00"
+},
+{
 "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
 "summary": "AstraZeneca has struck ​a deal to buy Rhythm Pharmaceuticals for up to $11.2 billion, ​its third-biggest acquisition ever.",
 "link": "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html",
