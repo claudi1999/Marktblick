@@ -1,5 +1,28 @@
 {
+"2027-01-01": [
+{
+"title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+"summary": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
+"link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+"source": "CNBC",
+"time": "2026-12-31T23:47+00:00"
+},
+{
+"title": "Trump hikes Canada auto tariffs to 35%",
+"summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+"link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+"source": "CNBC",
+"time": "2026-12-31T23:22+00:00"
+}
+],
 "2026-12-31": [
+{
+"title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+"summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+"link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+"source": "CNBC",
+"time": "2026-12-31T21:18+00:00"
+},
 {
 "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
 "summary": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
@@ -27,6 +50,20 @@
 "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
 "source": "MarketWatch",
 "time": "2026-12-31T20:35+00:00"
+},
+{
+"title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+"summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+"link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"time": "2026-12-31T20:35+00:00"
+},
+{
+"title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+"summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+"link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+"source": "CNBC",
+"time": "2026-12-31T20:07+00:00"
 },
 {
 "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
@@ -2235,295 +2272,6 @@
 "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
 "source": "MarketWatch",
 "time": "2026-12-18T23:12+00:00"
-}
-],
-"2026-12-18": [
-{
-"title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-"summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-"link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-"source": "CNBC",
-"time": "2026-12-18T22:43+00:00"
-},
-{
-"title": "Google launches Gemini Helium AI model that can cut coding costs",
-"summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-"link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-"source": "CNBC",
-"time": "2026-12-18T19:20+00:00"
-},
-{
-"title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-"summary": "The one guarantee for investors in the final trading weeks of 2026 is that things could get very dicey.",
-"link": "https://www.cnbc.com/2026/12/18/stock-market-week-ahead-santa-claus-rally-christmas-2026.html",
-"source": "CNBC",
-"time": "2026-12-18T19:03+00:00"
-},
-{
-"title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-"summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-"link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-"source": "CNBC",
-"time": "2026-12-18T19:01+00:00"
-},
-{
-"title": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next",
-"summary": "Is the bottom in for bank stocks? One can only hope.",
-"link": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-"source": "CNBC",
-"time": "2026-12-18T19:01+00:00"
-},
-{
-"title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-"summary": "The major averages benefitted massively from a two-day recovery in the stock market late in the week.",
-"link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-"source": "CNBC",
-"time": "2026-12-18T18:56+00:00"
-},
-{
-"title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-"summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-"link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-"source": "CNBC",
-"time": "2026-12-18T18:38+00:00"
-},
-{
-"title": "Warren Buffett’s will is full of information — but is it too much information?",
-"summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-"link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T18:37+00:00"
-},
-{
-"title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-"summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-"link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T18:25+00:00"
-},
-{
-"title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-"summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-"link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-"source": "CNBC",
-"time": "2026-12-18T18:25+00:00"
-},
-{
-"title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
-"summary": "JPMorgan Asset Management outlines five possible 2027 market surprises, including oil below $60, double-digit agency MBS returns and euro-dollar parity.",
-"link": "https://www.cnbc.com/2026/12/18/-jpmorgan-asset-management-2027-market-surprises.html",
-"source": "CNBC",
-"time": "2026-12-18T18:25+00:00"
-},
-{
-"title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-"summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-"link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T18:18+00:00"
-},
-{
-"title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-"summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-"link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-"source": "CNBC",
-"time": "2026-12-18T18:15+00:00"
-},
-{
-"title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-"summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-"link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T18:14+00:00"
-},
-{
-"title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
-"summary": "Follow along as CNBC highlights the biggest moves of the day.",
-"link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-"source": "CNBC",
-"time": "2026-12-18T18:07+00:00"
-},
-{
-"title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
-"summary": "Follow along as CNBC highlights the biggest moves of the day.",
-"link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
-"source": "CNBC",
-"time": "2026-12-18T12:57+00:00"
-},
-{
-"title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-"summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-"link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-"source": "CNBC",
-"time": "2026-12-18T12:56+00:00"
-},
-{
-"title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
-"summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-"link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-"source": "CNBC",
-"time": "2026-12-18T12:55+00:00"
-},
-{
-"title": "Earn 4% with this CD and take your money out whenever you want",
-"summary": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency.",
-"link": "https://www.cnbc.com/select/marcus-no-penalty-cd/",
-"source": "CNBC",
-"time": "2026-12-18T12:45+00:00"
-},
-{
-"title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
-"summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-"link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-"source": "CNBC",
-"time": "2026-12-18T12:41+00:00"
-},
-{
-"title": "How managers can coach their teams as AI changes the job",
-"summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-"link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-"source": "CNBC",
-"time": "2026-12-18T12:36+00:00"
-},
-{
-"title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
-"summary": "Options dealers are primed to help push stocks higher.",
-"link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T12:13+00:00"
-},
-{
-"title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-"summary": "Mary Ann Bartels explains why the rally hasn’t changed her mind and why she’s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time — and what a historic migration shift could mean for Social Security.",
-"link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T12:13+00:00"
-},
-{
-"title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-"summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-"link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-"source": "CNBC",
-"time": "2026-12-18T12:10+00:00"
-},
-{
-"title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-"summary": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
-"link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T12:00+00:00"
-},
-{
-"title": "Airlines bet on the rich like never before to fuel profits for years to come",
-"summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-"link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-"source": "CNBC",
-"time": "2026-12-18T12:00+00:00"
-},
-{
-"title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-"summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-"link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-"source": "CNBC",
-"time": "2026-12-18T12:00+00:00"
-},
-{
-"title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-"summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-"link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-"source": "CNBC",
-"time": "2026-12-18T11:51+00:00"
-},
-{
-"title": "AI profits are ‘on steroids,’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
-"summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
-"link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T11:40+00:00"
-},
-{
-"title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-"summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-"link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-"source": "CNBC",
-"time": "2026-12-18T10:34+00:00"
-},
-{
-"title": "The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year",
-"summary": "London-based strategists at JPMorgan see money-supply growth as the best predictor of future profit trends.",
-"link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T10:16+00:00"
-},
-{
-"title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-"summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-"link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-"source": "CNBC",
-"time": "2026-12-18T00:59+00:00"
-},
-{
-"title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-"summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
-"link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-18T00:34+00:00"
-},
-{
-"title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-"summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-"link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-"source": "CNBC",
-"time": "2026-12-18T00:00+00:00"
-},
-{
-"title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-"summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-"link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-"source": "CNBC",
-"time": "2026-12-17T23:33+00:00"
-},
-{
-"title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-"summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-"link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-"source": "CNBC",
-"time": "2026-12-17T23:21+00:00"
-},
-{
-"title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-"summary": "“He’s promised to pay me back in full by the end of March.”",
-"link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-17T23:18+00:00"
-},
-{
-"title": "FDA approves Novo's next-generation obesity injection, Glemway",
-"summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-"link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-"source": "CNBC",
-"time": "2026-12-17T23:15+00:00"
-},
-{
-"title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-"summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
-"link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-"source": "CNBC",
-"time": "2026-12-17T23:15+00:00"
-},
-{
-"title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-"summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-"link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-17T23:11+00:00"
-},
-{
-"title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-"summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
-"link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"time": "2026-12-17T23:07+00:00"
 }
 ]
 }
