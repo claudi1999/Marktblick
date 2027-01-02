@@ -1,0 +1,8 @@
+jahr,ergebnis_vor_steuern,ertragsteuern,erwartete_steuerquote,quelle
+2020,-76.33,0.237,0,SentinelOne_AR_2022 S. 89 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2022 S. 114-115)
+2021,-117.113,0.46,0,SentinelOne_AR_2022 S. 89 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2022 S. 114-115)
+2022,-270.097,1.004,0,SentinelOne_AR_2024 S. 91 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2022 S. 114-115)
+2023,-384.291,-5.613,0,SentinelOne_AR_2024 S. 91 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2024 S. 119)
+2024,-332.834,5.859,0,SentinelOne_AR_2026 S. 87 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2026 S. 120)
+2025,-281.607,6.834,0,SentinelOne_AR_2026 S. 87 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2026 S. 120)
+2026,-279.711,171.024,0,SentinelOne_AR_2026 S. 87 (GuV); 0 % ist eine bewusste Annahme (kein Steuervorteil auf Verluste wegen Wertberichtigung auf latente Steuern) - der gesetzliche US-Satz im Bericht ist 21 % (SentinelOne_AR_2026 S. 119-120)

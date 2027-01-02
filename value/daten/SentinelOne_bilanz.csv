@@ -1,0 +1,155 @@
+jahr,seite,position,betrag,klassifikation,sicherheit,begruendung,quelle
+2021,aktiv,Cash and cash equivalents,395.472,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2022 S. 87
+2021,aktiv,Short-term investments,0.364,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2022 S. 87
+2021,aktiv,"Accounts receivable, net",39.315,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2022 S. 87
+2021,aktiv,"Deferred contract acquisition costs, current",14.733,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2022 S. 87
+2021,aktiv,"Deferred contract acquisition costs, non-current",21.94,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2022 S. 87
+2021,aktiv,Prepaid expenses and other current assets - verfuegungsbeschraenkte Zahlungsmittel,0.946,nicht_operativ,hoch,"Restricted cash (Escrow aus Akquisitionen, Sicherheiten); Finanzmittel","SentinelOne_AR_2022 S. 87, S. 99"
+2021,aktiv,Prepaid expenses and other current assets - Rest,13.227,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2022 S. 87, S. 99"
+2021,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,2.694,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2022 S. 87, S. 99"
+2021,aktiv,"Property and equipment, net",13.373,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2022 S. 87
+2021,aktiv,Operating lease right-of-use assets,18.026,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT,SentinelOne_AR_2022 S. 87
+2021,aktiv,"Intangible assets, net",0.47,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2022 S. 87
+2021,aktiv,Nicht durch Eigenkapital gedeckter Fehlbetrag (Total stockholders deficit),320.536,eigenkapital,hoch,"Negatives Eigenkapital, nur fuer die Summenkontrolle auf der Aktivseite; kein Vermoegenswert",SentinelOne_AR_2022 S. 87
+2021,passiv,Accounts payable,11.822,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2022 S. 87
+2021,passiv,Accrued payroll and benefits,20.134,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2022 S. 87
+2021,passiv,"Deferred revenue, current",89.645,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2022 S. 87
+2021,passiv,"Deferred revenue, non-current",52.19,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2022 S. 87
+2021,passiv,Accrued liabilities,3.671,operativ,mittel,Operative Abgrenzungen; keine Aufgliederung im Anhang,SentinelOne_AR_2022 S. 87
+2021,passiv,"Operating lease liabilities, current",3.634,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2022 S. 87
+2021,passiv,"Operating lease liabilities, non-current",18.839,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2022 S. 87
+2021,passiv,Other liabilities,0.401,operativ,niedrig,Keine Aufgliederung im Anhang; als operativ angenommen,SentinelOne_AR_2022 S. 87
+2021,passiv,Long-term debt,19.621,nicht_operativ,hoch,Finanzschuld; Zinsen in Interest expense,SentinelOne_AR_2022 S. 87
+2021,passiv,Redeemable convertible preferred stock,621.139,eigenkapital,hoch,"Wandelbare Vorzugsaktien (Mezzanine), beim IPO in Stammaktien gewandelt; Finanzierung, nur fuer die Summenkontrolle",SentinelOne_AR_2022 S. 87
+2022,aktiv,Cash and cash equivalents,1669.304,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2022 S. 87
+2022,aktiv,Short-term investments,0.374,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2022 S. 87
+2022,aktiv,"Accounts receivable, net",101.491,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2022 S. 87
+2022,aktiv,"Deferred contract acquisition costs, current",27.546,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2022 S. 87
+2022,aktiv,"Deferred contract acquisition costs, non-current",41.022,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2022 S. 87
+2022,aktiv,Prepaid expenses and other current assets - Rest,18.939,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2022 S. 87, S. 99"
+2022,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,2.747,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2022 S. 87, S. 99"
+2022,aktiv,Other assets - strategische Beteiligungen,6.0,nicht_operativ,hoch,"Wertaenderungen in Other income (expense), nicht im EBIT","SentinelOne_AR_2022 S. 87, S. 105"
+2022,aktiv,Other assets - aktive latente Steuern,0.089,nicht_operativ,mittel,Netto-Position laut Steueranhang; Ausweis in Other assets angenommen,"SentinelOne_AR_2022 S. 87, S. 115"
+2022,aktiv,Other assets - Rest,1.867,operativ,niedrig,Rest nach Abzug der einzeln genannten Teile; nicht aufgegliedert,"SentinelOne_AR_2022 S. 87, S. 99"
+2022,aktiv,"Property and equipment, net",24.918,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2022 S. 87
+2022,aktiv,Operating lease right-of-use assets,23.884,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT,SentinelOne_AR_2022 S. 87
+2022,aktiv,"Intangible assets, net",15.807,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2022 S. 87
+2022,aktiv,Goodwill,108.193,operativ_goodwill,hoch,Geschaeftswert aus Akquisitionen,SentinelOne_AR_2022 S. 87
+2022,passiv,Accounts payable,9.944,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2022 S. 87
+2022,passiv,Accrued payroll and benefits,61.15,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2022 S. 87
+2022,passiv,"Deferred revenue, current",182.957,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2022 S. 87
+2022,passiv,"Deferred revenue, non-current",79.062,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2022 S. 87
+2022,passiv,Accrued liabilities,22.657,operativ,mittel,Operative Abgrenzungen; keine Aufgliederung im Anhang,SentinelOne_AR_2022 S. 87
+2022,passiv,"Operating lease liabilities, current",4.613,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2022 S. 87
+2022,passiv,"Operating lease liabilities, non-current",24.467,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2022 S. 87
+2022,passiv,Other liabilities,6.543,operativ,niedrig,Keine Aufgliederung im Anhang; als operativ angenommen,SentinelOne_AR_2022 S. 87
+2022,passiv,Total stockholders equity,1650.788,eigenkapital,hoch,Eigenkapital,SentinelOne_AR_2022 S. 87
+2023,aktiv,Cash and cash equivalents,137.941,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2024 S. 90
+2023,aktiv,Short-term investments,485.584,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2024 S. 90
+2023,aktiv,Long-term investments (inkl. strategische Beteiligungen),535.422,nicht_operativ,hoch,"Ertrag in Interest income bzw. Other income (expense), nicht im EBIT",SentinelOne_AR_2024 S. 90
+2023,aktiv,"Accounts receivable, net",151.492,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2024 S. 90
+2023,aktiv,"Deferred contract acquisition costs, current",37.904,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2024 S. 90
+2023,aktiv,"Deferred contract acquisition costs, non-current",55.536,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2024 S. 90
+2023,aktiv,Prepaid expenses and other current assets - verfuegungsbeschraenkte Zahlungsmittel,61.264,nicht_operativ,hoch,"Restricted cash (Escrow aus Akquisitionen, Sicherheiten); Finanzmittel","SentinelOne_AR_2024 S. 90, S. 101"
+2023,aktiv,Prepaid expenses and other current assets - Rest,40.548,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2024 S. 90, S. 101"
+2023,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,3.201,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2024 S. 90, S. 101"
+2023,aktiv,Other assets - Rest,2.315,operativ,niedrig,Rest nach Abzug der einzeln genannten Teile; nicht aufgegliedert,"SentinelOne_AR_2024 S. 90, S. 101"
+2023,aktiv,"Property and equipment, net",38.741,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2024 S. 90
+2023,aktiv,Operating lease right-of-use assets,23.564,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT,SentinelOne_AR_2024 S. 90
+2023,aktiv,"Intangible assets, net",145.093,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2024 S. 90
+2023,aktiv,Goodwill,540.308,operativ_goodwill,hoch,Geschaeftswert aus Akquisitionen,SentinelOne_AR_2024 S. 90
+2023,passiv,Accounts payable,11.214,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2024 S. 90
+2023,passiv,Accrued payroll and benefits,54.955,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2024 S. 90
+2023,passiv,"Deferred revenue, current",303.2,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2024 S. 90
+2023,passiv,"Deferred revenue, non-current",103.062,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2024 S. 90
+2023,passiv,Accrued liabilities - Attivo Escrow-Verbindlichkeit,61.264,nicht_operativ,niedrig,Annahme: Escrow-Verbindlichkeit in Hoehe des kurzfristigen restricted cash; Betrag nicht direkt genannt; Diskont lief ueber Interest expense,"SentinelOne_AR_2024 S. 90, S. 78, S. 85, S. 101"
+2023,passiv,Accrued liabilities - Rest,38.751,operativ,niedrig,Bilanzposten minus angenommene Escrow-Verbindlichkeit; operative Abgrenzungen,"SentinelOne_AR_2024 S. 90, S. 101"
+2023,passiv,"Operating lease liabilities, current",3.895,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2024 S. 90
+2023,passiv,"Operating lease liabilities, non-current",23.079,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2024 S. 90
+2023,passiv,Other liabilities,2.788,operativ,niedrig,Keine Aufgliederung im Anhang; als operativ angenommen,SentinelOne_AR_2024 S. 90
+2023,passiv,Total stockholders equity,1656.705,eigenkapital,hoch,Eigenkapital,SentinelOne_AR_2024 S. 90
+2024,aktiv,Cash and cash equivalents,256.651,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2024 S. 90
+2024,aktiv,Short-term investments,669.305,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2024 S. 90
+2024,aktiv,Long-term investments (inkl. strategische Beteiligungen),204.798,nicht_operativ,hoch,"Ertrag in Interest income bzw. Other income (expense), nicht im EBIT",SentinelOne_AR_2024 S. 90
+2024,aktiv,"Accounts receivable, net",214.322,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2024 S. 90
+2024,aktiv,"Deferred contract acquisition costs, current",54.158,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2024 S. 90
+2024,aktiv,"Deferred contract acquisition costs, non-current",71.64,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2024 S. 90
+2024,aktiv,Prepaid expenses and other current assets - verfuegungsbeschraenkte Zahlungsmittel,61.264,nicht_operativ,hoch,"Restricted cash (Escrow aus Akquisitionen, Sicherheiten); Finanzmittel","SentinelOne_AR_2024 S. 90, S. 101"
+2024,aktiv,Prepaid expenses and other current assets - Rest,41.631,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2024 S. 90, S. 101"
+2024,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,4.171,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2024 S. 90, S. 101"
+2024,aktiv,Other assets - Rest,3.862,operativ,niedrig,Rest nach Abzug der einzeln genannten Teile; nicht aufgegliedert,"SentinelOne_AR_2024 S. 90, S. 101"
+2024,aktiv,"Property and equipment, net",48.817,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2024 S. 90
+2024,aktiv,Operating lease right-of-use assets,18.474,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT,SentinelOne_AR_2024 S. 90
+2024,aktiv,"Intangible assets, net",122.903,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2024 S. 90
+2024,aktiv,Goodwill,549.411,operativ_goodwill,hoch,Geschaeftswert aus Akquisitionen,SentinelOne_AR_2024 S. 90
+2024,passiv,Accounts payable,6.759,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2024 S. 90
+2024,passiv,Accrued payroll and benefits,74.345,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2024 S. 90
+2024,passiv,"Deferred revenue, current",399.603,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2024 S. 90
+2024,passiv,"Deferred revenue, non-current",114.93,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2024 S. 90
+2024,passiv,Accrued liabilities - Attivo Escrow-Verbindlichkeit,61.264,nicht_operativ,niedrig,Annahme: Escrow-Verbindlichkeit in Hoehe des kurzfristigen restricted cash; Betrag nicht direkt genannt; Diskont lief ueber Interest expense,"SentinelOne_AR_2024 S. 90, S. 78, S. 85, S. 101"
+2024,passiv,Accrued liabilities - Rest,43.407,operativ,niedrig,Bilanzposten minus angenommene Escrow-Verbindlichkeit; operative Abgrenzungen,"SentinelOne_AR_2024 S. 90, S. 101"
+2024,passiv,"Operating lease liabilities, current",4.689,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2024 S. 90
+2024,passiv,"Operating lease liabilities, non-current",18.239,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung,SentinelOne_AR_2024 S. 90
+2024,passiv,Other liabilities,4.128,operativ,niedrig,Keine Aufgliederung im Anhang; als operativ angenommen,SentinelOne_AR_2024 S. 90
+2024,passiv,Total stockholders equity,1594.043,eigenkapital,hoch,Eigenkapital,SentinelOne_AR_2024 S. 90
+2025,aktiv,Cash and cash equivalents,186.574,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2026 S. 86
+2025,aktiv,Short-term investments,535.331,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2026 S. 86
+2025,aktiv,Long-term investments (inkl. strategische Beteiligungen),419.367,nicht_operativ,hoch,"Ertrag in Interest income bzw. Other income (expense), nicht im EBIT",SentinelOne_AR_2026 S. 86
+2025,aktiv,"Accounts receivable, net",236.012,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2026 S. 86
+2025,aktiv,"Deferred contract acquisition costs, current",64.782,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2026 S. 86
+2025,aktiv,"Deferred contract acquisition costs, non-current",85.322,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2026 S. 86
+2025,aktiv,Prepaid expenses and other current assets - verfuegungsbeschraenkte Zahlungsmittel,3.244,nicht_operativ,hoch,"Restricted cash (Escrow aus Akquisitionen, Sicherheiten); Finanzmittel","SentinelOne_AR_2026 S. 86, S. 95"
+2025,aktiv,Prepaid expenses and other current assets - Rest,43.779,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2026 S. 86, S. 95"
+2025,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,3.484,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2026 S. 86, S. 95"
+2025,aktiv,Other assets - aktive latente Steuern,1.53,nicht_operativ,mittel,Abgeleitet: latente Steuern netto (S. 120) plus passive latente Steuern (S. 110); Ausweis in Other assets angenommen,"SentinelOne_AR_2026 S. 86, S. 110, S. 120"
+2025,aktiv,Other assets - Rest,3.149,operativ,niedrig,Rest nach Abzug der einzeln genannten Teile; nicht aufgegliedert,"SentinelOne_AR_2026 S. 86, S. 95"
+2025,aktiv,"Property and equipment, net",71.774,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2026 S. 86
+2025,aktiv,Operating lease right-of-use assets,15.486,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT (in Other assets enthalten),"SentinelOne_AR_2026 S. 86, S. 111"
+2025,aktiv,"Intangible assets, net",107.155,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2026 S. 86
+2025,aktiv,Goodwill,629.636,operativ_goodwill,hoch,Geschaeftswert aus Akquisitionen,SentinelOne_AR_2026 S. 86
+2025,passiv,Accounts payable,8.159,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2026 S. 86
+2025,passiv,Accrued payroll and benefits,79.612,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2026 S. 86
+2025,passiv,"Deferred revenue, current",470.127,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2026 S. 86
+2025,passiv,"Deferred revenue, non-current",102.017,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2026 S. 86
+2025,passiv,Accrued expenses and other current liabilities - Accrued expenses,19.358,operativ,hoch,Operative Abgrenzungen,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Accrued expenses and other current liabilities - Holdback aus Akquisitionen,4.195,nicht_operativ,mittel,Einbehaltener Kaufpreis fuer Akquisitionen; Finanzierung,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Accrued expenses and other current liabilities - Deferred vendor credits,12.211,operativ,mittel,Lieferantengutschriften; mindern operative Kosten,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Accrued expenses and other current liabilities - Customer payments in advance,3.852,operativ,hoch,Erhaltene Anzahlungen,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Accrued expenses and other current liabilities - Other current liabilities,10.761,operativ,niedrig,"Nicht aufgegliedert; Derivate 2026 (0,574) hier abgezogen (Unterposten angenommen)","SentinelOne_AR_2026 S. 86, S. 108, S. 110"
+2025,passiv,"Operating lease liabilities, current",5.278,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung (in Accrued expenses and other enthalten),"SentinelOne_AR_2026 S. 86, S. 110, S. 111"
+2025,passiv,"Operating lease liabilities, non-current",13.787,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung (in Other liabilities enthalten),"SentinelOne_AR_2026 S. 86, S. 110, S. 111"
+2025,passiv,Other liabilities - passive latente Steuern,4.96,nicht_operativ,hoch,Latente Steuern,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Other liabilities - Other long-term liabilities,3.061,operativ,niedrig,Nicht aufgegliedert; als operativ angenommen,"SentinelOne_AR_2026 S. 86, S. 110"
+2025,passiv,Total stockholders equity,1669.247,eigenkapital,hoch,Eigenkapital,SentinelOne_AR_2026 S. 86
+2026,aktiv,Cash and cash equivalents,169.627,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2026 S. 86
+2026,aktiv,Short-term investments,459.041,nicht_operativ,hoch,Zinsertrag unterhalb des EBIT (Interest income),SentinelOne_AR_2026 S. 86
+2026,aktiv,Long-term investments (inkl. strategische Beteiligungen),140.898,nicht_operativ,hoch,"Ertrag in Interest income bzw. Other income (expense), nicht im EBIT",SentinelOne_AR_2026 S. 86
+2026,aktiv,"Accounts receivable, net",289.079,operativ,hoch,Forderungen aus Lieferungen und Leistungen,SentinelOne_AR_2026 S. 86
+2026,aktiv,"Deferred contract acquisition costs, current",70.981,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2026 S. 86
+2026,aktiv,"Deferred contract acquisition costs, non-current",89.659,operativ,hoch,Aktivierte Vertriebsprovisionen; Amortisation steckt im EBIT,SentinelOne_AR_2026 S. 86
+2026,aktiv,Prepaid expenses and other current assets - verfuegungsbeschraenkte Zahlungsmittel,22.618,nicht_operativ,hoch,"Restricted cash (Escrow aus Akquisitionen, Sicherheiten); Finanzmittel","SentinelOne_AR_2026 S. 86, S. 95"
+2026,aktiv,Prepaid expenses and other current assets - Rest,39.239,operativ,mittel,"Bilanzposten minus restricted cash; v. a. Vorauszahlungen (Versicherung, Hosting, Sponsoring); keine volle Aufgliederung","SentinelOne_AR_2026 S. 86, S. 95"
+2026,aktiv,Other assets - verfuegungsbeschraenkte Zahlungsmittel,3.913,nicht_operativ,hoch,Restricted cash (Avale fuer Mietvertraege); Finanzmittel,"SentinelOne_AR_2026 S. 86, S. 95"
+2026,aktiv,Other assets - aktive latente Steuern,13.934,nicht_operativ,mittel,Abgeleitet: latente Steuern netto (S. 120) plus passive latente Steuern (S. 110); Ausweis in Other assets angenommen,"SentinelOne_AR_2026 S. 86, S. 110, S. 120"
+2026,aktiv,Other assets - Rest,2.741,operativ,niedrig,Rest nach Abzug der einzeln genannten Teile; nicht aufgegliedert,"SentinelOne_AR_2026 S. 86, S. 95"
+2026,aktiv,"Property and equipment, net",84.008,operativ,hoch,Sachanlagen inkl. aktivierter Software; Abschreibung im EBIT,SentinelOne_AR_2026 S. 86
+2026,aktiv,Operating lease right-of-use assets,10.145,operativ,hoch,Nutzungsrechte; Leasingaufwand im EBIT (in Other assets enthalten),"SentinelOne_AR_2026 S. 86, S. 111"
+2026,aktiv,"Intangible assets, net",129.548,operativ,hoch,Immaterielle Werte; Amortisation im EBIT,SentinelOne_AR_2026 S. 86
+2026,aktiv,Goodwill,912.671,operativ_goodwill,hoch,Geschaeftswert aus Akquisitionen,SentinelOne_AR_2026 S. 86
+2026,passiv,Accounts payable,10.299,operativ,hoch,Verbindlichkeiten aus Lieferungen und Leistungen,SentinelOne_AR_2026 S. 86
+2026,passiv,Accrued payroll and benefits,79.006,operativ,hoch,Personalverbindlichkeiten; Aufwand im EBIT,SentinelOne_AR_2026 S. 86
+2026,passiv,"Deferred revenue, current",549.79,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2026 S. 86
+2026,passiv,"Deferred revenue, non-current",83.277,operativ,hoch,Vorauszahlungen der Kunden (Vertragsverbindlichkeit); wird zu Umsatz,SentinelOne_AR_2026 S. 86
+2026,passiv,Accrued expenses and other current liabilities - Accrued expenses,29.701,operativ,hoch,Operative Abgrenzungen,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,"Accrued expenses and other current liabilities - Israel-Steuer (ITA), kurzfristig",40.878,nicht_operativ,hoch,"Ertragsteuerverbindlichkeit, verzinst; Aufwand in Income taxes","SentinelOne_AR_2026 S. 86, S. 110, S. 122"
+2026,passiv,Accrued expenses and other current liabilities - Holdback aus Akquisitionen,10.017,nicht_operativ,mittel,Einbehaltener Kaufpreis fuer Akquisitionen; Finanzierung,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,Accrued expenses and other current liabilities - Deferred vendor credits,8.64,operativ,mittel,Lieferantengutschriften; mindern operative Kosten,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,Accrued expenses and other current liabilities - Customer payments in advance,8.217,operativ,hoch,Erhaltene Anzahlungen,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,Accrued expenses and other current liabilities - Derivate,0.574,nicht_operativ,hoch,Devisentermingeschaefte fuer die ITA-Steuerschuld; Ergebnis in Other income (expense),"SentinelOne_AR_2026 S. 86, S. 108"
+2026,passiv,Accrued expenses and other current liabilities - Other current liabilities,13.339,operativ,niedrig,"Nicht aufgegliedert; Derivate 2026 (0,574) hier abgezogen (Unterposten angenommen)","SentinelOne_AR_2026 S. 86, S. 108, S. 110"
+2026,passiv,"Operating lease liabilities, current",5.894,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung (in Accrued expenses and other enthalten),"SentinelOne_AR_2026 S. 86, S. 110, S. 111"
+2026,passiv,"Operating lease liabilities, non-current",9.107,nicht_operativ,hoch,Leasingverbindlichkeit = Finanzierung (in Other liabilities enthalten),"SentinelOne_AR_2026 S. 86, S. 110, S. 111"
+2026,passiv,"Other liabilities - Israel-Steuer (ITA), langfristig",143.956,nicht_operativ,hoch,"Ertragsteuerverbindlichkeit, mit 7 % verzinst; Aufwand in Income taxes","SentinelOne_AR_2026 S. 86, S. 110, S. 122"
+2026,passiv,Other liabilities - passive latente Steuern,4.142,nicht_operativ,hoch,Latente Steuern,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,Other liabilities - Other long-term liabilities,4.12,operativ,niedrig,Nicht aufgegliedert; als operativ angenommen,"SentinelOne_AR_2026 S. 86, S. 110"
+2026,passiv,Total stockholders equity,1437.145,eigenkapital,hoch,Eigenkapital,SentinelOne_AR_2026 S. 86

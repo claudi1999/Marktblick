@@ -1,0 +1,61 @@
+jahr,position,seite,betrag,cashflow_zeile,quelle
+2021,Forderungen LuL,aktiv,39.315,Accounts receivable,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Aktivierte Vertragskosten kurzfristig,aktiv,14.733,Deferred contract acquisition costs,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Aktivierte Vertragskosten langfristig,aktiv,21.94,Deferred contract acquisition costs,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,13.227,Prepaid expenses and other assets,"SentinelOne_AR_2022.txt S. 87 (Bilanz); 14,173 abzgl. Restricted cash 0,946 (S. 99)"
+2021,Verbindlichkeiten LuL,passiv,11.822,Accounts payable,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Abgegrenzte Verbindlichkeiten,passiv,3.671,Accrued expenses and other liabilities,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Personalverbindlichkeiten,passiv,20.134,Accrued payroll and benefits,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Deferred revenue kurzfristig,passiv,89.645,Deferred revenue,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Deferred revenue langfristig,passiv,52.19,Deferred revenue,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2021,Sonstige langfristige Verbindlichkeiten,passiv,0.401,Accrued expenses and other liabilities / Other liabilities,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Forderungen LuL,aktiv,101.491,Accounts receivable,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Aktivierte Vertragskosten kurzfristig,aktiv,27.546,Deferred contract acquisition costs,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Aktivierte Vertragskosten langfristig,aktiv,41.022,Deferred contract acquisition costs,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,18.939,Prepaid expenses and other assets,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Verbindlichkeiten LuL,passiv,9.944,Accounts payable,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Abgegrenzte Verbindlichkeiten,passiv,22.657,Accrued expenses and other liabilities,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Personalverbindlichkeiten,passiv,61.15,Accrued payroll and benefits,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Deferred revenue kurzfristig,passiv,182.957,Deferred revenue,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Deferred revenue langfristig,passiv,79.062,Deferred revenue,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2022,Sonstige langfristige Verbindlichkeiten,passiv,6.543,Accrued expenses and other liabilities / Other liabilities,SentinelOne_AR_2022.txt S. 87 (Bilanz)
+2023,Forderungen LuL,aktiv,151.492,Accounts receivable,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Aktivierte Vertragskosten kurzfristig,aktiv,37.904,Deferred contract acquisition costs,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Aktivierte Vertragskosten langfristig,aktiv,55.536,Deferred contract acquisition costs,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,101.812,Prepaid expenses and other assets,"SentinelOne_AR_2024.txt S. 90 (Bilanz); enthaelt 61,264 Restricted cash (v. a. Attivo-Escrow, S. 101), bewusst belassen, weil die Escrow-Verbindlichkeit in Accrued liabilities steht und nicht beziffert ist"
+2023,Verbindlichkeiten LuL,passiv,11.214,Accounts payable,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Abgegrenzte Verbindlichkeiten,passiv,100.015,Accrued expenses and other liabilities,SentinelOne_AR_2024.txt S. 90 (Bilanz); inkl. Attivo-Escrow-Verbindlichkeit
+2023,Personalverbindlichkeiten,passiv,54.955,Accrued payroll and benefits,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Deferred revenue kurzfristig,passiv,303.2,Deferred revenue,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Deferred revenue langfristig,passiv,103.062,Deferred revenue,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2023,Sonstige langfristige Verbindlichkeiten,passiv,2.788,Accrued expenses and other liabilities / Other liabilities,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Forderungen LuL,aktiv,214.322,Accounts receivable,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Aktivierte Vertragskosten kurzfristig,aktiv,54.158,Deferred contract acquisition costs,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Aktivierte Vertragskosten langfristig,aktiv,71.64,Deferred contract acquisition costs,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,102.895,Prepaid expenses and other assets,"SentinelOne_AR_2024.txt S. 90 (Bilanz); enthaelt 61,264 Restricted cash (v. a. Attivo-Escrow, S. 101), bewusst belassen, weil die Escrow-Verbindlichkeit in Accrued liabilities steht und nicht beziffert ist"
+2024,Verbindlichkeiten LuL,passiv,6.759,Accounts payable,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Abgegrenzte Verbindlichkeiten,passiv,104.671,Accrued expenses and other liabilities,SentinelOne_AR_2024.txt S. 90 (Bilanz); inkl. Attivo-Escrow-Verbindlichkeit
+2024,Personalverbindlichkeiten,passiv,74.345,Accrued payroll and benefits,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Deferred revenue kurzfristig,passiv,399.603,Deferred revenue,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Deferred revenue langfristig,passiv,114.93,Deferred revenue,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2024,Sonstige langfristige Verbindlichkeiten,passiv,4.128,Accrued expenses and other liabilities / Other liabilities,SentinelOne_AR_2024.txt S. 90 (Bilanz)
+2025,Forderungen LuL,aktiv,236.012,Accounts receivable,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Aktivierte Vertragskosten kurzfristig,aktiv,64.782,Deferred contract acquisition costs,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Aktivierte Vertragskosten langfristig,aktiv,85.322,Deferred contract acquisition costs,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,43.779,Prepaid expenses and other assets,"SentinelOne_AR_2026.txt S. 86 (Bilanz); 47,023 abzgl. Restricted cash 3,244 (S. 95)"
+2025,Verbindlichkeiten LuL,passiv,8.159,Accounts payable,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Abgegrenzte Verbindlichkeiten,passiv,46.182,Accrued expenses and other liabilities,"SentinelOne_AR_2026.txt S. 86 (Bilanz); 55,655 abzgl. Kaufpreis-Holdback 4,195 und Leasing 5,278 (S. 110)"
+2025,Personalverbindlichkeiten,passiv,79.612,Accrued payroll and benefits,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Deferred revenue kurzfristig,passiv,470.127,Deferred revenue,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Deferred revenue langfristig,passiv,102.017,Deferred revenue,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2025,Sonstige langfristige Verbindlichkeiten,passiv,3.061,Accrued expenses and other liabilities / Other liabilities,SentinelOne_AR_2026.txt S. 86 (Bilanz); nur Other long-term liabilities (S. 110)
+2026,Forderungen LuL,aktiv,289.079,Accounts receivable,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Aktivierte Vertragskosten kurzfristig,aktiv,70.981,Deferred contract acquisition costs,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Aktivierte Vertragskosten langfristig,aktiv,89.659,Deferred contract acquisition costs,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Vorauszahlungen und sonstige kurzfristige Vermoegenswerte,aktiv,39.239,Prepaid expenses and other assets,"SentinelOne_AR_2026.txt S. 86 (Bilanz); 61,857 abzgl. Restricted cash 22,618 (S. 95)"
+2026,Verbindlichkeiten LuL,passiv,10.299,Accounts payable,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Abgegrenzte Verbindlichkeiten,passiv,60.471,Accrued expenses and other liabilities,"SentinelOne_AR_2026.txt S. 86 (Bilanz); 117,260 abzgl. ITA-Steuerschuld 40,878, Kaufpreis-Holdback 10,017 und Leasing 5,894 (S. 110)"
+2026,Personalverbindlichkeiten,passiv,79.006,Accrued payroll and benefits,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Deferred revenue kurzfristig,passiv,549.79,Deferred revenue,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Deferred revenue langfristig,passiv,83.277,Deferred revenue,SentinelOne_AR_2026.txt S. 86 (Bilanz)
+2026,Sonstige langfristige Verbindlichkeiten,passiv,4.12,Accrued expenses and other liabilities / Other liabilities,"SentinelOne_AR_2026.txt S. 86 (Bilanz); nur Other long-term liabilities, ohne ITA-Steuerschuld 143,956 (S. 110)"

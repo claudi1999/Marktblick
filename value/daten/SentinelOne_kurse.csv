@@ -1,0 +1,6 @@
+jahr,kurs,waehrung,datum,quelle,wechselkurs,aktien_je_titel
+2022,44.75,USD,2022-01-31,"https://query1.finance.yahoo.com/v8/finance/chart/S (Yahoo Finance, Tagesschlusskurse NYSE; keine Splits seit Boersengang; abgerufen 2026-12-31)",,1
+2023,15.09,USD,2023-01-31,"https://query1.finance.yahoo.com/v8/finance/chart/S (Yahoo Finance, Tagesschlusskurse NYSE; keine Splits seit Boersengang; abgerufen 2026-12-31)",,1
+2024,26.80,USD,2024-01-31,"https://query1.finance.yahoo.com/v8/finance/chart/S (Yahoo Finance, Tagesschlusskurse NYSE; keine Splits seit Boersengang; abgerufen 2026-12-31)",,1
+2025,23.95,USD,2025-01-31,"https://query1.finance.yahoo.com/v8/finance/chart/S (Yahoo Finance, Tagesschlusskurse NYSE; keine Splits seit Boersengang; abgerufen 2026-12-31)",,1
+2026,13.98,USD,2026-01-30,"https://query1.finance.yahoo.com/v8/finance/chart/S (Yahoo Finance, Tagesschlusskurse NYSE; keine Splits seit Boersengang; abgerufen 2026-12-31) - letzter Handelstag, 31.1.2026 war ein Samstag",,1

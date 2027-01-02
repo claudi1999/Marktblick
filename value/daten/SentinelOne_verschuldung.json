@@ -1,0 +1,145 @@
+{
+ "stichtag": 2026,
+ "zinsen_im_operativen_cf": true,
+ "quelle_zinsen": "US GAAP: bezahlte Zinsen sind im operativen Cashflow enthalten; Zusatzangabe 'Interest paid' GJ2024-2026: 0.007 / 0.030 / 0.013 Mio. (SentinelOne_AR_2026 S.90)",
+ "branche_typ": "fruehphase",
+ "branche_begruendung": "Einschaetzung: Cybersecurity-Software im Abo, aber noch ohne stabile Gewinne: Nettoverlust GJ2026 450.7, GJ2025 288.4, GJ2024 338.7; operativer Cashflow erst seit GJ2025 positiv (33.7, GJ2026 76.6) (SentinelOne_AR_2026 S.78, S.90). 9 Monate GJ2027: Nettoverlust 210.3, operativer Cashflow 65.3 (SentinelOne_Q3_2026 S.11).",
+ "faelligkeiten": [
+  {
+   "jahr": "2027",
+   "betrag": 0,
+   "quelle": "Kalenderjahre, Stand 31.10.2026: einziges Instrument ist die Wandelanleihe 2031 (SentinelOne_Q3_2026 S.6, S.21-22). Achtung: Das Dashboard vergleicht mit dem Cash vom 31.01.2026 (628.7) VOR der Emission; am 31.10.2026 waren es 1'637.2 (SentinelOne_Q3_2026 S.6)"
+  },
+  {
+   "jahr": "2028",
+   "betrag": 0,
+   "quelle": "SentinelOne_Q3_2026 S.21-22"
+  },
+  {
+   "jahr": "2029",
+   "betrag": 0,
+   "quelle": "SentinelOne_Q3_2026 S.21-22 (Kuendigungsrecht des Unternehmens ab 09.10.2029, keine Pflicht)"
+  },
+  {
+   "jahr": "2030",
+   "betrag": 0,
+   "quelle": "SentinelOne_Q3_2026 S.21-22"
+  },
+  {
+   "jahr": "2031",
+   "betrag": 1437.5,
+   "quelle": "0,00 % Convertible Senior Notes, faellig 01.10.2031 (GJ2032), Nennwert (SentinelOne_Q3_2026 S.21-22, S.45)"
+  }
+ ],
+ "zinsstruktur": {
+  "fix_anteil": 100,
+  "variabel_anteil": 0,
+  "nach_absicherung": false,
+  "absicherung": "Einziges Instrument ist die Wandelanleihe mit festem Kupon von 0,00 %; keine Zinsswaps genannt. Zinsrisiko liegt auf der Anlageseite: +/-100 Bp aendern den Wert des Portfolios um 2.7. Devisentermingeschaefte (Nominal 162.5) sichern nur die Schekel-Steuerschuld.",
+  "quelle": "SentinelOne_Q3_2026 S.21, S.46-47"
+ },
+ "durchschnittszins": 0.42,
+ "instrumente": [
+  {
+   "name": "0,00 % Convertible Senior Notes 2031 (unbesichert)",
+   "betrag": 1437.5,
+   "zins": 0.0,
+   "faellig": "2031",
+   "art": "fix",
+   "quelle": "SentinelOne_Q3_2026 S.21-22: Buchwert 1'408.2, Marktwert ca. 1'526.3, Effektivzins 0,42 % (nur Emissionskosten, nicht zahlungswirksam); Wandlungspreis ca. 31.21 USD; Kuendigung durch Unternehmen ab 09.10.2029 bei Kurs >= 130 % des Wandlungspreises; Capped Calls (Kosten 151.4) bis Kurs 48.02 USD"
+  }
+ ],
+ "refinanzierungszins": {
+  "wert": 6.5,
+  "begruendung": "Grobe Annahme fuer eine gewoehnliche (nicht wandelbare) Anleihe eines verlustschreibenden Unternehmens ohne im Bericht genanntes Rating. Der Kupon von 0 % ist kein Massstab, weil die Anleger dafuer das Wandlungsrecht erhalten. Orientierung: Die gestundete israelische Steuerschuld wird mit 7,0 % verzinst (SentinelOne_Q3_2026 S.27). Der Zinssatz der neuen Kreditlinie wird im 10-Q nicht genannt.",
+  "quelle": "Einschaetzung"
+ },
+ "covenants": [
+  {
+   "beschreibung": "Kreditvertrag vom 12.11.2026 (400 Mio., besichert): uebliche positive, negative und finanzielle Covenants; Kennzahlen und Grenzwerte im 10-Q nicht genannt",
+   "grenze": "nicht offengelegt",
+   "aktuell": "nicht offengelegt",
+   "spielraum": "unklar",
+   "quelle": "SentinelOne_Q3_2026 S.30, S.82"
+  }
+ ],
+ "rating": [],
+ "kreditlinien": {
+  "betrag": 400,
+  "genutzt": null,
+  "laufzeit": "12.11.2031 (vorzeitige Faelligkeit unter Bedingungen)",
+  "quelle": "SentinelOne_Q3_2026 S.30, S.44: besicherte revolvierende Linie, erst NACH dem Stichtag 31.10.2026 abgeschlossen, davon bis 60 fuer Akkreditive; Inanspruchnahme nicht angegeben"
+ },
+ "gebundenes_cash": [
+  {
+   "beschreibung": "Gebundenes Cash kurzfristig, 31.10.2026 (v.a. Escrow aus Uebernahmen); steht in 'Prepaid expenses', NICHT in den fluessigen Mitteln",
+   "betrag": 9.292,
+   "quelle": "SentinelOne_Q3_2026 S.14, S.46"
+  },
+  {
+   "beschreibung": "Gebundenes Cash langfristig, 31.10.2026 (v.a. Akkreditive fuer Bueromieten); steht in 'Other assets', NICHT in den fluessigen Mitteln",
+   "betrag": 3.96,
+   "quelle": "SentinelOne_Q3_2026 S.14, S.46"
+  }
+ ],
+ "klumpen": [
+  {
+   "beschreibung": "Eine einzige Wandelanleihe (1'437.5) macht 100 % der Finanzschulden aus und wird am 01.10.2031 auf einen Schlag faellig. Liegt der Aktienkurs dann unter ca. 31.21 USD, ist der Nennwert voraussichtlich bar zu zahlen. Gegenposten am 31.10.2026: Cash und kurzfristige Anlagen 1'637.2.",
+   "stufe": "hoch",
+   "quelle": "SentinelOne_Q3_2026 S.6, S.21-22; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Vertriebspartner: Partner A 18 % und Partner B 12 % des Umsatzes GJ2026; 21 % bzw. 14 % der Forderungen am 31.01.2026. Kein Endkunde ab 10 %.",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_AR_2026 S.96; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Cloud-Anbieter: Die Plattform laeuft ueberwiegend auf AWS; ein Wechsel waere teuer und zeitaufwendig.",
+   "stufe": "hoch",
+   "quelle": "SentinelOne_Q3_2026 S.61; SentinelOne_AR_2026 S.36; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Steuerschuld Israel: Die Schlussrate von ILS 428.8 Mio. (138.0 Mio. USD zum Kurs vom 31.01.2026) ist im 4. Quartal GJ2031 faellig; Aufschub bis GJ2033 moeglich (dann ILS 491.1 Mio.).",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_AR_2026 S.122; Stufe: Einschaetzung"
+  }
+ ],
+ "weitere_risiken": [
+  {
+   "beschreibung": "Kaufverpflichtungen 732.0 am 31.01.2026, davon 182.9 innerhalb von 12 Monaten (Aufteilung, z.B. Cloud-Hosting, nicht genannt).",
+   "stufe": "hoch",
+   "quelle": "SentinelOne_AR_2026 S.79; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Neuer Subunternehmer-Vertrag (3. Quartal GJ2027): Mindestabnahme 425.2 ueber die Laufzeit, davon ca. 41.0 in den naechsten 12 Monaten.",
+   "stufe": "hoch",
+   "quelle": "SentinelOne_Q3_2026 S.29, S.46; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Steuerschuld gegenueber der israelischen Steuerbehoerde: 160.3 am 31.10.2026 (10.1 kurzfristig, 150.2 langfristig), mit 7,0 % verzinst. Wirtschaftlich schuldenaehnlich, aber nicht in den Finanzschulden enthalten; die Zinsen (8.2 in 9 Monaten GJ2027) stehen im Steueraufwand.",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_Q3_2026 S.27; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Change of Control: Anleiheglaeubiger koennen bei einem 'Fundamental Change' Rueckzahlung zu 100 % verlangen (1'437.5). Gleichzeitig wird die israelische Steuerschuld samt Zinsen bis 2033 sofort faellig: ILS 792.7 Mio. bzw. 252.3 abzueglich geleisteter Zahlungen (bisher 30.7).",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_Q3_2026 S.21, S.27, S.43; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Die neue Kreditlinie ist besichert und geht der unbesicherten Wandelanleihe wirtschaftlich vor; der Kreditvertrag kann Barzahlungen auf die Wandelanleihe einschraenken. Ein Verzug bei der Anleihe koennte weitere Schulden faellig stellen.",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_Q3_2026 S.30, S.82; Rang und Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Mittelverwendung: neues Aktienrueckkaufprogramm bis 300.0 (02.12.2026, noch nichts zurueckgekauft) und Zusage ueber 40.0 fuer weitere Wandelschuldtitel eines privaten Unternehmens (GJ2028).",
+   "stufe": "mittel",
+   "quelle": "SentinelOne_Q3_2026 S.29-30, S.44; Stufe: Einschaetzung"
+  },
+  {
+   "beschreibung": "Pruefung durch die indische Steuerbehoerde fuer die Steuerjahre 2022-2024.",
+   "stufe": "gering",
+   "quelle": "SentinelOne_AR_2026 S.121; Stufe: Einschaetzung"
+  }
+ ],
+ "notizen": "- **Bruch nach dem letzten Jahresabschluss:** Am 31.01.2026 gab es keine Finanzschulden (SentinelOne_AR_2026 S.86). Am 16.10.2026 wurde eine Wandelanleihe ueber 1'437.5 begeben (Nettoerloes 1'408.0; SentinelOne_Q3_2026 S.21-22). Die Jahreskurven zeigen sie noch nicht.\n- **Nettocash 31.10.2026 (berechnet):** Cash 1'266.0 + kurzfristige Anlagen 371.2 - Nennwert 1'437.5 = 199.7, ohne Leasing und ohne israelische Steuerschuld (SentinelOne_Q3_2026 S.6, S.22). Am 31.01.2026: 628.7 ohne Finanzschulden. Der Bericht nennt keine Nettoverschuldung.\n- **Verwendung des Erloeses:** 151.4 fuer Capped Calls, 150.0 fuer Aktienrueckkaeufe (SentinelOne_Q3_2026 S.43).\n- **Zinsdeckung wenig aussagekraeftig:** Zinsaufwand minimal, operatives Ergebnis negativ (GJ2026 -321.3; SentinelOne_AR_2026 S.87). Zinsaufwand GJ2026 nicht separat ausgewiesen; fuer die ersten 9 Monate GJ2026 waren es 0.041, fuer 9 Monate GJ2027 0.275 (SentinelOne_Q3_2026 S.7). Die Stresstest-Spalte 'Alle Schulden' rechnet mit dem Zinsaufwand vor der Emission und ist deshalb viel zu tief.\n- **Deferred Revenue:** 549.8 von 756.4 kurzfristigen Verbindlichkeiten am 31.01.2026 (73 %, berechnet; SentinelOne_AR_2026 S.86); 485.8 von 676.1 am 31.10.2026 (72 %; SentinelOne_Q3_2026 S.6). Vorauszahlungen der Kunden, die durch Leistung statt Geld beglichen werden; Current Ratio wirkt dadurch schwaecher (1.39 am 31.01.2026, 2.92 am 31.10.2026, berechnet).\n- **Langfristige Anlagen nicht als Liquiditaet gezaehlt:** 317.7 am 31.10.2026, praktisch nur strategische Beteiligungen (160.0 Wandelschuldtitel Level 3, 155.2 nicht boersennotiert, 2.5 boersennotiert; SentinelOne_Q3_2026 S.6, S.18-19). Am 31.01.2026: 140.9, davon 104.7 marktfaehige Wertpapiere (SentinelOne_AR_2026 S.86; SentinelOne_Q3_2026 S.19).\n- **Israelische Steuerraten laut Plan (USD zum Kurs vom 31.01.2026):** GJ2027 30.7 (bezahlt) + 10.2, GJ2028 15.3, GJ2029 20.4, GJ2030 20.4, GJ2031 138.0 (SentinelOne_AR_2026 S.122; SentinelOne_Q3_2026 S.27).\n- **Leasing:** 15.0 am 31.01.2026, Restlaufzeit 2.6 Jahre (SentinelOne_AR_2026 S.111). Neuer Hauptsitz: ca. 10.0 ueber 8 Jahre, Beginn GJ2028 (SentinelOne_Q3_2026 S.29). Spalte leasing_abschreibungen = 'Non-cash operating lease costs' der Geldflussrechnung.\n- **Saisonalitaet:** Rechnungen vor allem im 4. Quartal, daher 1. Quartal mit dem staerksten Geldeingang (SentinelOne_AR_2026 S.78).\n- **Gebundenes Cash** (13.3) liegt ausserhalb der fluessigen Mittel; das Dashboard zieht es trotzdem von der Reserve ab, die deshalb um diesen Betrag zu tief ist (SentinelOne_Q3_2026 S.14).\n- **Nicht gefunden:** Kreditrating, Covenant-Grenzwerte, Zinssatz und Nutzung der Kreditlinie, aktivierte Zinsen, Bilanz zum 31.01.2020, Leasingbestand am 31.10.2026."
+}

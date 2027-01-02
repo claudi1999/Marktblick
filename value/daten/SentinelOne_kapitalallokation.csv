@@ -1,0 +1,8 @@
+jahr,capex,akquisitionen,desinvestitionen,dividenden,aktienrueckkaeufe,rueckkauf_kurs,schuldenabbau,quelle
+2020,2.653,0,0,0,0,,0,"SentinelOne_AR_2022.txt S. 93 (KFR): Sachanlagen 0,953 + aktivierte Software 1,700; Finanzierung über Series D 51,9"
+2021,6.041,0,0,0,0,,0.143,"SentinelOne_AR_2022.txt S. 93 (KFR): Tilgung 20,000, Neuaufnahme Kreditlinie 19,857 (netto gerechnet); Finanzierung über Series E/F 419,3"
+2022,9.492,3.449,0,0,0,,20,"SentinelOne_AR_2022.txt S. 93 (KFR): Scalyr bar netto (Rest in Aktien); Kreditlinie getilgt; IPO und Privatplatzierung +1.388,6"
+2023,18.405,281.032,0,0,0,,0,"SentinelOne_AR_2024.txt S. 95 (KFR): Attivo bar netto (zusätzlich 185,9 in Aktien)"
+2024,15.26,13.585,0,0,0,,0,"SentinelOne_AR_2024.txt S. 95; SentinelOne_AR_2026.txt S. 90 (KFR): KSG; zusätzlich Kauf immaterieller Werte 3,5 (S. 84, nicht im Capex)"
+2025,26.981,123.837,0,0,0,,0,"SentinelOne_AR_2026.txt S. 79, S. 90 (KFR): PingSafe, Stride und Freigabe der Attivo-Treuhandgelder"
+2026,24.725,248.97,0,0,200.012,16.39,0,"SentinelOne_AR_2026.txt S. 78, S. 90 (KFR): Prompt und Observo; Rückkauf 12,2 Mio. Aktien; keine Finanzschulden. Seither (9 Monate GJ2027, SentinelOne_Q3_2026.txt S. 11, S. 26): Wandelanleihe +1.437,5, Capped Calls 151,4, Rückkauf 150,0 zu 24,01 USD"

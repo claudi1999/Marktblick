@@ -1,0 +1,51 @@
+{
+  "stand": "2026-12-31",
+  "anleihenrendite": {
+    "wert": 5.06,
+    "laufzeit": "10 Jahre",
+    "land": "USA (Treasury)",
+    "datum": "2026-12-30",
+    "quelle": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&_format=csv"
+  },
+  "normalisierung": {
+    "startwert": "aktuell",
+    "jahre": 3,
+    "begruendung": "KEINE BELASTBARE POSITIVE BASIS. Owner Earnings (SBC als Aufwand) waren in allen 7 Jahren negativ: GJ2024 -292.4, GJ2025 -253.4, GJ2026 -239.2 Mio. USD (bereits ohne den einmaligen ITA-Steueraufwand von netto 163.4). Auch der 3-Jahres-Schnitt ist negativ (-261.7). 'aktuell' statt 'schnitt', weil der Verlust schrumpft und kein Zyklus vorliegt; am Ergebnis aendert die Wahl nichts. Die +58.4 Mio. bei zurueckaddierter SBC (297.6 = 30 % des Umsatzes) werden bewusst NICHT als Basis verwendet. Eine Zielmarge wird ebenfalls nicht eingesetzt, weil sie durch keine bisherigen Gewinne belegt ist."
+  },
+  "jahre_phase1": 7,
+  "szenarien": {
+    "pessimistisch": {
+      "g1": 5.0,
+      "g2": 1.0,
+      "begruendung": "HYPOTHETISCH: Wachstum einer erst noch zu erreichenden positiven Basis bei konstanter Marge, also praktisch das Umsatzwachstum; auf die heutigen negativen Owner Earnings nicht anwendbar. Moat (schmal) broeckelt: Groessere Anbieter buendeln und druecken Preise, Partnerzusagen werden nicht voll eingeloest. Das ARR-Wachstum fiel 2026 schon von 23 auf 22 auf 21 %, die Bruttomarge in 9 Monaten von 75 auf 72 %. In diesem Fall ist auch denkbar, dass nie eine positive Basis entsteht."
+    },
+    "basis": {
+      "g1": 15.0,
+      "g2": 2.5,
+      "begruendung": "HYPOTHETISCH (siehe pessimistisch). Umsatzwachstum: 47 % (GJ2024), 32 %, 22 % (GJ2026), rund 21 % laut Prognose GJ2027 (1'209 Mio.). 15 % im ersten Jahr setzt die Verlangsamung fort und sinkt bis Jahr 7 auf 2.5 %. Die uebliche Obergrenze Reinvestitionsrate x ROIC ist nicht berechenbar: ROIC GJ2026 -46 %, NOPAT negativ. Die 15 % sind deshalb nicht durch Kapitalrenditen gedeckt, sondern nur aus dem Umsatz abgeleitet."
+    },
+    "optimistisch": {
+      "g1": 19.0,
+      "g2": 3.0,
+      "begruendung": "HYPOTHETISCH (siehe pessimistisch). Wachstum bleibt zunaechst nahe am heutigen Tempo (ARR +21 %, 1'276.1 Mio. am 31.10.2026), gestuetzt auf den zugesagten Umsatz (RPO 2.2 Mrd. nach 1.4 Mrd. am 31.1.2026) und Zusatzmodule (Purple AI, AI-SIEM, Prompt Security). Einschraenkung: Nur 67 % des RPO werden in 24 Monaten zu Umsatz. Das Margenziel des Managements (20 %+ operativ) hat kein Datum und zaehlt ohne SBC; es belegt keine Owner Earnings."
+    }
+  },
+  "begruendung_allgemein": "Ein innerer Wert im Buffett-Stil laesst sich fuer SentinelOne derzeit NICHT belastbar bestimmen: keine positiven Owner Earnings, nie ein Jahresgewinn, Moat schmal. Das Dashboard gibt deshalb bewusst keinen Wert und keine Sicherheitsmarge aus. Die Umsaetze sind durch Abos recht gut planbar; die groesste Unsicherheit ist, ob und wann nach Aktienverguetung und Steuern ein echter Gewinn bleibt (operative Marge GJ2026 -32 %, letztes Quartal -13 %). Die Wachstumsraten sind nur ein Rahmen, falls spaeter eine positive Basis entsteht. 'Trotzdem rechnen' nicht verwenden: Es liesse die Verluste wachsen, sodass das optimistische Szenario den schlechtesten Wert ergaebe.",
+  "risiken": [
+    "Kein Gewinn nach SBC: 238.4 Mio. SBC in 9 Monaten GJ2027 (27 % des Umsatzes). Der positive Cashflow beruht wesentlich darauf, dass Mitarbeiter teils mit Aktien bezahlt werden.",
+    "Wettbewerb und Marge: Microsoft, CrowdStrike und Palo Alto Networks koennen buendeln; Bruttomarge 9 Monate 72 % nach 75 %, Wachstum verlangsamt sich, NRR wird nicht mehr beziffert.",
+    "Bilanz und Verwaesserung nach dem 31.1.2026: Wandelanleihe 1'437.5 Mio. (Wandlungspreis ca. 31.21 USD, beim Kurs 39.41 im Geld) entspricht 46.1 Mio. Aktien (+13 %), Capped Call mildert bis 48.02 USD. Entweder als Schuld ODER als Aktien zaehlen, nie beides. Dazu 43.4 Mio. RSU/PSU. Das Nettocash des Dashboards vom 31.1.2026 ist ueberholt.",
+    "Steuern: ITA-Schuld 160.3 Mio. (7 % Zins, schuldenaehnlich). Die Steuerquote 0 in den Daten gilt nur fuer Verlustjahre; kuenftige Gewinne sind zu versteuern (US-Satz 21 %; Verlustvortraege koennten das voruebergehend mildern).",
+    "Kurs vom 30.12.2026 (39.41 USD) enthaelt einen Tagessprung von 7.7 % in einer Branchenrally nach einem Google-Datenleck; am 28.12. waren es 34.83 USD. Kein bestaetigtes Uebernahmeangebot gefunden."
+  ],
+  "hypothetische_rueckrechnung": {
+    "hinweis": "KEIN innerer Wert. Zeigt nur, welche Owner-Earnings-Marge (nach SBC und Steuern) SOFORT noetig waere, damit der Kurs 39.41 USD den Szenarien entspricht. Vom Dashboard nicht verwendet.",
+    "methode": "Dashboard-Formel, 7 Jahre, Abzinsung 7.06 % (Treasury 5.06 + 2 Punkte). Umsatz letzte 12 Monate bis 31.10.2026: 1'154.5 Mio. 346.917 Mio. Aktien ohne Wandlungsaktien und RSU; Wandelanleihe als Schuld zum Nennwert, Mehrwert der Wandlung als durch den Capped Call gedeckt angenommen. Nettocash 1'637.2 - 1'437.5 - 160.3 = 39.4 Mio.",
+    "noetige_marge_prozent": {
+      "pessimistisch": 62.5,
+      "basis": 35.8,
+      "optimistisch": 28.6
+    },
+    "vergleich": "Tatsaechlich GJ2026: Owner Earnings -239.2 Mio. = -23.9 % des Umsatzes. Mit 10 statt 7 Jahren: 59.8 / 30.9 / 23.6 %. Mit RSU/PSU und gesperrten Aktien (+45.4 Mio.) hoeher: 70.8 / 40.5 / 32.4 %."
+  }
+}
